@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "inkdraft-ipad",
+  "packageName": "@toolsdk-remote/inkdraft-ipad",
+  "description": "Read-only remote MCP server for InkDraft on iPad (Apple Pencil handwriting). Lets Claude, ChatGPT, Claude Code, Codex and Gemini CLI read original PNG page images of the open iPad document (math, physics, diagrams, annotated PDFs) and fetch only changed pages after edits via OAuth 2.1 + PKCE.",
+  "url": "https://github.com/BradleyBrewington/inkdraft-mcp-docs",
+  "readme": "https://inkdraft.org/ipad-handwriting-mcp-server",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://inkdraft.org/logo.png",
+  "author": "Bradley Brewington",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://inkdraft-accounts-565660877538.us-central1.run.app/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
