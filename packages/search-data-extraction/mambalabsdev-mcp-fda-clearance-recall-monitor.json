@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "FDA Clearance and Recall Monitor",
+  "packageName": "@mambalabsdev/mcp-fda-clearance-recall-monitor",
+  "description": "MCP server for FDA Clearance and Recall Monitor: 510(k), PMA, and recalls from openFDA.",
+  "url": "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor",
+  "readme": "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
