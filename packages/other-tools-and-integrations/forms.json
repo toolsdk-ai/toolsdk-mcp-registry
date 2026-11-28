@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "forms.",
+  "packageName": "@toolsdk-remote/forms",
+  "description": "Fill official IRS, USCIS and passport forms as a PDF from chat. Preview free, $4.90 per form after review. No authentication.",
+  "url": "https://github.com/benjammartin/formsdot-mcp",
+  "readme": "https://github.com/benjammartin/formsdot-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://formsdot.com/favicon.svg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.formsdot.com/mcp"
+    }
+  ]
+}
