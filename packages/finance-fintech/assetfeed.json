@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "AssetFeed",
+  "packageName": "@toolsdk-remote/assetfeed",
+  "description": "Market data for crypto, stocks, ETFs, forex and commodities, plus AI text detection. Remote MCP server, OAuth sign-in.",
+  "url": "https://github.com/assetfeed/assetfeed-mcp",
+  "readme": "https://assetfeed.com/mcp",
+  "logo": "https://raw.githubusercontent.com/assetfeed/assetfeed-mcp/main/logo-400.png",
+  "runtime": "node",
+  "author": "AssetFeed",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.assetfeed.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:use"]
+      }
+    }
+  ]
+}
