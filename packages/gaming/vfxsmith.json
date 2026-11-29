@@ -16,10 +16,7 @@
       "url": "https://vfxsmith.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "read",
-          "write"
-        ]
+        "scopes": ["read", "write"]
       }
     }
   ]
