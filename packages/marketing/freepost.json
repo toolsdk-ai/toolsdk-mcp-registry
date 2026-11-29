@@ -12,7 +12,14 @@
       "url": "https://freepost.io/api/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": ["accounts:read", "posts:read", "media:write", "posts:write", "publish:write", "schedules:write"]
+        "scopes": [
+          "accounts:read",
+          "posts:read",
+          "media:write",
+          "posts:write",
+          "publish:write",
+          "schedules:write"
+        ]
       }
     }
   ]
