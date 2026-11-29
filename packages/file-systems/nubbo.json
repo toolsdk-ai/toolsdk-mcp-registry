@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "Nubbo",
   "packageName": "@toolsdk-remote/nubbo",
-  "description": "Take control of your object storage from Claude, ChatGPT or Cursor. Works with any S3-compatible storage.",
+  "description": "Take control of your object storage from your AI assistant. Works with any S3-compatible storage.",
   "readme": "https://nubbo.app/integrations/mcp/",
   "logo": "https://nubbo.app/favicon-256x256.png",
   "runtime": "node",
