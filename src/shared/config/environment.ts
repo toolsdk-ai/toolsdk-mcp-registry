@@ -13,7 +13,8 @@ export function getSandboxProvider(): MCPSandboxProvider {
     provider === "LOCAL" ||
     provider === "DAYTONA" ||
     provider === "SANDOCK" ||
-    provider === "E2B"
+    provider === "E2B" ||
+    provider === "BOXD"
   ) {
     return provider as MCPSandboxProvider;
   }
@@ -41,6 +42,22 @@ export function getSandockConfig() {
 export function getE2BConfig() {
   return {
     apiKey: process.env.E2B_API_KEY || "",
+  };
+}
+
+function parseSeconds(value: string | undefined, fallback: number): number {
+  const seconds = Number.parseInt(value ?? "", 10);
+  return Number.isNaN(seconds) || seconds < 0 ? fallback : seconds;
+}
+
+export function getBoxdConfig() {
+  return {
+    apiKey: process.env.BOXD_API_KEY || "",
+    org: process.env.BOXD_ORG || undefined,
+    region: process.env.BOXD_REGION || undefined,
+    snapshot: process.env.BOXD_SNAPSHOT || undefined,
+    machinePrefix: process.env.BOXD_MACHINE_PREFIX || "toolsdk-mcp",
+    autoDestroySeconds: parseSeconds(process.env.BOXD_AUTO_DESTROY_SECONDS, 3600),
   };
 }
 
