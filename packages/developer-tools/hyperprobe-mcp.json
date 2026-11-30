@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "HyperProbe",
+  "packageName": "@hyperprobe/mcp-server",
+  "description": "Read-only live debugging for production. Coding agents place probes on running Node.js, TypeScript, Java, Kotlin and Python services to capture variable values and stack traces, with no redeploy.",
+  "url": "https://docs.hyperprobe.co/ai-native/mcp-server",
+  "runtime": "node",
+  "license": "Proprietary",
+  "env": {
+    "BACKEND_URL": {
+      "description": "HyperProbe backend base URL, e.g. https://app.hyperprobe.co. The server appends /trpc itself.",
+      "required": true
+    }
+  }
+}
