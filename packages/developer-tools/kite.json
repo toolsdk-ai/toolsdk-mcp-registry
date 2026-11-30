@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "kite",
+  "packageName": "@toolsdk-remote/kite",
+  "description": "Kite (kite.new) is an agent-first design tool. Claude, ChatGPT, Cursor or Codex connect over remote Streamable HTTP MCP with OAuth and draw real, editable layers (frames, text, components, auto layout) in the same file your team edits live; copy frames to Figma or as HTML, React or Tailwind.",
+  "url": "https://github.com/kitedotnew/kite-agent-plugins",
+  "readme": "https://github.com/kitedotnew/kite-agent-plugins#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/kitedotnew/kite-agent-plugins/main/plugins/kite/assets/icon.png",
+  "author": "kitedotnew",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kite.new/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
