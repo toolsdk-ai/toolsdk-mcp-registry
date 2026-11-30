@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "OpenFigma MCP",
+  "packageName": "@mishafyi/openfigma-mcp",
+  "description": "Reads and edits Figma and FigJam files through a plugin in the Figma desktop app: pages and layers, components and their properties, styles and variables, text, auto layout, annotations, prototype reactions and image exports, with a session per file and no relay.",
+  "url": "https://github.com/mishafyi/OpenFigma-MCP",
+  "readme": "https://github.com/mishafyi/OpenFigma-MCP#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
