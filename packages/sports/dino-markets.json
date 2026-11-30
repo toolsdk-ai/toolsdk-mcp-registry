@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "dino.markets",
+  "packageName": "@toolsdk-remote/dino-markets",
+  "description": "Sports odds API for developers and AI agents, with prices from sportsbooks and prediction markets. Sign in with a dino.markets account via OAuth.",
+  "url": "https://github.com/michaelmustopo/dino-markets-mcp",
+  "readme": "https://dino.markets/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "dino.markets",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.dino.markets/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
