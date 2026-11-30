@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "HumanCalls",
+  "packageName": "@toolsdk-remote/humancalls",
+  "description": "Hosted MCP server at https://humancalls.ai/mcp that has a real, trained person phone a US or Canadian business for the agent, ask its questions and return typed answers, a summary, the recording and a transcript. Seven tools: request_call, get_call, list_calls, cancel_call, answer_question, add_details, get_account. OAuth 2.1 (PKCE). $1 per connected minute; 10 free minutes for a verified workspace.",
+  "url": "https://github.com/Hire-Overseas/humancalls-mcp",
+  "readme": "https://humancalls.ai/connect",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/Hire-Overseas/humancalls-mcp/main/.claude-plugin/icon.png",
+  "author": "Hire Overseas",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://humancalls.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
