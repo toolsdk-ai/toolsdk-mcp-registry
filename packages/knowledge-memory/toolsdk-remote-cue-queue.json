@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Cue-Queue",
+  "packageName": "@toolsdk-remote/cue-queue",
+  "description": "Turn business processes into AI workflows: one workspace where your team and its AI assistants do the work together. Read and write the instructions and documents your work runs on, keep work items in pipelines several agents and people work through at once, search by name, phrase or meaning, and build dashboards over the workspace.",
+  "readme": "https://cue-queue.com/docs/",
+  "license": "Proprietary",
+  "logo": "https://cue-queue.com/icon-512.png",
+  "author": "Quantod",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cue-queue.com",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
