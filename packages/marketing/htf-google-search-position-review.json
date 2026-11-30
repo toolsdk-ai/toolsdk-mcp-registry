@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Google Search Position Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-google-search-position-review",
+  "description": "Compare domain positions and leading landing pages across two comparable Google Search samples. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/google-search-position-review",
+  "readme": "https://howthtechnologyfactory.pro/products/google-search-position-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

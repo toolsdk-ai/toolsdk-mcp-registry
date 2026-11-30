@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Sanctions Screening | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-sanctions-screening",
+  "description": "Screen names against sanctions and PEP watchlists, with monitoring and export tools. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/sanctions-screening",
+  "readme": "https://howthtechnologyfactory.pro/products/sanctions-screening.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

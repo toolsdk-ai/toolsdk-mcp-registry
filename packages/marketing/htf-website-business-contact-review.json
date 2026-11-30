@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Website Business Contact Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-website-business-contact-review",
+  "description": "Find published organisation inboxes, telephone links and contact forms with their source pages. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/website-business-contact-review",
+  "readme": "https://howthtechnologyfactory.pro/products/website-business-contact-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

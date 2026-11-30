@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "llms.txt Suite | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-llms-txt-suite",
+  "description": "Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/llms-txt-suite",
+  "readme": "https://howthtechnologyfactory.pro/products/llms-txt-suite.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

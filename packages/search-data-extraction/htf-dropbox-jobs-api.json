@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Dropbox Jobs API | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-dropbox-jobs-api",
+  "description": "Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
+  "readme": "https://howthtechnologyfactory.pro/products/dropbox-jobs-api.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

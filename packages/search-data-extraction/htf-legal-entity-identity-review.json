@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Legal Entity Identity Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-legal-entity-identity-review",
+  "description": "Review legal names and countries against LEI records, with ambiguity flags and dated evidence. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/legal-entity-identity-review",
+  "readme": "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

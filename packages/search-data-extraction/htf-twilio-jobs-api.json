@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Twilio Jobs API | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-twilio-jobs-api",
+  "description": "Collect Twilio job listings as JSON or CSV, with change detection and hiring reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/twilio-jobs-api",
+  "readme": "https://howthtechnologyfactory.pro/products/twilio-jobs-api.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
