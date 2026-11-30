@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Sonnaru Human Help",
+  "packageName": "@toolsdk-remote/sonnaru-human-help",
+  "description": "Read-only MCP server from Sonnaru (Saram Johap, Korea), which connects the parts of AI work that need a person, such as native review of AI-written or translated Korean, human judgment and on-site checks in Korea, with real people in Korea. Three tools: list_services (current fixed-price services and prices), how_to_request_human_help (how to request help, pricing rules and work not accepted) and list_open_jobs (open paid jobs and how to sign up as a worker). The tools do not place orders, take payments or store data. No account or API key.",
+  "url": "https://github.com/angelon000/sonnaru-mcp",
+  "readme": "https://github.com/angelon000/sonnaru-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/angelon000/sonnaru-mcp/main/assets/logo-512.png",
+  "author": "Saram Johap",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sonnaru.com/mcp/public"
+    }
+  ]
+}
