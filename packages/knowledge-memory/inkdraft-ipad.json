@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "inkdraft-ipad",
+  "packageName": "@toolsdk-remote/inkdraft-ipad",
+  "description": "Read-only remote MCP server for InkDraft on iPad. Authorized compatible assistants can read original PNG page images from the open, synced Apple Pencil document and request changed pages after edits. Uses Streamable HTTP with OAuth 2.1 and PKCE.",
+  "url": "https://github.com/BradleyBrewington/inkdraft-mcp-docs",
+  "readme": "https://inkdraft.org/ipad-handwriting-mcp-server",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://inkdraft.org/logo.png",
+  "author": "Bradley Brewington",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://inkdraft-accounts-565660877538.us-central1.run.app/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
