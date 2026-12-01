@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Call402",
+  "packageName": "@toolsdk-remote/call402",
+  "description": "Hosted pay-per-call data tools for agents: company profiles, jobs, hiring trends, SEO and website checks, PDF to markdown and OCR, permits, tenders and more. No account needed: pay per successful call in USDC via x402 or use a prepaid key. Read-only.",
+  "url": "https://github.com/steadyscrape/call402-mcp",
+  "readme": "https://github.com/steadyscrape/call402-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "steadyscrape",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.call402.dev/mcp"
+    }
+  ]
+}
