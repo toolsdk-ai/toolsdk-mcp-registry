@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "SplitScanner",
+  "packageName": "@toolsdk-remote/splitscanner-mcp",
+  "description": "Hosted, read-only MCP server for US reverse stock split research: the upcoming calendar with each split's stage, ratio and approval route, ended and abandoned splits, split history, price moves after past splits, float and exchange listing standards, with each row cited to its SEC filing or exchange notice. 25 tools. OAuth 2.1; requires a SplitScanner subscription ($9.99/month) or Signal8 Pro.",
+  "readme": "https://splitscanner.com/ai-agents",
+  "runtime": "node",
+  "author": "Signal8",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.splitscanner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
