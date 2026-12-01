@@ -8,8 +8,6 @@
   "readme": "https://github.com/editin-labs/editin-record#readme",
   "runtime": "node",
   "license": "MIT",
-  "binArgs": [
-    "mcp"
-  ],
+  "binArgs": ["mcp"],
   "env": {}
 }
