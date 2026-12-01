@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Animate4Me",
+  "packageName": "@toolsdk-remote/animate4me",
+  "description": "Hosted MCP server for Animate4Me: turn your picture into a ready Spine 2D animation (Spine 4.2), edit a finished animation in plain words, split a one-piece picture into moving parts, and save the Spine files into your project. Creating and editing animations spends the user's tokens and needs a Studio or Pro plan; sign-up is free.",
+  "readme": "https://animate4me.com/api.html#mcp",
+  "url": "https://animate4me.com",
+  "runtime": "python",
+  "logo": "https://animate4me.com/assets/icon-512.png",
+  "author": "Animate4Me",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://animate4me.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
