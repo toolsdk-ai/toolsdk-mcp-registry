@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Lordevo Shop",
+  "packageName": "@toolsdk-remote/lordevo-shop",
+  "description": "Hosted pay-per-call MCP server with 64 tools for website, DNS, SEO and data checks, paid in USDC on Base via x402; no account or API key.",
+  "url": "https://github.com/forbot26/lordevo-shop-mcp",
+  "readme": "https://shop.lordevo.com/llms.txt",
+  "runtime": "node",
+  "logo": "https://shop.lordevo.com/icon-192.png",
+  "author": "Lordevo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shop.lordevo.com/mcp"
+    }
+  ]
+}
