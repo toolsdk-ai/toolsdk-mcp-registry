@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "WavPolish Audio Forensics MCP Server",
+  "packageName": "wavpolish-mcp",
+  "description": "Zero-dependency offline ITU-R BS.1770-4 Integrated LUFS and 4x Hermite True Peak (dBTP) loudness meter, Spotify/YouTube/Apple Music/Podcast Loudness Penalty calculator, and 1024-point Hann FFT 16 kHz fake-lossless WAV and AI vocal harshness detector. Runs 100% locally with no API key required.",
+  "url": "https://github.com/fourgit/wavpolish-mcp",
+  "readme": "https://github.com/fourgit/wavpolish-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "fourgit",
+  "env": {}
+}
