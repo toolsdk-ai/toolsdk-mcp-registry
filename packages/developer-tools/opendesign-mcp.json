@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "OpenDesign MCP",
+  "packageName": "@mishafyi/opendesign-mcp",
+  "description": "Searches an offline index of 181,442 UI components, from every shadcn partner registry that publishes an index, the 21st.dev marketplace and UIverse.io, and says how each one installs.",
+  "url": "https://github.com/mishafyi/OpenDesign-MCP",
+  "readme": "https://github.com/mishafyi/OpenDesign-MCP#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
