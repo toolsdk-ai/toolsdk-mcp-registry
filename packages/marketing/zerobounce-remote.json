@@ -15,12 +15,7 @@
       "url": "https://mcp.zerobounce.net/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp:read",
-          "mcp:credits",
-          "mcp:write",
-          "mcp:warmup"
-        ]
+        "scopes": ["mcp:read", "mcp:credits", "mcp:write", "mcp:warmup"]
       }
     }
   ]
