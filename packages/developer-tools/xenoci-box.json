@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "XenoCI box",
+  "packageName": "@xenoci/box",
+  "description": "Builds, tests and screenshots iOS and Android apps for coding agents from any machine: iOS jobs run in Xcode on a real Mac, Android jobs on an emulator, and compile errors, test results and screenshots come back to the agent. Sign in with the login tool or set BOX_API_KEY.",
+  "url": "https://github.com/Xeno-CI/box-cli",
+  "readme": "https://github.com/Xeno-CI/box-cli#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "binArgs": [
+    "mcp"
+  ],
+  "env": {
+    "BOX_API_KEY": {
+      "description": "box API key for cloud agents; not needed after signing in with the login tool.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
