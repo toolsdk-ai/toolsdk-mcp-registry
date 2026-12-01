@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "OpenRadar",
+  "packageName": "@toolsdk-remote/openradar",
+  "description": "Searches an aggregated, deduplicated feed of job vacancies and freelance gigs collected from Telegram channels and 80+ ATS vendors, returning each lead with its original post URL, salary estimates and market aggregates.",
+  "url": "https://github.com/MikhailSagalaev/openradar",
+  "runtime": "node",
+  "license": "AGPL-3.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://openradar.fun/mcp"
+    }
+  ]
+}
