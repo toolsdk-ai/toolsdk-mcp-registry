@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Signal8",
+  "packageName": "@signal8ai/mcp",
+  "description": "Read-only SEC filing data and market data for US-listed companies: dilution snapshots (warrants, convertibles, shelf registrations, ATM programs, cash runway), insider and institutional ownership, congressional and executive-branch trades, FEC campaign finance, float, short interest, trading halts and reverse splits. The learning tools work without a key; the data tools need a Signal8 Pro API key ($29.50/month).",
+  "url": "https://github.com/signal8ai/signal8-mcp",
+  "readme": "https://github.com/signal8ai/signal8-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Signal8",
+  "env": {
+    "SIGNAL8_API_KEY": {
+      "description": "Signal8 API key, created at https://signal8.ai/developer/api-keys (included with Signal8 Pro).",
+      "required": true,
+      "secret": true
+    }
+  }
+}
