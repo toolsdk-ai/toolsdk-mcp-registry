@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "CoDesignFlo",
+  "packageName": "@toolsdk-remote/codesignflo",
+  "description": "Keeps Figma in sync with your Storybook and sends designers' Figma edits to your coding agent as exact changes (properties, layers, text, tokens). Each sync checks the code against the design. Sign in with GitHub or Figma; free for developers.",
+  "url": "https://github.com/orkestralai/codesignflo",
+  "readme": "https://codesignflo.com/docs/connect",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://codesignflo.com/icon-512.png",
+  "author": "OrkestralAI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://codesignflo.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
