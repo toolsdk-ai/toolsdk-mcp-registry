@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Internshala Jobs and Internships",
+  "packageName": "@mambalabsdev/mcp-internshala-jobs-internships",
+  "description": "MCP server for Internshala Jobs and Internships. India jobs and internships by category and city from public listing pages. Runs on Apify.",
+  "url": "https://github.com/mambalabsdev/mcp-internshala-jobs-internships",
+  "readme": "https://github.com/mambalabsdev/mcp-internshala-jobs-internships#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
