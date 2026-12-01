@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Image and PDF OCR",
+  "packageName": "@mambalabsdev/mcp-image-pdf-ocr",
+  "description": "MCP server for Image and PDF OCR: text from images and scanned PDF pages, one row per page.",
+  "url": "https://github.com/mambalabsdev/mcp-image-pdf-ocr",
+  "readme": "https://github.com/mambalabsdev/mcp-image-pdf-ocr#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
