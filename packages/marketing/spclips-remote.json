@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "SPclips",
+  "packageName": "@toolsdk-remote/spclips",
+  "description": "Turns Twitch and Kick clips into captioned 9:16 videos for TikTok, YouTube Shorts and Instagram Reels: finds the best moments of a Twitch VOD from chat reactions, processes clips into framed MP4s, edits them in plain language, makes covers and writes posting captions and hooks. Publishing and deleting always show a preview first. Requires the SPclips Pro plan; sign-up is free.",
+  "url": "https://spclips.com/connector",
+  "readme": "https://spclips.com/connector",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://spclips.com/logo-512.png",
+  "author": "Alexis AMZ",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spclips.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
