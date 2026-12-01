@@ -7,9 +7,7 @@
   "readme": "https://github.com/Xeno-CI/box-cli#readme",
   "runtime": "node",
   "license": "MIT",
-  "binArgs": [
-    "mcp"
-  ],
+  "binArgs": ["mcp"],
   "env": {
     "BOX_API_KEY": {
       "description": "box API key for cloud agents; not needed after signing in with the login tool.",
