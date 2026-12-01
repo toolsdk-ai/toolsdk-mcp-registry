@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "TikTok Discovery Change Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-tiktok-discovery-review",
+  "description": "Compare two dated TikTok samples, with engagement changes and original source links. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+  "readme": "https://howthtechnologyfactory.pro/products/tiktok-discovery-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

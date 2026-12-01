@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Jobs API - All Sources | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-jobs-api-all-sources",
+  "description": "Collect roles from supported careers platforms, with a common schema, change detection and reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+  "readme": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Employer Job Change Monitor | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-employer-job-change-monitor",
+  "description": "Review public Lever jobs entering a saved search, changing or needing a source check. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
+  "readme": "https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

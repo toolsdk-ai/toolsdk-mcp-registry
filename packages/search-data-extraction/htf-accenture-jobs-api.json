@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Accenture Jobs API | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-accenture-jobs-api",
+  "description": "Collect Accenture job listings as JSON or CSV, with change detection and hiring reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/accenture-jobs-api",
+  "readme": "https://howthtechnologyfactory.pro/products/accenture-jobs-api.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

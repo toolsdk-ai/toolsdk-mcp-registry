@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Instagram Content Test Planner | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-instagram-discovery",
+  "description": "Compare two public Instagram feeds, plan format tests and review three post pairs after publishing. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
+  "readme": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

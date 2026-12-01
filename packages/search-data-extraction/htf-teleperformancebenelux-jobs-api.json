@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Teleperformance Jobs API | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-teleperformancebenelux-jobs-api",
+  "description": "Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api",
+  "readme": "https://howthtechnologyfactory.pro/products/teleperformancebenelux-jobs-api.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

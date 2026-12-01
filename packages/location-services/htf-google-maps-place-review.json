@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Google Maps Place ID Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-google-maps-place-review",
+  "description": "Review supplied location rows before linking them to Google Maps. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/google-maps-place-review",
+  "readme": "https://howthtechnologyfactory.pro/products/google-maps-place-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

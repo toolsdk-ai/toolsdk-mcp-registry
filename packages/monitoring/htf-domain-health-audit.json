@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Domain Health Audit | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-domain-health-audit",
+  "description": "Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/domain-health-audit",
+  "readme": "https://howthtechnologyfactory.pro/products/domain-health-audit.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

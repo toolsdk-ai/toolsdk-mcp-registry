@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "llms.txt Generator | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-llms-txt-generator",
+  "description": "Generate llms.txt from a website's public pages and metadata. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/llms-txt-generator",
+  "readme": "https://howthtechnologyfactory.pro/products/llms-txt-generator.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
