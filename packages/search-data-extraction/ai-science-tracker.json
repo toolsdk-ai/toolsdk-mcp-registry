@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "ai-science-tracker",
+  "packageName": "@toolsdk-remote/ai-science-tracker",
+  "description": "Search a curated catalog of scientific discoveries enabled by AI, open research questions from recent papers, open math problems attacked by AI agents, and a global vulnerability dataset. Read-only, no authentication, CC BY 4.0 data.",
+  "url": "https://github.com/marcello-pichini/ai-science-tracker",
+  "readme": "https://github.com/marcello-pichini/ai-science-tracker/blob/main/mcp/README.md",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "logo": "https://aisciencetracker.org/assets/logo.png",
+  "author": "marcello-pichini",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aisciencetracker.org/mcp"
+    }
+  ]
+}
