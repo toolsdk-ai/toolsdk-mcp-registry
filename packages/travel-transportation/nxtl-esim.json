@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "NXTL eSIM",
+  "packageName": "@toolsdk-remote/nxtl-esim",
+  "description": "Official hosted MCP server of NXTL travel eSIM. Without sign-in: data rates and partner networks for 180+ countries, trip data estimates, eSIM device checks and set-up help. After OAuth sign-in: your NXTL balance, eSIMs, usage, orders and spending limits.",
+  "url": "https://github.com/nxtlsim/nxtl-esim-mcp",
+  "readme": "https://nxtlsim.com/mcp/",
+  "runtime": "node",
+  "logo": "https://raw.githubusercontent.com/nxtlsim/nxtl-esim-mcp/main/assets/nxtl-icon-dark-512.png",
+  "author": "NXTL",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
