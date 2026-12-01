@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "AutoWP",
+  "packageName": "@toolsdk-remote/autowp",
+  "description": "Official AutoWP server for WordPress content automation: list and inspect sites, create, tune and run automations, read runs and published posts, build and run workflows, manage WordPress settings and plugin options with undo, search domain names, and call AutoWP API & MCP market tools (Google search, SEO data, trends) paid per call from the AutoWP wallet. Needs an AutoWP account (free plan available).",
+  "url": "https://github.com/berkbirkan/autowp-mcp",
+  "readme": "https://github.com/berkbirkan/autowp-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "AutoWP",
+  "logo": "https://autowp.cloud/logo512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.autowp.cloud/mcp/autowp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "write", "market"]
+      }
+    }
+  ]
+}
