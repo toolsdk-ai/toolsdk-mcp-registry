@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "VfxSmith",
+  "packageName": "@toolsdk-remote/vfxsmith",
+  "description": "Search 245 MIT-licensed pixel art game VFX, generate or refine custom animated pixel effects with AI, and export PNG sprite sheets, JSON, GIF, Godot 4, and Unity 2D packs. Hosted remote server using browser OAuth.",
+  "url": "https://github.com/seraseraqqq/vfxsmith",
+  "readme": "https://vfxsmith.com/agents/",
+  "logo": "https://vfxsmith.com/assets/brand/favicon-512.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "VfxSmith",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vfxsmith.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "write"]
+      }
+    }
+  ]
+}
