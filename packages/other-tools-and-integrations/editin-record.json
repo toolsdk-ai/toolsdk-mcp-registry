@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "editin-record",
+  "packageName": "editin-record",
+  "packageVersion": "0.1.1",
+  "description": "Open-source AI screen recorder MCP: agents record 60 fps web demos with auto-zoom and 9:16.",
+  "url": "https://github.com/editin-labs/editin-record",
+  "readme": "https://github.com/editin-labs/editin-record#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "binArgs": [
+    "mcp"
+  ],
+  "env": {}
+}
