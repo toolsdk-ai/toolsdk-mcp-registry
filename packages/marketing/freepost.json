@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "Freepost",
+  "packageName": "@toolsdk-remote/freepost",
+  "description": "AI social media team for Chinese and global platforms: drafts a version of each post for Xiaohongshu, Douyin, X, Instagram and more (22 platforms to connect), you review, then it schedules and publishes from your own signed-in accounts. Publishing is live on 20 platforms today, including Xiaohongshu, Douyin, Instagram and X; Pinterest and Reddit can hold drafts. Hosted MCP with OAuth sign-in; Free plan with no credit card, paid plans from ¥39/month.",
+  "readme": "https://freepost.io/developers",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://freepost.io/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "accounts:read",
+          "posts:read",
+          "media:write",
+          "posts:write",
+          "publish:write",
+          "schedules:write"
+        ]
+      }
+    }
+  ]
+}
