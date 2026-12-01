@@ -1,0 +1,27 @@
+{
+  "type": "mcp-server",
+  "name": "ZeroBounce",
+  "packageName": "@zerobounce/mcp",
+  "description": "Official ZeroBounce MCP server: validate, score and find email addresses, clean lists in bulk, and run inbox placement tests and email warmup.",
+  "url": "https://github.com/zerobounce/zerobounce-mcp",
+  "readme": "https://github.com/zerobounce/zerobounce-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ZeroBounce",
+  "env": {
+    "ZEROBOUNCE_API_KEY": {
+      "description": "ZeroBounce API key.",
+      "required": true,
+      "secret": true
+    },
+    "ZEROBOUNCE_WARMUP_API_KEY": {
+      "description": "ZeroBounce Warmup API key; enables the Warmup tools.",
+      "required": false,
+      "secret": true
+    },
+    "ZEROBOUNCE_API_URL": {
+      "description": "ZeroBounce API base URL; defaults to the production API.",
+      "required": false
+    }
+  }
+}

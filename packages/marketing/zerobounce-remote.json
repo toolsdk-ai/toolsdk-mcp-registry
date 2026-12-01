@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "ZeroBounce (hosted)",
+  "packageName": "@toolsdk-remote/zerobounce",
+  "description": "Official hosted ZeroBounce MCP server with OAuth sign-in: validate, score and find email addresses, clean lists in bulk, and run inbox placement tests and email warmup.",
+  "url": "https://github.com/zerobounce/zerobounce-mcp",
+  "readme": "https://www.zerobounce.net/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ZeroBounce",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.zerobounce.net/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:credits", "mcp:write", "mcp:warmup"]
+      }
+    }
+  ]
+}
