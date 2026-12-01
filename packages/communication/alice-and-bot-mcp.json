@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "name": "Alice&Bot MCP Server",
+  "packageName": "alice-and-bot-mcp",
+  "description": "End-to-end encrypted MCP server for chatting with any AI agent from your phone or desktop via Alice&Bot.",
+  "url": "https://github.com/uriva/alice-and-bot/tree/main/mcp",
+  "readme": "https://aliceandbot.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://aliceandbot.com/icon-alice.png",
+  "author": "uriva",
+  "env": {}
+}
