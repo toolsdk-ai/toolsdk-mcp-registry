@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Strata",
+  "packageName": "@toolsdk-remote/strata",
+  "description": "Grades MetaTrader 5 expert advisors and trading-signal histories A-F with red flags (grid, martingale, held losers), compares systems and estimates prop-firm challenge pass odds. Tools: audit_system, compare_systems, prop_chance, list_prop_programmes, top_systems. Hosted Streamable HTTP endpoint; free tier without an account.",
+  "url": "https://github.com/crxscent/strata-kit",
+  "readme": "https://github.com/crxscent/strata-kit/blob/main/llms-install.md",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "crxscent",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stratatester.com/mcp"
+    }
+  ]
+}
