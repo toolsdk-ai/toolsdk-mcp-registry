@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Banner & Booth",
+  "packageName": "@toolsdk-remote/bannerandbooth",
+  "description": "Official hosted server for Banner & Booth, a U.S. trade show display printer. Plan, quote, proof and order booth kits, backdrops, table throws, banners and canopies: live catalog prices, booth plans against a budget and venue rules, the last day to order for a show date, artwork preflight, orders with artwork uploads or logo-only briefs, proof approval, hosted payment links and shipment tracking. No account or API key; test mode never charges, prints or ships.",
+  "url": "https://github.com/bannerandbooth/bannerandbooth",
+  "readme": "https://docs.bannerandbooth.com",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/bannerandbooth/bannerandbooth/main/plugins/bannerbooth/.claude-plugin/icon.png",
+  "author": "Banner & Booth",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.bannerandbooth.com/mcp"
+    }
+  ]
+}
