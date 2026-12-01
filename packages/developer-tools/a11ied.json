@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "a11ied",
+  "packageName": "a11ied",
+  "description": "Accessibility testing for coding agents. Looks up WCAG criteria, techniques, and ARIA patterns from the W3C sources, runs axe-core scans and reads the accessibility tree, drives the VoiceOver, NVDA, and TalkBack screen readers, and runs WCAG audits of a site, page, or mobile app with an HTML, Markdown, or JSON report. 37 tools.",
+  "url": "https://github.com/hypothesi/a11ied",
+  "readme": "https://hypothesi.github.io/a11ied/reference/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "binArgs": ["mcp"],
+  "env": {}
+}
