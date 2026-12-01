@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Memroot",
+  "packageName": "@toolsdk-remote/memroot",
+  "description": "Official remote MCP server for Memroot, one engineering memory shared by your coding agents and owned by you, your project and your team. Agents check Memroot before a task and get a small memory pack of only what matters, and save decisions, root causes, fixes, conventions and failed approaches with evidence and Git context. Sign in via OAuth in the browser; no API keys. Free plan, paid plans available. For the full experience in coding agents (automatic Memroot checks and session capture), run npx memroot setup.",
+  "readme": "https://memroot.dev/how-it-works",
+  "url": "https://memroot.dev",
+  "runtime": "node",
+  "author": "Memroot",
+  "logo": "https://memroot.dev/apple-icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.memroot.dev/mcp",
+      "auth": { "type": "oauth2", "scopes": ["memory.read", "memory.write"] }
+    }
+  ]
+}
