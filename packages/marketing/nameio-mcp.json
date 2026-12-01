@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "NameIO",
+  "packageName": "@toolsdk-remote/nameio-mcp",
+  "description": "Hosted OAuth 2.1 Streamable HTTP MCP server for multi-engine AI visibility tracking (ChatGPT, Gemini, Google AI Overviews, Perplexity, AI Mode), Google Search Console and GA4 diagnostics, SERP/keyword research, crawler-readiness checks, and reviewable page-fix drafts for ecommerce and lead-gen sites.",
+  "url": "https://github.com/ludditenoti-maker/nameio-plugin",
+  "readme": "https://getnameio.com/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://getnameio.com/transparent-logo.png",
+  "author": "NameIO",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.getnameio.com/mcp"
+    }
+  ]
+}
