@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Arteon Tools",
+  "packageName": "@toolsdk-remote/arteon-tools",
+  "description": "Free remote server with 8 read-only tools: convert about 1,200 units, count words and characters in 18 languages, score readability (Flesch, Flesch-Kincaid, Gunning FOG), check WCAG 2.2 contrast, convert colors between 37 formats and convert Roman numerals. No account or API key, 60 requests per minute per IP.",
+  "url": "https://arteontools.com/ai-assistants",
+  "readme": "https://github.com/OskarWiktor/arteontools#readme",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Arteon",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arteontools.com/mcp"
+    }
+  ]
+}
