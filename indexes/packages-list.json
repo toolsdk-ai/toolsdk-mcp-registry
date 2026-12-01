@@ -59229,10 +59229,6 @@
     "path": "search-data-extraction/shop-nobi.json",
     "category": "search-data-extraction"
   },
-  "@toolsdk-remote/shortformkit-mcp": {
-    "path": "search-data-extraction/shortformkit-mcp.json",
-    "category": "search-data-extraction"
-  },
   "@toolsdk-remote/signatoro": {
     "path": "communication/signatoro.json",
     "category": "communication"
@@ -62636,5 +62632,449 @@
   "sprutmonitor-mcp": {
     "path": "security/sprutmonitor-mcp.json",
     "category": "security"
+  },
+  "@chanmeng666/archlang-mcp": {
+    "path": "art-and-culture/archlang-mcp.json",
+    "category": "art-and-culture"
+  },
+  "@geekflare/mcp": {
+    "path": "search-data-extraction/geekflare-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-aliexpress-search-products": {
+    "path": "search-data-extraction/mambalabsdev-mcp-aliexpress-search-products.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-court-docket-monitor": {
+    "path": "search-data-extraction/mambalabsdev-mcp-court-docket-monitor.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-dailymotion-video-search": {
+    "path": "search-data-extraction/mambalabsdev-mcp-dailymotion-video-search.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-europages-suppliers": {
+    "path": "search-data-extraction/mambalabsdev-mcp-europages-suppliers.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-fda-clearance-recall-monitor": {
+    "path": "search-data-extraction/mambalabsdev-mcp-fda-clearance-recall-monitor.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-github-repo-search": {
+    "path": "search-data-extraction/mambalabsdev-mcp-github-repo-search.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-hubspot-salesforce-partner-directory": {
+    "path": "search-data-extraction/mambalabsdev-mcp-hubspot-salesforce-partner-directory.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-image-pdf-ocr": {
+    "path": "search-data-extraction/mambalabsdev-mcp-image-pdf-ocr.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-likee-creators-videos": {
+    "path": "search-data-extraction/mambalabsdev-mcp-likee-creators-videos.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-luma-events-scraper": {
+    "path": "search-data-extraction/mambalabsdev-mcp-luma-events-scraper.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-pagespeed-insights-bulk-audit": {
+    "path": "search-data-extraction/mambalabsdev-mcp-pagespeed-insights-bulk-audit.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-podcast-ratings-chart-ranks": {
+    "path": "search-data-extraction/mambalabsdev-mcp-podcast-ratings-chart-ranks.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-remote-job-boards-feed": {
+    "path": "search-data-extraction/mambalabsdev-mcp-remote-job-boards-feed.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-sanctions-list-screening": {
+    "path": "search-data-extraction/mambalabsdev-mcp-sanctions-list-screening.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-sec-form4-insider-trades": {
+    "path": "search-data-extraction/mambalabsdev-mcp-sec-form4-insider-trades.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-spain-company-directory": {
+    "path": "search-data-extraction/mambalabsdev-mcp-spain-company-directory.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-tatoeba-sentences": {
+    "path": "search-data-extraction/mambalabsdev-mcp-tatoeba-sentences.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-tcgplayer-card-prices": {
+    "path": "search-data-extraction/mambalabsdev-mcp-tcgplayer-card-prices.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-tiktok-shop-products": {
+    "path": "search-data-extraction/mambalabsdev-mcp-tiktok-shop-products.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-zone-file-dropped-domains": {
+    "path": "search-data-extraction/mambalabsdev-mcp-zone-file-dropped-domains.json",
+    "category": "search-data-extraction"
+  },
+  "@mishafyi/opendesign-mcp": {
+    "path": "developer-tools/opendesign-mcp.json",
+    "category": "developer-tools"
+  },
+  "@mishafyi/openfigma-mcp": {
+    "path": "art-and-culture/openfigma-mcp.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/agent-desk": {
+    "path": "other-tools-and-integrations/agent-desk.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/ai-science-tracker": {
+    "path": "search-data-extraction/ai-science-tracker.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/arteon-tools": {
+    "path": "other-tools-and-integrations/arteon-tools.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/assetfeed": {
+    "path": "finance-fintech/assetfeed.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/autowp": {
+    "path": "marketing/autowp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/blindoracle": {
+    "path": "finance-fintech/blindoracle.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/codesignflo": {
+    "path": "developer-tools/toolsdk-remote-codesignflo.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/com-simowl-esim": {
+    "path": "travel-transportation/simowl-esim.json",
+    "category": "travel-transportation"
+  },
+  "@toolsdk-remote/crossref-papers-doi-lookup-mcp": {
+    "path": "search-data-extraction/crossref-papers-doi-lookup-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/cue-queue": {
+    "path": "knowledge-memory/toolsdk-remote-cue-queue.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/cygnix-seo-mcp": {
+    "path": "marketing/cygnix-seo-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/dash-mcp": {
+    "path": "aggregators/dash-mcp.json",
+    "category": "aggregators"
+  },
+  "@toolsdk-remote/dino-markets": {
+    "path": "sports/dino-markets.json",
+    "category": "sports"
+  },
+  "@toolsdk-remote/dns-lookup-mcp": {
+    "path": "developer-tools/dns-lookup-mcp.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/feraterra-mcp": {
+    "path": "finance-fintech/feraterra-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/forms": {
+    "path": "other-tools-and-integrations/forms.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/freepost": {
+    "path": "marketing/freepost.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-accenture-jobs-api": {
+    "path": "search-data-extraction/htf-accenture-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-bankofamerica-jobs-api": {
+    "path": "search-data-extraction/htf-bankofamerica-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-domain-health-audit": {
+    "path": "monitoring/htf-domain-health-audit.json",
+    "category": "monitoring"
+  },
+  "@toolsdk-remote/htf-dropbox-jobs-api": {
+    "path": "search-data-extraction/htf-dropbox-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-email-domain-checker": {
+    "path": "security/htf-email-domain-checker.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/htf-employer-job-change-monitor": {
+    "path": "search-data-extraction/htf-employer-job-change-monitor.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-facebook-post-change-review": {
+    "path": "marketing/htf-facebook-post-change-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-food-venue-review": {
+    "path": "location-services/htf-food-venue-review.json",
+    "category": "location-services"
+  },
+  "@toolsdk-remote/htf-google-maps-place-review": {
+    "path": "location-services/htf-google-maps-place-review.json",
+    "category": "location-services"
+  },
+  "@toolsdk-remote/htf-google-search-position-review": {
+    "path": "marketing/htf-google-search-position-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-homedepot-jobs-api": {
+    "path": "search-data-extraction/htf-homedepot-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-iban-validator": {
+    "path": "finance-fintech/htf-iban-validator.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/htf-instagram-discovery": {
+    "path": "marketing/htf-instagram-discovery.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-jobs-api-all-sources": {
+    "path": "search-data-extraction/htf-jobs-api-all-sources.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-legal-entity-identity-review": {
+    "path": "search-data-extraction/htf-legal-entity-identity-review.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-llms-txt-checker": {
+    "path": "marketing/htf-llms-txt-checker.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-llms-txt-generator": {
+    "path": "marketing/htf-llms-txt-generator.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-llms-txt-suite": {
+    "path": "marketing/htf-llms-txt-suite.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-lowes-jobs-api": {
+    "path": "search-data-extraction/htf-lowes-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-pdf-toolkit": {
+    "path": "file-systems/htf-pdf-toolkit.json",
+    "category": "file-systems"
+  },
+  "@toolsdk-remote/htf-sanctions-screening": {
+    "path": "finance-fintech/htf-sanctions-screening.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/htf-taketwo-jobs-api": {
+    "path": "search-data-extraction/htf-taketwo-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-target-jobs-api": {
+    "path": "search-data-extraction/htf-target-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-tech-stack-detector": {
+    "path": "search-data-extraction/htf-tech-stack-detector.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-teleperformancebenelux-jobs-api": {
+    "path": "search-data-extraction/htf-teleperformancebenelux-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-tiktok-discovery-review": {
+    "path": "marketing/htf-tiktok-discovery-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-tripadvisor-jobs-api": {
+    "path": "search-data-extraction/htf-tripadvisor-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-twilio-jobs-api": {
+    "path": "search-data-extraction/htf-twilio-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-ups-jobs-api": {
+    "path": "search-data-extraction/htf-ups-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-walmart-jobs-api": {
+    "path": "search-data-extraction/htf-walmart-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-website-business-contact-review": {
+    "path": "marketing/htf-website-business-contact-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-wellsfargo-jobs-api": {
+    "path": "search-data-extraction/htf-wellsfargo-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-wise-jobs-api": {
+    "path": "search-data-extraction/htf-wise-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-workday-jobs-api": {
+    "path": "search-data-extraction/htf-workday-jobs-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-youtube-video-review": {
+    "path": "marketing/htf-youtube-video-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/humancalls": {
+    "path": "communication/humancalls.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/inkdraft-ipad": {
+    "path": "knowledge-memory/inkdraft-ipad.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/johnvc-google-flights": {
+    "path": "travel-transportation/johnvc-google-flights.json",
+    "category": "travel-transportation"
+  },
+  "@toolsdk-remote/kite": {
+    "path": "developer-tools/kite.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/konverter-pro": {
+    "path": "finance-fintech/konverter-pro.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/linkgents": {
+    "path": "communication/linkgents.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/memroot": {
+    "path": "knowledge-memory/toolsdk-remote-memroot.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/nameio-mcp": {
+    "path": "marketing/nameio-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/nubbo": {
+    "path": "file-systems/nubbo.json",
+    "category": "file-systems"
+  },
+  "@toolsdk-remote/ours-meme": {
+    "path": "finance-fintech/ours-meme.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/perklo": {
+    "path": "uncategorized/perklo.json",
+    "category": "uncategorized"
+  },
+  "@toolsdk-remote/phone-number-validator-mcp": {
+    "path": "search-data-extraction/phone-number-validator-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/pinnfeed": {
+    "path": "sports/pinnfeed.json",
+    "category": "sports"
+  },
+  "@toolsdk-remote/quanta1810-mcp": {
+    "path": "marketing/toolsdk-remote-quanta1810-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/questionpunk": {
+    "path": "other-tools-and-integrations/questionpunk.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/rapvideoai": {
+    "path": "art-and-culture/rapvideoai.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/sandscale": {
+    "path": "code-execution/sandscale.json",
+    "category": "code-execution"
+  },
+  "@toolsdk-remote/sonnaru-human-help": {
+    "path": "other-tools-and-integrations/sonnaru-human-help.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/strata": {
+    "path": "finance-fintech/strata-remote.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/tech-stack-detector-mcp": {
+    "path": "search-data-extraction/tech-stack-detector-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/valorbrain": {
+    "path": "knowledge-memory/valorbrain.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/vfxsmith": {
+    "path": "gaming/vfxsmith.json",
+    "category": "gaming"
+  },
+  "@toolsdk-remote/wikipedia-search-mcp": {
+    "path": "search-data-extraction/wikipedia-search-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/youtubetranscriptapi": {
+    "path": "search-data-extraction/youtubetranscriptapi.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/zerobounce": {
+    "path": "marketing/zerobounce-remote.json",
+    "category": "marketing"
+  },
+  "@zerobounce/mcp": {
+    "path": "marketing/zerobounce-mcp.json",
+    "category": "marketing"
+  },
+  "a11ied": {
+    "path": "developer-tools/a11ied.json",
+    "category": "developer-tools"
+  },
+  "alice-and-bot-mcp": {
+    "path": "communication/alice-and-bot-mcp.json",
+    "category": "communication"
+  },
+  "amazon-data-api-mcp": {
+    "path": "search-data-extraction/amazon-data-api-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "editin-record": {
+    "path": "other-tools-and-integrations/editin-record.json",
+    "category": "other-tools-and-integrations"
+  },
+  "enhancephoto-mcp": {
+    "path": "art-and-culture/enhancephoto-mcp.json",
+    "category": "art-and-culture"
+  },
+  "klar-mcp": {
+    "path": "developer-tools/klar-mcp.json",
+    "category": "developer-tools"
+  },
+  "outscraper-mcp": {
+    "path": "search-data-extraction/outscraper-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "restockcheck-mcp": {
+    "path": "monitoring/restockcheck-mcp.json",
+    "category": "monitoring"
+  },
+  "wavpolish-mcp": {
+    "path": "art-and-culture/wavpolish-mcp.json",
+    "category": "art-and-culture"
   }
 }

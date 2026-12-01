@@ -575,7 +575,8 @@
       "@toolsdk-remote/kling-ai-china",
       "@toolsdk-remote/kling-ai-global",
       "@toolsdk-remote/maru-japan-hands",
-      "@toolsdk-remote/mooncalendar"
+      "@toolsdk-remote/mooncalendar",
+      "@toolsdk-remote/perklo"
     ]
   },
   "aggregators": {
@@ -683,7 +684,8 @@
       "@toolsdk-remote/openany",
       "@toolsdk-remote/varosity",
       "@toolsdk-remote/agentnexus",
-      "@toolsdk-remote/viasocket"
+      "@toolsdk-remote/viasocket",
+      "@toolsdk-remote/dash-mcp"
     ]
   },
   "art-and-culture": {
@@ -864,7 +866,12 @@
       "@toolsdk-remote/pepys-transcribe",
       "@toolsdk-remote/tesseract",
       "@toolsdk-remote/tesseract-decks-and-designs",
-      "@toolsdk-remote/vertov"
+      "@toolsdk-remote/vertov",
+      "@chanmeng666/archlang-mcp",
+      "@mishafyi/openfigma-mcp",
+      "@toolsdk-remote/rapvideoai",
+      "enhancephoto-mcp",
+      "wavpolish-mcp"
     ]
   },
   "browser-automation": {
@@ -1290,7 +1297,8 @@
       "@yepcode/mcp-server",
       "safe-local-python-executor",
       "jupyter_mcp_server",
-      "@toolsdk-remote/code-interpreter-agent-by-nova-civai"
+      "@toolsdk-remote/code-interpreter-agent-by-nova-civai",
+      "@toolsdk-remote/sandscale"
     ]
   },
   "coding-agents": {
@@ -1793,7 +1801,10 @@
       "@toolsdk-remote/msg91",
       "@toolsdk-remote/postkeep",
       "messaging-mcp",
-      "silicon-teahouse"
+      "silicon-teahouse",
+      "@toolsdk-remote/humancalls",
+      "@toolsdk-remote/linkgents",
+      "alice-and-bot-mcp"
     ]
   },
   "customer-data-platforms": {
@@ -2629,7 +2640,13 @@
       "behave",
       "@toolsdk-remote/a1-gallery",
       "@toolsdk-remote/creator-desk-machine-products",
-      "@toolsdk-remote/ollav"
+      "@toolsdk-remote/ollav",
+      "@mishafyi/opendesign-mcp",
+      "@toolsdk-remote/codesignflo",
+      "@toolsdk-remote/dns-lookup-mcp",
+      "@toolsdk-remote/kite",
+      "a11ied",
+      "klar-mcp"
     ]
   },
   "data-science-tools": {
@@ -2928,7 +2945,9 @@
       "msglens-cli",
       "@toolsdk-remote/agentdrive-mcp",
       "@toolsdk-remote/converter-studio",
-      "mcp-server-paperless"
+      "mcp-server-paperless",
+      "@toolsdk-remote/htf-pdf-toolkit",
+      "@toolsdk-remote/nubbo"
     ]
   },
   "finance-fintech": {
@@ -3359,7 +3378,15 @@
       "@toolsdk-remote/taxrail",
       "@toolsdk-remote/tradeflags-mcp",
       "@toolsdk-remote/x402-company-data",
-      "alphasift"
+      "alphasift",
+      "@toolsdk-remote/assetfeed",
+      "@toolsdk-remote/blindoracle",
+      "@toolsdk-remote/feraterra-mcp",
+      "@toolsdk-remote/htf-iban-validator",
+      "@toolsdk-remote/htf-sanctions-screening",
+      "@toolsdk-remote/konverter-pro",
+      "@toolsdk-remote/ours-meme",
+      "@toolsdk-remote/strata"
     ]
   },
   "gaming": {
@@ -3420,7 +3447,8 @@
       "@toolsdk-remote/tickermint-mcp",
       "@toolsdk-remote/the-commons-live-games",
       "@toolsdk-remote/ripseek",
-      "avatarsay-mcp"
+      "avatarsay-mcp",
+      "@toolsdk-remote/vfxsmith"
     ]
   },
   "knowledge-memory": {
@@ -3681,7 +3709,11 @@
       "@calypsohq/elephant-mcp-server",
       "@toolsdk-remote/elephant-by-calypso",
       "@toolsdk-remote/liliphant",
-      "@toolsdk-remote/smartdrugs"
+      "@toolsdk-remote/smartdrugs",
+      "@toolsdk-remote/cue-queue",
+      "@toolsdk-remote/inkdraft-ipad",
+      "@toolsdk-remote/memroot",
+      "@toolsdk-remote/valorbrain"
     ]
   },
   "location-services": {
@@ -3772,7 +3804,9 @@
       "@toolsdk-remote/fonciq",
       "@toolsdk-remote/nextup-walk-in",
       "@toolsdk-remote/restaurant-health-inspection-scores-mcp",
-      "@toolsdk-remote/snow-depth-snowpack-snotel-mcp"
+      "@toolsdk-remote/snow-depth-snowpack-snotel-mcp",
+      "@toolsdk-remote/htf-food-venue-review",
+      "@toolsdk-remote/htf-google-maps-place-review"
     ]
   },
   "marketing": {
@@ -4040,7 +4074,23 @@
       "@toolsdk-remote/vadyu",
       "@toolsdk-remote/variafy",
       "@toolsdk-remote/viralswipefile",
-      "@toolsdk-remote/volutiontechnology-app-store-tools"
+      "@toolsdk-remote/volutiontechnology-app-store-tools",
+      "@toolsdk-remote/autowp",
+      "@toolsdk-remote/cygnix-seo-mcp",
+      "@toolsdk-remote/freepost",
+      "@toolsdk-remote/htf-facebook-post-change-review",
+      "@toolsdk-remote/htf-google-search-position-review",
+      "@toolsdk-remote/htf-instagram-discovery",
+      "@toolsdk-remote/htf-llms-txt-checker",
+      "@toolsdk-remote/htf-llms-txt-generator",
+      "@toolsdk-remote/htf-llms-txt-suite",
+      "@toolsdk-remote/htf-tiktok-discovery-review",
+      "@toolsdk-remote/htf-website-business-contact-review",
+      "@toolsdk-remote/htf-youtube-video-review",
+      "@toolsdk-remote/nameio-mcp",
+      "@toolsdk-remote/quanta1810-mcp",
+      "@toolsdk-remote/zerobounce",
+      "@zerobounce/mcp"
     ]
   },
   "monitoring": {
@@ -4133,7 +4183,9 @@
       "@toolsdk-remote/connecty",
       "@toolsdk-remote/runheed",
       "@lfg-labs/t3-watch",
-      "@toolsdk-remote/hearl"
+      "@toolsdk-remote/hearl",
+      "@toolsdk-remote/htf-domain-health-audit",
+      "restockcheck-mcp"
     ]
   },
   "search-data-extraction": {
@@ -4626,7 +4678,6 @@
       "@toolsdk-remote/nexscope",
       "@toolsdk-remote/scrapersocial",
       "@toolsdk-remote/shop-nobi",
-      "@toolsdk-remote/shortformkit-mcp",
       "@toolsdk-remote/sourcey",
       "desearch-mcp-server",
       "@toolsdk-remote/ayhire",
@@ -4892,7 +4943,55 @@
       "@toolsdk-remote/webfetch-run",
       "citeguard-mcp",
       "domain-discovery-mcp",
-      "media-transcript-mcp"
+      "media-transcript-mcp",
+      "@geekflare/mcp",
+      "@mambalabsdev/mcp-aliexpress-search-products",
+      "@mambalabsdev/mcp-court-docket-monitor",
+      "@mambalabsdev/mcp-dailymotion-video-search",
+      "@mambalabsdev/mcp-europages-suppliers",
+      "@mambalabsdev/mcp-fda-clearance-recall-monitor",
+      "@mambalabsdev/mcp-github-repo-search",
+      "@mambalabsdev/mcp-hubspot-salesforce-partner-directory",
+      "@mambalabsdev/mcp-image-pdf-ocr",
+      "@mambalabsdev/mcp-likee-creators-videos",
+      "@mambalabsdev/mcp-luma-events-scraper",
+      "@mambalabsdev/mcp-pagespeed-insights-bulk-audit",
+      "@mambalabsdev/mcp-podcast-ratings-chart-ranks",
+      "@mambalabsdev/mcp-remote-job-boards-feed",
+      "@mambalabsdev/mcp-sanctions-list-screening",
+      "@mambalabsdev/mcp-sec-form4-insider-trades",
+      "@mambalabsdev/mcp-spain-company-directory",
+      "@mambalabsdev/mcp-tatoeba-sentences",
+      "@mambalabsdev/mcp-tcgplayer-card-prices",
+      "@mambalabsdev/mcp-tiktok-shop-products",
+      "@mambalabsdev/mcp-zone-file-dropped-domains",
+      "@toolsdk-remote/ai-science-tracker",
+      "@toolsdk-remote/crossref-papers-doi-lookup-mcp",
+      "@toolsdk-remote/htf-accenture-jobs-api",
+      "@toolsdk-remote/htf-bankofamerica-jobs-api",
+      "@toolsdk-remote/htf-dropbox-jobs-api",
+      "@toolsdk-remote/htf-employer-job-change-monitor",
+      "@toolsdk-remote/htf-homedepot-jobs-api",
+      "@toolsdk-remote/htf-jobs-api-all-sources",
+      "@toolsdk-remote/htf-legal-entity-identity-review",
+      "@toolsdk-remote/htf-lowes-jobs-api",
+      "@toolsdk-remote/htf-taketwo-jobs-api",
+      "@toolsdk-remote/htf-target-jobs-api",
+      "@toolsdk-remote/htf-tech-stack-detector",
+      "@toolsdk-remote/htf-teleperformancebenelux-jobs-api",
+      "@toolsdk-remote/htf-tripadvisor-jobs-api",
+      "@toolsdk-remote/htf-twilio-jobs-api",
+      "@toolsdk-remote/htf-ups-jobs-api",
+      "@toolsdk-remote/htf-walmart-jobs-api",
+      "@toolsdk-remote/htf-wellsfargo-jobs-api",
+      "@toolsdk-remote/htf-wise-jobs-api",
+      "@toolsdk-remote/htf-workday-jobs-api",
+      "@toolsdk-remote/phone-number-validator-mcp",
+      "@toolsdk-remote/tech-stack-detector-mcp",
+      "@toolsdk-remote/wikipedia-search-mcp",
+      "@toolsdk-remote/youtubetranscriptapi",
+      "amazon-data-api-mcp",
+      "outscraper-mcp"
     ]
   },
   "security": {
@@ -5081,7 +5180,8 @@
       "@toolsdk-remote/sortance-mcp",
       "@toolsdk-remote/the-network-tools",
       "caelo",
-      "sprutmonitor-mcp"
+      "sprutmonitor-mcp",
+      "@toolsdk-remote/htf-email-domain-checker"
     ]
   },
   "sports": {
@@ -5118,7 +5218,9 @@
       "@toolsdk-remote/splyt",
       "@toolsdk-remote/golviva",
       "@toolsdk-remote/nexrex",
-      "odds-api-mcp-server"
+      "odds-api-mcp-server",
+      "@toolsdk-remote/dino-markets",
+      "@toolsdk-remote/pinnfeed"
     ]
   },
   "support-service-management": {
@@ -5313,7 +5415,9 @@
       "@toolsdk-remote/terudo",
       "@toolsdk-remote/flightseatmap",
       "@toolsdk-remote/iquota-hotels",
-      "@toolsdk-remote/stickerbyvin"
+      "@toolsdk-remote/stickerbyvin",
+      "@toolsdk-remote/com-simowl-esim",
+      "@toolsdk-remote/johnvc-google-flights"
     ]
   },
   "version-control": {
@@ -6329,7 +6433,13 @@
       "@toolsdk-remote/dock",
       "@toolsdk-remote/gradium-mcp",
       "@toolsdk-remote/ingredient-convert-mcp",
-      "@toolsdk-remote/newkitchenai"
+      "@toolsdk-remote/newkitchenai",
+      "@toolsdk-remote/agent-desk",
+      "@toolsdk-remote/arteon-tools",
+      "@toolsdk-remote/forms",
+      "@toolsdk-remote/questionpunk",
+      "@toolsdk-remote/sonnaru-human-help",
+      "editin-record"
     ]
   }
 }
