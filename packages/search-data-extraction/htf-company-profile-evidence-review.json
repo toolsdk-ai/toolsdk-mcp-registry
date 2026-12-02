@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Company Profile Evidence Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-company-profile-evidence-review",
+  "description": "Review company links, listed websites and dated staffing figures with source evidence. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/company-profile-evidence-review",
+  "readme": "https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/company-profile-evidence-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

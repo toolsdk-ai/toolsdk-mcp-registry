@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Professional People Evidence Search | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-professional-people-evidence-search",
+  "description": "Find a bounded list of people with public employer evidence and a source link for each match. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/professional-people-evidence-search",
+  "readme": "https://howthtechnologyfactory.pro/products/professional-people-evidence-search.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
