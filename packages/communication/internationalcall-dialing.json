@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "InternationalCall.co Dialing",
+  "packageName": "@toolsdk-remote/internationalcall-dialing",
+  "description": "Read-only, unauthenticated tools from InternationalCall.co: the exact digits to dial any international number from a given country, the per-minute price of a call from the browser, and official numbers that answer callers abroad (banks, tax offices, pensions, consulates).",
+  "url": "https://github.com/founden-bot/internationalcall-mcp",
+  "readme": "https://github.com/founden-bot/internationalcall-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://internationalcall.co/api/mcp"
+    }
+  ]
+}
