@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Farmacia Premier",
+  "packageName": "@toolsdk-remote/farmacia-premier",
+  "description": "Anonymous public catalog for Farmacia Premier in Mexico. Five tools search products, show current MXN prices and stock, compare catalog brands, explain delivery/payment options, and return website cart links for eligible products. No customer accounts, order history, order placement or payments. Prescription products are flagged and excluded from generated cart links; no medical advice.",
+  "url": "https://farmapremier.com/compra-con-tu-asistente",
+  "readme": "https://farmapremier.com/compra-con-tu-asistente",
+  "runtime": "python",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://farmapremier.com/api/mcp"
+    }
+  ]
+}
