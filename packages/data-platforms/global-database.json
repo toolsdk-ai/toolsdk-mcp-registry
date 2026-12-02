@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Global Database",
+  "packageName": "@toolsdk-remote/global-database",
+  "description": "Official hosted MCP server for Global Database: company data from 400+ official registries. Company profiles, financials, ownership and group structure, directors, digital insights, people search and contact enrichment, prospecting, and KYB/compliance checks. Sign in with OAuth 2.1.",
+  "url": "https://github.com/global-database/mcp-server",
+  "readme": "https://github.com/global-database/mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/global-database/mcp-server/main/logo.png",
+  "author": "Global Database",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.globaldatabase.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
