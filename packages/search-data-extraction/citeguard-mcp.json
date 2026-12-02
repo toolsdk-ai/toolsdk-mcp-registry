@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "CiteGuard MCP",
   "packageName": "citeguard-mcp",
-  "packageVersion": "0.1.2",
+  "packageVersion": "0.1.9",
   "bin": "citeguard-mcp",
   "binArgs": ["serve"],
   "description": "Zero-dependency MCP server and CLI that verifies DOIs, PubMed PMIDs, and arXiv IDs across Crossref, DataCite, PubMed, OpenAlex, and arXiv, catching LLM chimera metadata hallucinations and retracted papers.",
