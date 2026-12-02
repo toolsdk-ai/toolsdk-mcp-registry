@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Wikidata Company Facts",
+  "packageName": "@mambalabsdev/mcp-wikidata-company-facts",
+  "description": "MCP server for Wikidata Company Facts: company facts by name, domain, or Wikidata ID.",
+  "url": "https://github.com/mambalabsdev/mcp-wikidata-company-facts",
+  "readme": "https://github.com/mambalabsdev/mcp-wikidata-company-facts#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
