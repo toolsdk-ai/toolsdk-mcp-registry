@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "China Snapshot",
+  "packageName": "@toolsdk-remote/china-snapshot",
+  "description": "Hosted MCP server for dated, sourced Chinese government publications, official indicator prints (CPI, PPI, LPR, PMI) and platform attention, bilingual, each record with a first-party source URL. Listing tools needs no key; calling tools needs a free API key sent as an Authorization Bearer header.",
+  "url": "https://github.com/tristan-mcinnis/china-snapshot-mcp",
+  "readme": "https://china-snapshot.com/docs/mcp/overview",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://china-snapshot.com/api/mcp"
+    }
+  ]
+}
