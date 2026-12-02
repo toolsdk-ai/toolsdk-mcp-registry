@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "HN Who Is Hiring Jobs",
+  "packageName": "@mambalabsdev/mcp-hn-who-is-hiring-jobs",
+  "description": "MCP server for Hacker News Who Is Hiring Jobs: job posts from the monthly HN hiring threads as rows.",
+  "url": "https://github.com/mambalabsdev/mcp-hn-who-is-hiring-jobs",
+  "readme": "https://github.com/mambalabsdev/mcp-hn-who-is-hiring-jobs#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
