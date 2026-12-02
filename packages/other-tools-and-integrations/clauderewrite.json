@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "ClaudeRewrite",
+  "packageName": "@toolsdk-remote/clauderewrite",
+  "description": "Hosted MCP server with one tool, rewrite_text, that rewrites text in fresh wording with a non-Claude model and strips hidden characters. OAuth sign-in; free allowance, then paid plans.",
+  "url": "https://github.com/aidevelopers2/claudeclear-mcp",
+  "readme": "https://removeclaudewatermark.com/docs/mcp",
+  "runtime": "node",
+  "author": "ClaudeRewrite",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://removeclaudewatermark.com/api/mcp",
+      "auth": { "type": "oauth2", "scopes": ["rewrite"] }
+    }
+  ]
+}
