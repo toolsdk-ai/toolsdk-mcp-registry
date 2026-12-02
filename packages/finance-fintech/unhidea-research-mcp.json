@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "UnHideA Research MCP",
+  "packageName": "@toolsdk-remote/unhidea-research-mcp",
+  "description": "Remote Streamable HTTP MCP server providing 14 Wall Street equity research tools: institutional broker briefs, cross-bank company packs, sourced rating and target-price history, and point-in-time research replay. Authenticates with OAuth 2.0 Dynamic Client Registration or Bearer key.",
+  "url": "https://github.com/lijiumixin/unhidea-research-mcp",
+  "readme": "https://unhidea.com/en/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "UnHideA",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.unhidea.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
