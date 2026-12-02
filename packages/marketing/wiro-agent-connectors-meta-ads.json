@@ -10,9 +10,7 @@
   "license": "MIT",
   "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
   "author": "Wiro AI",
-  "binArgs": [
-    "meta-ads"
-  ],
+  "binArgs": ["meta-ads"],
   "env": {
     "META_ADS_ACCESS_TOKEN": {
       "description": "User access token from your own Meta app's sign-in. Set this or META_ADS_SYSTEMUSERTOKEN.",

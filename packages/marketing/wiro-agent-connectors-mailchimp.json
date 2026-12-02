@@ -10,9 +10,7 @@
   "license": "MIT",
   "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
   "author": "Wiro AI",
-  "binArgs": [
-    "mailchimp"
-  ],
+  "binArgs": ["mailchimp"],
   "env": {
     "MAILCHIMP_APIKEY": {
       "description": "Mailchimp API key, the whole key including its data center suffix such as -us19. Set this, or MAILCHIMP_ACCESS_TOKEN with MAILCHIMP_SERVER.",

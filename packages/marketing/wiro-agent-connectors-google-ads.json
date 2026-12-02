@@ -10,9 +10,7 @@
   "license": "MIT",
   "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
   "author": "Wiro AI",
-  "binArgs": [
-    "google-ads"
-  ],
+  "binArgs": ["google-ads"],
   "env": {
     "GOOGLE_ADS_ACCESS_TOKEN": {
       "description": "Google OAuth access token for a Google account with access to the Google Ads accounts, with the adwords scope (and the datamanager scope for the audience and conversion upload tools).",

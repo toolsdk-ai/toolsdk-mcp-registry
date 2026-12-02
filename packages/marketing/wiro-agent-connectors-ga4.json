@@ -10,9 +10,7 @@
   "license": "MIT",
   "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
   "author": "Wiro AI",
-  "binArgs": [
-    "ga4"
-  ],
+  "binArgs": ["ga4"],
   "env": {
     "GA4_ACCESS_TOKEN": {
       "description": "Google OAuth access token for a Google account that can open the properties, with the analytics.readonly and analytics.edit scopes.",
