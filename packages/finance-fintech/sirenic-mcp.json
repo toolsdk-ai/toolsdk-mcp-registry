@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Sirenic",
+  "packageName": "sirenic-mcp",
+  "description": "Company data from the official French and European registers for AI agents: search, profiles, filed accounts, KYB files, sanctions screening, VAT and IBAN checks. Calls are paid with a Sirenic API key (150 free calls a month).",
+  "url": "https://github.com/sirenic-eu/sirenic-mcp",
+  "readme": "https://github.com/sirenic-eu/sirenic-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://api.sirenic.eu/logo.png",
+  "author": "Sirenic",
+  "env": {
+    "SIRENIC_API_KEY": {
+      "description": "Sirenic API key (srn_live_...), free by email without a card at https://api.sirenic.eu/compte: 150 calls a month, then prepaid credits. Without a key, tools are listed and a paid call returns its price without paying.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
