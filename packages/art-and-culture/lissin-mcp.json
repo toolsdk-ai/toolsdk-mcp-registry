@@ -13,11 +13,7 @@
       "url": "https://api.lissin.com/api/v1/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "account:read",
-          "audio:create",
-          "audio:read"
-        ]
+        "scopes": ["account:read", "audio:create", "audio:read"]
       }
     }
   ]
