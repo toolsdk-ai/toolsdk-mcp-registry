@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "OursMeme Binance Agentic Wallet MCP",
+  "packageName": "@toolsdk-remote/ours-meme-baw",
+  "description": "Dedicated 50-tool remote Streamable HTTP MCP server for trading BTC, ETH, and 24/7 Gold perpetual futures on ours.meme (BNB Chain) using Binance Agentic Wallet (BAW) sub-accounts without exposing raw private keys. Supports 0-Fee Mode and 0.02% OI-balanced Low-Fee Mode with live Pyth oracle pricing, dynamic whitelist checks, and preview-confirm-execute risk guardrails.",
+  "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
+  "readme": "https://ours.meme/baw.md?lang=en",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://ours.meme/apple-touch-icon.png",
+  "author": "muranwirebaugh-cmyk",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://devapi.ours.meme/api/baw/mcp"
+    }
+  ]
+}
