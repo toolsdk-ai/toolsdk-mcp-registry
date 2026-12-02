@@ -1,0 +1,27 @@
+{
+  "type": "mcp-server",
+  "name": "Wiro Agent Connectors: Google Ads",
+  "key": "wiro-agent-connectors-google-ads",
+  "packageName": "@wiro-ai/wiro-agent-connectors",
+  "description": "Google Ads reporting and campaign management through the Google Ads API: GAQL reports, keyword ideas, campaign and ad changes, image assets, and audience and conversion uploads through Google's Data Manager API. Part of Wiro Agent Connectors; runs with your own Google OAuth token.",
+  "url": "https://github.com/wiroai/Wiro-Agent-Connectors",
+  "readme": "https://github.com/wiroai/Wiro-Agent-Connectors/blob/main/src/vendors/google-ads/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
+  "author": "Wiro AI",
+  "binArgs": [
+    "google-ads"
+  ],
+  "env": {
+    "GOOGLE_ADS_ACCESS_TOKEN": {
+      "description": "Google OAuth access token for a Google account with access to the Google Ads accounts, with the adwords scope (and the datamanager scope for the audience and conversion upload tools).",
+      "required": true,
+      "secret": true
+    },
+    "GOOGLE_ADS_MANAGERCUSTOMERID": {
+      "description": "Manager account (MCC) ID sent as login-customer-id, for accounts reached through that manager. Usually not needed: the connector finds the manager of each account itself.",
+      "required": false
+    }
+  }
+}

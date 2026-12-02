@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Wiro Agent Connectors: YouTube",
+  "key": "wiro-agent-connectors-youtube",
+  "packageName": "@wiro-ai/wiro-agent-connectors",
+  "description": "A YouTube channel through the Data and Analytics APIs: upload videos and Shorts from a URL, edit or schedule them, set thumbnails, manage playlists and read channel analytics. Part of Wiro Agent Connectors; runs with your own Google OAuth token.",
+  "url": "https://github.com/wiroai/Wiro-Agent-Connectors",
+  "readme": "https://github.com/wiroai/Wiro-Agent-Connectors/blob/main/src/vendors/youtube/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
+  "author": "Wiro AI",
+  "binArgs": [
+    "youtube"
+  ],
+  "env": {
+    "YOUTUBE_ACCESS_TOKEN": {
+      "description": "OAuth access token of the Google account or Brand Account that owns the channel, with the youtube and yt-analytics.readonly scopes.",
+      "required": true,
+      "secret": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "mcp-server",
+  "name": "Wiro Agent Connectors: Mailchimp",
+  "key": "wiro-agent-connectors-mailchimp",
+  "packageName": "@wiro-ai/wiro-agent-connectors",
+  "description": "Mailchimp email marketing: audiences and members, tags and segments, campaigns from draft to test to send or schedule, templates and campaign reports. Part of Wiro Agent Connectors; runs with your own Mailchimp API key or sign-in.",
+  "url": "https://github.com/wiroai/Wiro-Agent-Connectors",
+  "readme": "https://github.com/wiroai/Wiro-Agent-Connectors/blob/main/src/vendors/mailchimp/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
+  "author": "Wiro AI",
+  "binArgs": [
+    "mailchimp"
+  ],
+  "env": {
+    "MAILCHIMP_APIKEY": {
+      "description": "Mailchimp API key, the whole key including its data center suffix such as -us19. Set this, or MAILCHIMP_ACCESS_TOKEN with MAILCHIMP_SERVER.",
+      "required": false,
+      "secret": true
+    },
+    "MAILCHIMP_ACCESS_TOKEN": {
+      "description": "Access token from your own registered Mailchimp app, used instead of an API key together with MAILCHIMP_SERVER.",
+      "required": false,
+      "secret": true
+    },
+    "MAILCHIMP_SERVER": {
+      "description": "Mailchimp data center of that access token, such as us19.",
+      "required": false
+    }
+  }
+}

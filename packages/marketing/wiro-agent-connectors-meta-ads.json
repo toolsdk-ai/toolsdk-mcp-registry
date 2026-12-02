@@ -1,0 +1,33 @@
+{
+  "type": "mcp-server",
+  "name": "Wiro Agent Connectors: Meta Ads",
+  "key": "wiro-agent-connectors-meta-ads",
+  "packageName": "@wiro-ai/wiro-agent-connectors",
+  "description": "Facebook and Instagram ads through the Meta Marketing API: account status and spend, insights with breakdowns, audiences and targeting, and campaigns, ad sets, creatives and ads created paused, then turned on, re-budgeted or deleted. Part of Wiro Agent Connectors; runs with your own Meta token.",
+  "url": "https://github.com/wiroai/Wiro-Agent-Connectors",
+  "readme": "https://github.com/wiroai/Wiro-Agent-Connectors/blob/main/src/vendors/meta-ads/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
+  "author": "Wiro AI",
+  "binArgs": [
+    "meta-ads"
+  ],
+  "env": {
+    "META_ADS_ACCESS_TOKEN": {
+      "description": "User access token from your own Meta app's sign-in. Set this or META_ADS_SYSTEMUSERTOKEN.",
+      "required": false,
+      "secret": true
+    },
+    "META_ADS_APPSECRET_PROOF": {
+      "description": "App secret proof of that access token, when your Meta app requires it.",
+      "required": false,
+      "secret": true
+    },
+    "META_ADS_SYSTEMUSERTOKEN": {
+      "description": "Meta Business system user token with the ad accounts assigned. Set this or META_ADS_ACCESS_TOKEN; when both are set, this one is used.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
