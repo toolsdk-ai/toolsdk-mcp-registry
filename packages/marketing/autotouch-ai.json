@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Autotouch AI",
+  "packageName": "@toolsdk-remote/autotouch-ai",
+  "description": "Outbound sales harness: find the accounts and prospects showing intent and run outreach on them. Read and build Research Tables (account and people lists, enrichment columns), view and create sequences across email, LinkedIn and calls and enroll leads, query and work tasks, read and act on accounts showing intent, and run lead and CRM operations. Browser OAuth sign-in with an Autotouch account; every call runs as the signed-in user with their permissions and credits.",
+  "url": "https://www.autotouch.ai",
+  "readme": "https://www.autotouch.ai/docs/api/connect-chatgpt-claude",
+  "logo": "https://xngmfnzrpywxbiqozmtj.supabase.co/storage/v1/object/public/listing-public/brand/icon-1024x1024.png",
+  "author": "Autotouch",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.autotouch.ai/api/connected-apps/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
