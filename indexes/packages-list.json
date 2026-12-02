@@ -56961,6 +56961,10 @@
     "path": "developer-tools/croncool-mcp.json",
     "category": "developer-tools"
   },
+  "@toolsdk-remote/dabloons": {
+    "path": "developer-tools/dabloons.json",
+    "category": "developer-tools"
+  },
   "@toolsdk-remote/decodx": {
     "path": "marketing/decodx.json",
     "category": "marketing"

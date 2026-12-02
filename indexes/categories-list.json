@@ -2536,6 +2536,7 @@
       "@toolsdk-remote/contextstream",
       "@toolsdk-remote/crashstory-mcp",
       "@toolsdk-remote/croncool",
+      "@toolsdk-remote/dabloons",
       "@toolsdk-remote/digestseo-web-validator",
       "@toolsdk-remote/dodomain",
       "@toolsdk-remote/fluentedi-tools",
