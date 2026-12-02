@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Slatebox",
+  "packageName": "slatebox-mcp",
+  "description": "Official server for Slatebox, a free, open-source (MIT) team canvas. Create, read and edit mind maps, flowcharts, architecture diagrams, Gantt plans, boards and presentations as editable notes on a live slate your team edits too; import and export Mermaid; share slates by link. Changes that delete, rewrite many notes or widen sharing are held until confirmed. Needs a Slatebox API token (Profile, Developer access); works with Slatebox Cloud or a self-hosted install.",
+  "url": "https://github.com/Slatebox/slatebox",
+  "readme": "https://github.com/Slatebox/slatebox/tree/main/packages/slatebox-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://slatebox.com/apple-touch-icon.png",
+  "author": "Slatebox LLC",
+  "env": {
+    "SLATEBOX_API_TOKEN": {
+      "description": "Slatebox API token from Profile, Developer access.",
+      "required": true,
+      "secret": true
+    },
+    "SLATEBOX_BASE_URL": {
+      "description": "Origin of a self-hosted Slatebox install. Defaults to Slatebox Cloud.",
+      "required": false,
+      "default": "https://app.slatebox.com"
+    }
+  }
+}
