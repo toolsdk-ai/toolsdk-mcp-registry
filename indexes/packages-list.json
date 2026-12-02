@@ -56961,10 +56961,6 @@
     "path": "developer-tools/croncool-mcp.json",
     "category": "developer-tools"
   },
-  "@toolsdk-remote/dabloons": {
-    "path": "developer-tools/dabloons.json",
-    "category": "developer-tools"
-  },
   "@toolsdk-remote/decodx": {
     "path": "marketing/decodx.json",
     "category": "marketing"
@@ -63076,5 +63072,137 @@
   "wavpolish-mcp": {
     "path": "art-and-culture/wavpolish-mcp.json",
     "category": "art-and-culture"
+  },
+  "@mambalabsdev/mcp-foundit-jobs-search": {
+    "path": "search-data-extraction/mambalabsdev-mcp-foundit-jobs-search.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-internshala-jobs-internships": {
+    "path": "search-data-extraction/mambalabsdev-mcp-internshala-jobs-internships.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-kleinanzeigen-listings": {
+    "path": "search-data-extraction/mambalabsdev-mcp-kleinanzeigen-listings.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-npm-pypi-package-adoption": {
+    "path": "search-data-extraction/mambalabsdev-mcp-npm-pypi-package-adoption.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-stepstone-jobs": {
+    "path": "search-data-extraction/mambalabsdev-mcp-stepstone-jobs.json",
+    "category": "search-data-extraction"
+  },
+  "@signal8ai/mcp": {
+    "path": "finance-fintech/signal8-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/animate4me": {
+    "path": "art-and-culture/animate4me.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/arche": {
+    "path": "finance-fintech/arche.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/bannerandbooth": {
+    "path": "marketing/bannerandbooth.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/call402": {
+    "path": "search-data-extraction/call402-remote.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/cnamio": {
+    "path": "developer-tools/cnamio.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/com-betterllama-chile-data": {
+    "path": "finance-fintech/better-llama-latam-data.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/dilutionscan-mcp": {
+    "path": "finance-fintech/dilutionscan-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/eventtia-mcp": {
+    "path": "other-tools-and-integrations/eventtia-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/farmacia-premier": {
+    "path": "uncategorized/farmacia-premier.json",
+    "category": "uncategorized"
+  },
+  "@toolsdk-remote/global-database": {
+    "path": "data-platforms/global-database.json",
+    "category": "data-platforms"
+  },
+  "@toolsdk-remote/ilolink-mcp": {
+    "path": "knowledge-memory/ilolink-mcp.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/lissin": {
+    "path": "art-and-culture/lissin-mcp.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/lordevo-shop": {
+    "path": "search-data-extraction/lordevo-shop.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/nxtl-esim": {
+    "path": "travel-transportation/nxtl-esim.json",
+    "category": "travel-transportation"
+  },
+  "@toolsdk-remote/openradar": {
+    "path": "search-data-extraction/openradar.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/ours-meme-baw": {
+    "path": "finance-fintech/ours-meme-baw.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/slatebox": {
+    "path": "other-tools-and-integrations/slatebox-remote.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/solderwright": {
+    "path": "embedded-system/solderwright.json",
+    "category": "embedded-system"
+  },
+  "@toolsdk-remote/spclips": {
+    "path": "marketing/spclips-remote.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/splitscanner-mcp": {
+    "path": "finance-fintech/splitscanner-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/tekyous": {
+    "path": "developer-tools/tekyous.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/weeple-logistics": {
+    "path": "travel-transportation/weeple-logistics.json",
+    "category": "travel-transportation"
+  },
+  "@toolsdk-remote/whatsapp-agent-by-calypso": {
+    "path": "communication/toolsdk-remote-whatsapp-agent-by-calypso.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/winly-mcp": {
+    "path": "communication/winly-mcp.json",
+    "category": "communication"
+  },
+  "@xenoci/box": {
+    "path": "developer-tools/xenoci-box.json",
+    "category": "developer-tools"
+  },
+  "modelflare": {
+    "path": "art-and-culture/modelflare-mcp.json",
+    "category": "art-and-culture"
+  },
+  "slatebox-mcp": {
+    "path": "other-tools-and-integrations/slatebox-mcp.json",
+    "category": "other-tools-and-integrations"
   }
 }

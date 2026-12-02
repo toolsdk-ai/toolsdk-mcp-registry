@@ -576,7 +576,8 @@
       "@toolsdk-remote/kling-ai-global",
       "@toolsdk-remote/maru-japan-hands",
       "@toolsdk-remote/mooncalendar",
-      "@toolsdk-remote/perklo"
+      "@toolsdk-remote/perklo",
+      "@toolsdk-remote/farmacia-premier"
     ]
   },
   "aggregators": {
@@ -871,7 +872,10 @@
       "@mishafyi/openfigma-mcp",
       "@toolsdk-remote/rapvideoai",
       "enhancephoto-mcp",
-      "wavpolish-mcp"
+      "wavpolish-mcp",
+      "@toolsdk-remote/animate4me",
+      "@toolsdk-remote/lissin",
+      "modelflare"
     ]
   },
   "browser-automation": {
@@ -1804,7 +1808,9 @@
       "silicon-teahouse",
       "@toolsdk-remote/humancalls",
       "@toolsdk-remote/linkgents",
-      "alice-and-bot-mcp"
+      "alice-and-bot-mcp",
+      "@toolsdk-remote/whatsapp-agent-by-calypso",
+      "@toolsdk-remote/winly-mcp"
     ]
   },
   "customer-data-platforms": {
@@ -2181,7 +2187,8 @@
       "@toolsdk-remote/amendment",
       "@toolsdk-remote/ai-qdt-signal-lab",
       "@toolsdk-remote/google-sheets-agent-by-nova-civai",
-      "@toolsdk-remote/restosignals"
+      "@toolsdk-remote/restosignals",
+      "@toolsdk-remote/global-database"
     ]
   },
   "developer-tools": {
@@ -2536,7 +2543,6 @@
       "@toolsdk-remote/contextstream",
       "@toolsdk-remote/crashstory-mcp",
       "@toolsdk-remote/croncool",
-      "@toolsdk-remote/dabloons",
       "@toolsdk-remote/digestseo-web-validator",
       "@toolsdk-remote/dodomain",
       "@toolsdk-remote/fluentedi-tools",
@@ -2646,7 +2652,10 @@
       "@toolsdk-remote/dns-lookup-mcp",
       "@toolsdk-remote/kite",
       "a11ied",
-      "klar-mcp"
+      "klar-mcp",
+      "@toolsdk-remote/cnamio",
+      "@toolsdk-remote/tekyous",
+      "@xenoci/box"
     ]
   },
   "data-science-tools": {
@@ -2826,7 +2835,8 @@
       "@toolsdk-remote/com-pcbeditor-pcbeditor",
       "eda-agent",
       "usb-rea",
-      "@toolsdk-remote/robopartpicker"
+      "@toolsdk-remote/robopartpicker",
+      "@toolsdk-remote/solderwright"
     ]
   },
   "file-systems": {
@@ -3386,7 +3396,13 @@
       "@toolsdk-remote/htf-sanctions-screening",
       "@toolsdk-remote/konverter-pro",
       "@toolsdk-remote/ours-meme",
-      "@toolsdk-remote/strata"
+      "@toolsdk-remote/strata",
+      "@signal8ai/mcp",
+      "@toolsdk-remote/arche",
+      "@toolsdk-remote/com-betterllama-chile-data",
+      "@toolsdk-remote/dilutionscan-mcp",
+      "@toolsdk-remote/ours-meme-baw",
+      "@toolsdk-remote/splitscanner-mcp"
     ]
   },
   "gaming": {
@@ -3713,7 +3729,8 @@
       "@toolsdk-remote/cue-queue",
       "@toolsdk-remote/inkdraft-ipad",
       "@toolsdk-remote/memroot",
-      "@toolsdk-remote/valorbrain"
+      "@toolsdk-remote/valorbrain",
+      "@toolsdk-remote/ilolink-mcp"
     ]
   },
   "location-services": {
@@ -4090,7 +4107,9 @@
       "@toolsdk-remote/nameio-mcp",
       "@toolsdk-remote/quanta1810-mcp",
       "@toolsdk-remote/zerobounce",
-      "@zerobounce/mcp"
+      "@zerobounce/mcp",
+      "@toolsdk-remote/bannerandbooth",
+      "@toolsdk-remote/spclips"
     ]
   },
   "monitoring": {
@@ -4991,7 +5010,15 @@
       "@toolsdk-remote/wikipedia-search-mcp",
       "@toolsdk-remote/youtubetranscriptapi",
       "amazon-data-api-mcp",
-      "outscraper-mcp"
+      "outscraper-mcp",
+      "@mambalabsdev/mcp-foundit-jobs-search",
+      "@mambalabsdev/mcp-internshala-jobs-internships",
+      "@mambalabsdev/mcp-kleinanzeigen-listings",
+      "@mambalabsdev/mcp-npm-pypi-package-adoption",
+      "@mambalabsdev/mcp-stepstone-jobs",
+      "@toolsdk-remote/call402",
+      "@toolsdk-remote/lordevo-shop",
+      "@toolsdk-remote/openradar"
     ]
   },
   "security": {
@@ -5417,7 +5444,9 @@
       "@toolsdk-remote/iquota-hotels",
       "@toolsdk-remote/stickerbyvin",
       "@toolsdk-remote/com-simowl-esim",
-      "@toolsdk-remote/johnvc-google-flights"
+      "@toolsdk-remote/johnvc-google-flights",
+      "@toolsdk-remote/nxtl-esim",
+      "@toolsdk-remote/weeple-logistics"
     ]
   },
   "version-control": {
@@ -6439,7 +6468,10 @@
       "@toolsdk-remote/forms",
       "@toolsdk-remote/questionpunk",
       "@toolsdk-remote/sonnaru-human-help",
-      "editin-record"
+      "editin-record",
+      "@toolsdk-remote/eventtia-mcp",
+      "@toolsdk-remote/slatebox",
+      "slatebox-mcp"
     ]
   }
 }
