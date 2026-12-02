@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Website Technology Detector | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-tech-stack-detector",
+  "description": "Identify website technologies for lead qualification and competitor research. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/tech-stack-detector",
+  "readme": "https://howthtechnologyfactory.pro/products/tech-stack-detector.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

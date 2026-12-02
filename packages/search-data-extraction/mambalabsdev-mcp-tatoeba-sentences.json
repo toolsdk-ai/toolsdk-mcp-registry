@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Tatoeba Sentences and Audio",
+  "packageName": "@mambalabsdev/mcp-tatoeba-sentences",
+  "description": "MCP server for Tatoeba Sentences and Audio. Example sentences by language and keyword with translations, audio links, and license. Runs on Apify.",
+  "url": "https://github.com/mambalabsdev/mcp-tatoeba-sentences",
+  "readme": "https://github.com/mambalabsdev/mcp-tatoeba-sentences#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}

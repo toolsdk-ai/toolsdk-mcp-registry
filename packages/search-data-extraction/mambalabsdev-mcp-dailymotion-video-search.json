@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Dailymotion Video Search",
+  "packageName": "@mambalabsdev/mcp-dailymotion-video-search",
+  "description": "MCP server for Dailymotion Video Search. Videos by keyword, channel, or URL from the public Data API. Runs on Apify. Clay-ready output.",
+  "url": "https://github.com/mambalabsdev/mcp-dailymotion-video-search",
+  "readme": "https://github.com/mambalabsdev/mcp-dailymotion-video-search#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}

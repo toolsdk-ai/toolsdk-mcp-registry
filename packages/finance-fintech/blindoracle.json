@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "BlindOracle",
+  "packageName": "@toolsdk-remote/blindoracle",
+  "description": "BlindOracle MCP server — verifiable agent commerce: ERC-8004 agent passports, x402 payments settled in USDC on Base, delegation-proof chains, MASSAT security audits. No account or API key is needed to connect or browse; list_services is free. Paid tools return an x402 payment-required result with the live price, and the caller pays from its own wallet in USDC on Base.",
+  "url": "https://github.com/craigmbrown/blindoracle-mcp",
+  "readme": "https://github.com/craigmbrown/blindoracle-mcp#readme",
+  "runtime": "python",
+  "license": "Apache-2.0",
+  "author": "craigmbrown",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.craigmbrown.com/v2/?src=toolsdk_ai_toolsdk_mcp_registry"
+    }
+  ]
+}

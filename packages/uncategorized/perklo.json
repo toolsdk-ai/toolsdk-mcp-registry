@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Perklo",
+  "packageName": "@toolsdk-remote/perklo",
+  "description": "Hosted MCP server for live UK deals in GBP, US deals in USD, global voucher codes, price checks, luxury brand list prices and UK ticket onsale announcements. No API key needed to read.",
+  "url": "https://github.com/tianrich/perklo-mcp",
+  "readme": "https://www.perklo.lol/developers",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.perklo.lol/mcp"
+    }
+  ]
+}

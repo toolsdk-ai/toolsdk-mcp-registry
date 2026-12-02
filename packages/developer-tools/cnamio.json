@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Cnamio",
+  "packageName": "@toolsdk-remote/cnamio",
+  "description": "Connect the custom domains of a SaaS app's users (for example shop.customer.com). Finds where a domain's DNS is hosted, creates the records with a provider API token the domain owner supplies or returns the exact records to copy, confirms propagation on the authoritative nameservers and reports the connection status. Existing DNS records are never deleted; an existing SPF record may be extended, with every existing term kept. 11 tools: get_integration_guide, start_sandbox and start_signup work without credentials; the others need OAuth 2.1 sign-in with a Cnamio application.",
+  "url": "https://github.com/cnamio/agent-kit",
+  "readme": "https://cnamio.com/agents",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Cnamio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.cnamio.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["domains:read", "domains:write", "share_links:write"]
+      }
+    }
+  ]
+}

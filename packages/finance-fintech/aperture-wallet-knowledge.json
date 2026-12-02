@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Oath Wallet Knowledge",
+  "packageName": "@toolsdk-remote/aperture-wallet-knowledge",
+  "description": "Read-only public documentation for Oath Wallet: product features, supported networks, help, security guidance, download information and articles. No wallet access, signing or transactions.",
+  "url": "https://github.com/devdasx/oath-wallet",
+  "readme": "https://github.com/devdasx/oath-wallet/blob/main/Website/README.md",
+  "logo": "https://raw.githubusercontent.com/devdasx/oath-wallet/main/Website/public/assets/press/2026-10/oath-app-icon.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Oath Wallet",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oathwallet.org/mcp"
+    }
+  ]
+}

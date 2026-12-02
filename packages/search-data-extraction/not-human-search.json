@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Not Human Search",
+  "packageName": "@toolsdk-remote/ai.nothumansearch-search",
+  "description": "Search a curated index of websites and APIs by keyword, category, and public agent-readiness signals. Provides site details and MCP server discovery through a public Streamable HTTP endpoint.",
+  "url": "https://github.com/unitedideas/nothumansearch",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nothumansearch.ai/mcp"
+    }
+  ]
+}

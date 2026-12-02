@@ -1,0 +1,31 @@
+{
+  "type": "mcp-server",
+  "name": "Modelflare",
+  "packageName": "@modelflare/mcp-server",
+  "description": "MCP server for Modelflare image and video generation: one Smart API Key for every image and video model available to your account.",
+  "url": "https://github.com/modelflare-ai/modelflare-mcp",
+  "readme": "https://github.com/modelflare-ai/modelflare-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Havenbyte LLC",
+  "key": "modelflare",
+  "env": {
+    "MODELFLARE_API_KEY": {
+      "description": "Modelflare Smart API Key, created in the Modelflare console.",
+      "required": true,
+      "secret": true
+    },
+    "MODELFLARE_BASE_URL": {
+      "description": "API base URL. Use global for https://modelflare.dev/v1 (default), china for https://origin.modelflare.dev/v1, or a custom URL.",
+      "required": false
+    },
+    "MODELFLARE_OUTPUT_DIR": {
+      "description": "Directory where generated images and videos are saved (default ./modelflare-output).",
+      "required": false
+    },
+    "MODELFLARE_LOCALE": {
+      "description": "Error message language: en (default) or zh.",
+      "required": false
+    }
+  }
+}

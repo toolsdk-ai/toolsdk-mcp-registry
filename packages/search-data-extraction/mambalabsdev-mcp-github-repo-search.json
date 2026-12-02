@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "GitHub Repo Search",
+  "packageName": "@mambalabsdev/mcp-github-repo-search",
+  "description": "MCP server for GitHub Repository Search. Public GitHub repositories by keyword, language, topic, and stars on the official API. Runs on Apify. Clay-ready output.",
+  "url": "https://github.com/mambalabsdev/mcp-github-repo-search",
+  "readme": "https://github.com/mambalabsdev/mcp-github-repo-search#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}

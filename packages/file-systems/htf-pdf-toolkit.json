@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "PDF Toolkit | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-pdf-toolkit",
+  "description": "Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/pdf-toolkit",
+  "readme": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

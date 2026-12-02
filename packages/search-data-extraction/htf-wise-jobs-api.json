@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Wise Jobs API | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-wise-jobs-api",
+  "description": "Collect Wise job listings as JSON or CSV, with change detection and hiring reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/wise-jobs-api",
+  "readme": "https://howthtechnologyfactory.pro/products/wise-jobs-api.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "ilolink",
+  "packageName": "@toolsdk-remote/ilolink-mcp",
+  "description": "Hosted MCP server to publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and to read or write a shared team registry of agent skills, specs, plans and runbooks.",
+  "url": "https://github.com/wilsonbright/ilolink-mcp",
+  "readme": "https://github.com/wilsonbright/ilolink-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ilolink",
+  "logo": "https://raw.githubusercontent.com/wilsonbright/ilolink-mcp/main/assets/icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ilolink.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["publish"]
+      }
+    }
+  ]
+}

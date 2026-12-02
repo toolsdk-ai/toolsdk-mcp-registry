@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "packageName": "soloknuckle",
+  "description": "Local MCP server for AI-assisted development hygiene: secret scanning, destructive-command interception, and quality/test gates.",
+  "url": "https://github.com/z99wE/soloknuckle",
+  "readme": "https://github.com/z99wE/soloknuckle#readme",
+  "runtime": "node",
+  "license": "ISC",
+  "env": {},
+  "name": "Soloknuckle",
+  "bin": "dist/cli/mcp-server.js"
+}

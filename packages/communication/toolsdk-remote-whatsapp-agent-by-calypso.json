@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "WhatsApp Agent by Calypso (hosted)",
+  "packageName": "@toolsdk-remote/whatsapp-agent-by-calypso",
+  "description": "Hosted WhatsApp Agent by Calypso MCP server. Ask which WhatsApp customers are waiting, who owns each chat and what your team and the AI agent handled, from your team's WhatsApp CRM and shared inbox. Read-only: it never sends, moves or closes a chat. Sign in via OAuth.",
+  "url": "https://github.com/calypso-so/whatsapp-agent-mcp",
+  "readme": "https://github.com/calypso-so/whatsapp-agent-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whatsapp-mcp.calypso.so/whatsapp/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["whatsapp:read"]
+      }
+    }
+  ]
+}

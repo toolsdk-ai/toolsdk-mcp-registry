@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "UIZZE",
+  "packageName": "@toolsdk-remote/io-github-samuelbushi-uizze",
+  "description": "Authenticated UIZZE MCP for coding agents: find_ui_references and find_ui_materials provide focused UI references and hosted design materials grounded in 800,000+ real web and iOS screens. The free anti-ui-slop Skill and conservative GitHub Action are available separately.",
+  "url": "https://github.com/uizze/uizze",
+  "readme": "https://uizze.com/docs",
+  "runtime": "node",
+  "env": {
+    "UIZZE_AGENT_TOKEN": {
+      "description": "UIZZE agent token for the full-access hosted MCP workflow.",
+      "required": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uizze.com/mcp"
+    }
+  ]
+}

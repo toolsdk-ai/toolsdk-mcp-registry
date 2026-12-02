@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Tekyous",
+  "packageName": "@toolsdk-remote/tekyous",
+  "description": "Official hosted server for Tekyous, an interactive tech stack builder and developer tools directory: search and compare developer tools from a scored catalogue, browse curated stacks, get stack recommendations and draw tech stack diagrams. Free, no account or API key; all tools read-only.",
+  "url": "https://github.com/tekyous/agent-skills",
+  "readme": "https://tekyous.dev/mcp",
+  "runtime": "python",
+  "logo": "https://assets.tekyous.dev/brand/icon@512.png",
+  "author": "Tekyous",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tekyous.dev/mcp"
+    }
+  ]
+}

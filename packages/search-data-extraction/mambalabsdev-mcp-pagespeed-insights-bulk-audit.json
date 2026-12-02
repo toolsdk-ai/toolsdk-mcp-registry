@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "PageSpeed Insights Bulk Audit",
+  "packageName": "@mambalabsdev/mcp-pagespeed-insights-bulk-audit",
+  "description": "MCP server for PageSpeed Insights Bulk Audit. Bulk Lighthouse scores and Core Web Vitals on your own Google API key. Runs on Apify. Clay-ready output.",
+  "url": "https://github.com/mambalabsdev/mcp-pagespeed-insights-bulk-audit",
+  "readme": "https://github.com/mambalabsdev/mcp-pagespeed-insights-bulk-audit#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}

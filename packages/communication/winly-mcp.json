@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Winly MCP",
+  "packageName": "@toolsdk-remote/winly-mcp",
+  "description": "Run your Instagram and Facebook DMs from Claude, ChatGPT or any AI agent. Hosted Streamable HTTP server with OAuth sign-in. MCP is on every Winly plan; the Free plan has 300 one-time credits.",
+  "author": "Winly AI",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.sbccrm.com/bld/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Arche",
+  "packageName": "@toolsdk-remote/arche",
+  "description": "Hosted SEC EDGAR fundamentals for US public companies: filings, XBRL facts as reported, and normalized income statements, balance sheets and cash flows, point-in-time by filing acceptance. Sign in with OAuth; free tier with no card.",
+  "url": "https://github.com/arche-mcp-api/arche-mcp",
+  "readme": "https://docs.arche.fi/mcp/quickstart",
+  "runtime": "python",
+  "author": "Arche",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.arche.fi/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

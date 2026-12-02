@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Better Llama",
+  "packageName": "@toolsdk-remote/com-betterllama-chile-data",
+  "description": "Official public data from Chile, Peru, Colombia and Mexico for AI agents: central bank series and exchange rates (Banco Central de Chile, CMF, BCRP, Banxico SIE, Colombia TRM), public procurement (Chile Mercado Publico, Colombia SECOP II, Peru SEACE), Chile fuel prices, earthquakes, electricity market, official gazette, holidays and RUT validation. 16 tools, including search_tools, get_chile_financial_indicators, peru_bcrp_series, mexico_banxico_indicators, colombia_secop_search and peru_public_procurement_search. Hosted Streamable HTTP endpoint; free beta with no sign-up or authentication (rate limited per IP). Some sources need the user's own key or ticket (for example Mercado Publico, Chilexpress, Santiago stock exchange), sent as an HTTP header.",
+  "url": "https://betterllama.com/en/",
+  "readme": "https://github.com/better-llama/chile-data-mcp-examples#readme",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "better-llama",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.betterllama.com/mcp"
+    }
+  ]
+}

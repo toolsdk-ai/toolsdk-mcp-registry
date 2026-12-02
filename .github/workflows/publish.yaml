@@ -1,0 +1,74 @@
+name: NPM Publish
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: registry-publication
+  cancel-in-progress: false
+
+jobs:
+  npm-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    permissions:
+      # Give the default GITHUB_TOKEN write permission to commit and push the
+      # added or changed files to the repository.
+      contents: write
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: latest
+
+      - uses: oven-sh/setup-bun@v2
+
+      # Setup .npmrc file to publish to npm
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+          registry-url: 'https://registry.npmjs.org'
+
+      - run: |
+          make build
+
+      - name: Set up Git config
+        run: |
+          git config --global user.name "ToolSDK.ai"
+          git config --global user.email "dev@toolsdk.ai"
+
+      - name: Sync and bump version
+        run: |
+          PACKAGE_NAME=$(node -p "require('./package.json').name")
+          LOCAL_VERSION=$(node -p "require('./package.json').version")
+          NPM_VERSION=$(npm view "$PACKAGE_NAME" version 2>/dev/null || echo "0.0.0")
+          echo "Local: $LOCAL_VERSION, NPM: $NPM_VERSION"
+
+          # If local version is not greater than npm version, bump from npm version
+          if [ "$(npx semver "$LOCAL_VERSION" -r ">$NPM_VERSION")" = "" ]; then
+            echo "Local version is not ahead of npm, bumping from $NPM_VERSION..."
+            # Temporarily set version to npm version so `npm version patch` increments correctly
+            npm version "$NPM_VERSION" --no-git-tag-version --allow-same-version
+            npm version patch --no-git-tag-version
+          fi
+
+      - name: Publish
+        run: npm publish --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Bump version for next release
+        run: npm version patch --no-git-tag-version
+
+      - name: Set commit message
+        id: commit_message_step
+        shell: bash
+        run: |
+          echo "commit_message=$(grep -o '"version": *"[^"]*"' package.json | cut -d '"' -f 4)" >> $GITHUB_OUTPUT
+        
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: npm @toolsdk.ai/registry released - ${{ steps.commit_message_step.outputs.commit_message }}

@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Eventtia",
+  "packageName": "@toolsdk-remote/eventtia-mcp",
+  "description": "Eventtia's official hosted MCP server. Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant (51 tools). Users sign in with their Eventtia account via OAuth.",
+  "url": "https://github.com/Eventtia/connect-mcp-server",
+  "readme": "https://www.eventtia.com/mcp-server/",
+  "runtime": "node",
+  "author": "Eventtia",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://connect-mcp.eventtia.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["api_access"]
+      }
+    }
+  ]
+}

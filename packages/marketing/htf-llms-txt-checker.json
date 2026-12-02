@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "llms.txt Checker: AI Readiness Audit | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-llms-txt-checker",
+  "description": "Audit llms.txt, AI crawler rules and sitemap presence; get a score and concrete fixes. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/llms-txt-checker",
+  "readme": "https://howthtechnologyfactory.pro/products/llms-txt-checker.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

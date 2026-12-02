@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "UK Food Venue Finder | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-food-venue-review",
+  "description": "Compare UK food venue samples and recheck a shortlist against official hygiene inspection records. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/food-venue-review",
+  "readme": "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

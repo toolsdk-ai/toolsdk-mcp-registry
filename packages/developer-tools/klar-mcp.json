@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "klar-mcp",
+  "description": "Searches a catalogue of 110 React chart components drawn in plain SVG and 12 example dashboards, picks one for a dataset and installs its source into a local React project.",
+  "url": "https://github.com/klar-run/klar",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "Klar"
+}

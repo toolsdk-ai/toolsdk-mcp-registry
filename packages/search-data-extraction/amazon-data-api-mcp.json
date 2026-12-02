@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Amazon Data API (apiwren)",
+  "packageName": "amazon-data-api-mcp",
+  "description": "Real-time Amazon data from 23 marketplaces: keyword search, product details by ASIN, ratings and review highlights, seller offers and profiles, deals, promotions, categories, autocomplete, best sellers and influencer storefronts. Needs a RapidAPI key for the apiwren Amazon Data API (free plan: 100 requests a month).",
+  "url": "https://github.com/apiwren/amazon-data-api",
+  "readme": "https://github.com/apiwren/amazon-data-api/tree/main/packages/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "apiwren",
+  "env": {
+    "RAPIDAPI_KEY": {
+      "description": "RapidAPI key subscribed to the Amazon Data API, from https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers. Docs: https://apiwren.com/amazon-product-api",
+      "required": true,
+      "secret": true
+    }
+  }
+}

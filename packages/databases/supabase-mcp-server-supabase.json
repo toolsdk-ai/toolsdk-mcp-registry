@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Supabase MCP",
+  "packageName": "@toolsdk-remote/supabase-mcp-server-supabase",
+  "description": "MCP server for interacting with the Supabase platform",
+  "url": "https://github.com/supabase-community/supabase-mcp",
+  "runtime": "node",
+  "license": "unknown",
+  "env": {
+    "SUPABASE_ACCESS_TOKEN": {
+      "description": "Personal access token for Supabase API",
+      "required": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.supabase.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

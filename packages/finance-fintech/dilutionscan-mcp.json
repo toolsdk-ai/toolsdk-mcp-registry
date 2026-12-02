@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "DilutionScan",
+  "packageName": "@toolsdk-remote/dilutionscan-mcp",
+  "description": "Hosted, read-only MCP server for small-cap US dilution research from SEC filings: warrants, convertibles, preferred stock, shelf registrations, ATM programs, equity lines, baby-shelf capacity, cash runway, float and reverse splits, with each figure cited to its source filing. 37 tools. OAuth 2.1; requires the DilutionScan plan ($14.99/month) or Signal8 Pro.",
+  "readme": "https://dilutionscan.com/ai-agents",
+  "runtime": "node",
+  "author": "Signal8",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dilutionscan.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

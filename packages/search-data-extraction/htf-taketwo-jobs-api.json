@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Take-Two Jobs API | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-taketwo-jobs-api",
+  "description": "Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/taketwo-jobs-api",
+  "readme": "https://howthtechnologyfactory.pro/products/taketwo-jobs-api.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

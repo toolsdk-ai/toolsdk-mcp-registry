@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Facebook Page Post Change Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-facebook-post-change-review",
+  "description": "Review changes in reported likes, comments and shares across two Facebook Page samples. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/facebook-post-change-review",
+  "readme": "https://howthtechnologyfactory.pro/products/facebook-post-change-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Likee Creator Profiles and Videos",
+  "packageName": "@mambalabsdev/mcp-likee-creators-videos",
+  "description": "MCP server for Likee Creator Profiles and Videos: Likee creators, their public videos, and popular creators by country.",
+  "url": "https://github.com/mambalabsdev/mcp-likee-creators-videos",
+  "readme": "https://github.com/mambalabsdev/mcp-likee-creators-videos#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
