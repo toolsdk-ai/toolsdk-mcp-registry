@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "HWPX Korean Forms",
+  "packageName": "@toolsdk-remote/hwpx-korean-forms",
+  "description": "Hosted MCP server for Korean Hangul word processor forms (HWP/HWPX), the standard format for Korean government and grant paperwork. Hancom Office is not needed. Three tools: inspect_form (finds fillable cells, such as blank cells, guidance text, choice lists and duplicate labels, and returns a values template), extract_document (converts HWP/HWPX to Markdown) and fill_form (writes values into an HWPX form while keeping tables and fonts). inspect_form and extract_document need no key (rate limited); fill_form needs a free API key sent as a Bearer header. Files are processed in memory and not stored. Run by Saram Johap (People Association), Korea.",
+  "url": "https://github.com/angelon000/hwpx-forms-mcp",
+  "readme": "https://github.com/angelon000/hwpx-forms-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Saram Johap",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hwpx.peopleasso.com/mcp"
+    }
+  ]
+}
