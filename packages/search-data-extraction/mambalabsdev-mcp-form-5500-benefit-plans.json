@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Form 5500 Benefit Plans",
+  "packageName": "@mambalabsdev/mcp-form-5500-benefit-plans",
+  "description": "MCP server for Form 5500 Employee Benefit Plans. DOL 401(k) and health plan filings by employer, EIN, or state, with insurers, brokers, and service providers. Runs on Apify.",
+  "url": "https://github.com/mambalabsdev/mcp-form-5500-benefit-plans",
+  "readme": "https://github.com/mambalabsdev/mcp-form-5500-benefit-plans#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
