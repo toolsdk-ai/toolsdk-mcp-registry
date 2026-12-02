@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "AI Training Pay",
+  "packageName": "@toolsdk-remote/ai-training-pay",
+  "description": "Searches open AI training jobs (RLHF, model evaluation, data annotation, expert review) read daily from 16 platforms' public job boards, by field, language, country and listed pay; returns median listed pay and sourced platform profiles. Public and read-only, no authentication.",
+  "url": "https://www.aitrainingpay.com/developers#mcp",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.aitrainingpay.com/api/mcp"
+    }
+  ]
+}
