@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Weeple Logistics Tools",
+  "packageName": "@toolsdk-remote/weeple-logistics",
+  "description": "Free hosted MCP server from Weeple Logistics with 217 logistics calculators (CFT, CBM, volumetric and chargeable weight, truck and part-load freight, container loading, Indian customs duty, GST, unit converters), India pincode search and prefilled transport quote links. All tools are read-only. Auth: none. Official MCP Registry id in.weeple/logistics.",
+  "url": "https://github.com/peeyushx/weeple-mcp",
+  "readme": "https://www.weeple.in/tools/mcp-server",
+  "runtime": "node",
+  "author": "Weeple Logistics",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.weeple.in/mcp"
+    }
+  ]
+}
