@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "PostSyncer",
+  "packageName": "@toolsdk-remote/postsyncer",
+  "description": "Hosted MCP server for PostSyncer, a social media scheduler: write, schedule and publish posts in your brand voice to 14 networks (X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Bluesky, Mastodon, Pinterest, Telegram, Google Business Profile, Slack and Discord), answer comments and Google reviews, and read post and account analytics. Free plan, paid plans for more.",
+  "url": "https://github.com/PostSyncer/claude-plugin",
+  "readme": "https://postsyncer.com/docs/mcp/overview",
+  "runtime": "node",
+  "author": "PostSyncer",
+  "logo": "https://postsyncer.com/web-app-manifest-512x512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://postsyncer.com/mcp",
+      "auth": { "type": "oauth2", "scopes": ["mcp:use"] }
+    }
+  ]
+}
