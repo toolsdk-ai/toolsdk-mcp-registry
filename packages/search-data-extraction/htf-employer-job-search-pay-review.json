@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Employer Job Search and Pay Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-employer-job-search-pay-review",
+  "description": "Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/employer-job-search-pay-review",
+  "readme": "https://howthtechnologyfactory.pro/products/employer-job-search-pay-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

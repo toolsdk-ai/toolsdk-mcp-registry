@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Job Search and Eligibility Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-job-search-eligibility-review",
+  "description": "Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/job-search-eligibility-review",
+  "readme": "https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

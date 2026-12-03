@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Facebook Comment Thread Audit | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-facebook-comment-thread-audit",
+  "description": "Audit saved Facebook comment threads and spot replies with missing parent records. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/facebook-comment-thread-audit",
+  "readme": "https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
