@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "rel8ble Scrapers",
+  "packageName": "@toolsdk-remote/rel8ble-scrapers",
+  "description": "163 pay-per-result web scrapers as remote MCP tools on Apify's hosted server: B2B suppliers (Alibaba, Global Sources, IndiaMART), business leads (YellowPages, BBB), trade-fair exhibitor lists, company registers (UK Companies House, SEC Form D), e-commerce prices (Amazon, eBay, AliExpress, Vinted), jobs and real estate. Requires an Apify API token sent as Authorization: Bearer; billed per result on the user's Apify account.",
+  "url": "https://github.com/Rel8ble/rel8ble-scrapers-mcp",
+  "readme": "https://github.com/Rel8ble/rel8ble-scrapers-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/Rel8ble/rel8ble-scrapers-mcp/main/assets/logo-400.png",
+  "author": "Rel8ble",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=rel8ble/alibaba-product-search-scraper,rel8ble/alibaba-product-details-scraper,rel8ble/alibaba-supplier-store-scraper,rel8ble/ebay-search-scraper,rel8ble/vinted-search-scraper,rel8ble/global-sources-scraper,rel8ble/alibaba-supplier-search-scraper,rel8ble/messe-frankfurt-exhibitors-scraper,rel8ble/alibaba-top-ranking-scraper,rel8ble/amazon-search-scraper,rel8ble/aliexpress-search-scraper,rel8ble/google-flights-scraper"
+    }
+  ]
+}
