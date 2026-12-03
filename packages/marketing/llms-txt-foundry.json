@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "llms.txt Foundry",
+  "packageName": "@toolsdk-remote/llms-txt-foundry",
+  "description": "Audit /robots.txt AI crawler permissions (OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot, Google-Extended), live /llms.txt, and JSON-LD structured data, and draft a site-specific llms.txt.",
+  "url": "https://github.com/buckrosen/llms-txt-foundry",
+  "readme": "https://github.com/buckrosen/llms-txt-foundry/blob/main/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "buckrosen",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://can-consistently-parliament-concerned.trycloudflare.com/mcp-geo"
+    }
+  ]
+}
