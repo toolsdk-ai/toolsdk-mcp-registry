@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "OutreachGenie Workspace",
+  "packageName": "@toolsdk-remote/outreachgenie-workspace",
+  "description": "Access saved prospects, lists and outreach flows in an authorized OutreachGenie workspace. OAuth scopes determine available actions; this entry requests read access. An OutreachGenie account is required. The hosted service is proprietary and independent of LinkedIn.",
+  "url": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
+  "readme": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp#readme",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "OutreachGenie",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.outreachgenie.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["crm.read", "offline_access"]
+      }
+    }
+  ]
+}
