@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "ZUGFeRD-Bereit",
+  "packageName": "@toolsdk-remote/zugferd-bereit",
+  "description": "Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931 Schematron, KoSIT 1.6.3, veraPDF). Hosted Streamable HTTP endpoint. Validation, inspection and draft extraction preview are free; anonymous Single Orders (businesses only, § 14 BGB) cost EUR 1.00 net per generated e-invoice via Stripe payment link. With an optional ZUGFeRD-Bereit API key (Authorization: Bearer zfb_live_...) the account's monthly plan quota applies. The API key option is not modelled in this entry.",
+  "url": "https://zugferd-bereit.de",
+  "runtime": "node",
+  "logo": "https://zugferd-bereit.de/favicon.svg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zugferd-bereit.de/api/mcp"
+    }
+  ]
+}
