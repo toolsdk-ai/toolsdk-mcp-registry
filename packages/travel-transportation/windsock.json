@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Windsock",
+  "packageName": "@toolsdk-remote/windsock",
+  "description": "Aircraft market values, comparables, FAA registry and records, airworthiness directives, STCs, flight activity, cost of ownership and market research for general aviation aircraft, from a US tail number. Users sign in with a free Windsock account (OAuth); some tools need Windsock Pro.",
+  "url": "https://github.com/team-windsock/windsock-mcp",
+  "readme": "https://windsock.ai/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://windsock.ai/app/icons/icon-512.png",
+  "author": "Windsock",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://windsock.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
