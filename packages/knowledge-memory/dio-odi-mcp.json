@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "DIO/ODI MCP",
+  "packageName": "@toolsdk-remote/dio-odi-mcp",
+  "description": "Provides canonical DIO/ODI concepts, semantic relations, and Agentic Entity Resolution guardrail profiles.",
+  "readme": "https://mcp.danielberanek.cz/",
+  "url": "https://github.com/dan-beranek/dio-odi-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Daniel Beránek",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.danielberanek.cz/mcp"
+    }
+  ]
+}
