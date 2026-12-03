@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "ChordSI",
+  "packageName": "@toolsdk-remote/chordsi",
+  "description": "Hosted MCP server for ChordSI, Chord's store of web3 Agent Skills. Agents search the store, read a skill and install its files (SKILL.md plus a standard-library Python script that calls Chord's API): token safety checks, holders, trending tokens, charts, live trades, smart money, wallet PnL, approval and scam checks, market maps, yields, swaps and cross-chain moves. Search, read and install need no key and installing is free; usage and credit tools need a ChordSI API key. The skills never sign and never ask for private keys: trade skills prepare an unsigned transaction that the person's own wallet signs.",
+  "url": "https://github.com/tuantqse90/chordsi",
+  "readme": "https://chordsi.xyz/agents",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://chordsi.xyz/favicon.svg",
+  "author": "Chord",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chordsi.xyz/mcp"
+    }
+  ]
+}
