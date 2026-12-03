@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Simple Photo Gallery",
+  "packageName": "@toolsdk-remote/simple-photo-gallery-mcp",
+  "description": "Organize photos and videos into galleries and publish reviewed photo stories. Hosted service. Sign in with a Simple Photo Gallery account.",
+  "url": "https://github.com/SimplePhotoGallery/mcp-plugin",
+  "readme": "https://simple.photo/connect-ai/",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.simple.photo/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

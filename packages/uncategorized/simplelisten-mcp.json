@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "SimpleListen",
+  "packageName": "@toolsdk-remote/simplelisten-mcp",
+  "description": "Turn articles, notes, and AI answers into episodes in a personal podcast feed. Hosted service. Sign in with a SimpleListen account.",
+  "url": "https://github.com/CreafexLab/simplelisten-mcp-plugin",
+  "readme": "https://simplelisten.com/listen-to-chatgpt",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://simplelisten.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Simple Muscle",
+  "packageName": "@toolsdk-remote/simple-muscle-mcp",
+  "description": "Create strength plans and use logged workouts to adapt your training. Hosted service. Sign in with a Simple Muscle account.",
+  "url": "https://github.com/SimpleMuscle/simplemuscle-claude-plugin",
+  "readme": "https://simplemuscle.ai/connect",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.simplemuscle.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
