@@ -1,26 +1,32 @@
 {
   "type": "mcp-server",
-  "name": "Sprouts Data",
+  "name": "SproutsData",
   "packageName": "@toolsdk-remote/sprouts-data",
-  "description": "Hosted Sprouts Data MCP server: search about 45.7M companies and 204M people in plain English, find look-alike companies, look up full records by domain, LinkedIn URL or ID, map relationships, see headcount by team and run multi-step research jobs. 12 tools; sprouts_coverage is free and lists the index's known gaps. Sign in with OAuth 2.1. Billing uses prepaid Sprouts credits, and new workspaces get 1,000 free credits.",
-  "readme": "https://dashboard.sproutsdata.ai/docs",
+  "description": "SproutsData has the business data your AI agents are missing and can now access through a new approach to agentic query. Our index and marketplace holds companies, the people in them and their career history as linked records, with patents, research papers, funding rounds, job openings and news alongside. A growing marketplace adds partner datasets such as public records, company registries and jobs, on the same key and balance. Ask in plain English and get records checked against every condition. Connect the hosted MCP server or call the REST API.",
+  "readme": "https://dashboard.sproutsdata.ai/docs/mcp",
   "url": "https://sproutsdata.ai",
   "runtime": "node",
-  "author": "Sprouts Inc. (Sprouts.ai)",
+  "author": "Sprouts Inc. (SproutsData)",
   "logo": "https://sproutsdata.ai/icon.png",
   "env": {},
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://dashboard.sproutsdata.ai/mcp",
+      "url": "https://mcp.sproutsdata.ai",
       "auth": {
         "type": "oauth2",
         "scopes": [
           "dsp.search.read",
           "dsp.entities.read",
+          "dsp.lists.read",
+          "dsp.lists.write",
           "dsp.usage.read",
           "dsp.agents.read",
-          "dsp.agents.write"
+          "dsp.agents.write",
+          "dsp.enrichment.read",
+          "dsp.enrichment.write",
+          "dsp.tools.read",
+          "dsp.tools.write"
         ]
       }
     }
