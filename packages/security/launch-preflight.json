@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Launch Preflight",
+  "packageName": "@toolsdk-remote/launch-preflight",
+  "description": "Run real live HTTPS/HSTS/CSP security header checks, accidental exposed live-key scans, live og:image 404 verification, TTFB, and broken-link audits on any public URL before launching.",
+  "url": "https://github.com/buckrosen/launch-preflight",
+  "readme": "https://github.com/buckrosen/launch-preflight/blob/main/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "buckrosen",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://can-consistently-parliament-concerned.trycloudflare.com/mcp-preflight"
+    }
+  ]
+}
