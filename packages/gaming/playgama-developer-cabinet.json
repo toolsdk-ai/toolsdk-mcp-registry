@@ -1,8 +1,8 @@
 {
   "type": "mcp-server",
-  "name": "Playgama Developer Cabinet",
+  "name": "Playgama Developer Console",
   "packageName": "@toolsdk-remote/playgama-developer-cabinet",
-  "description": "Publishes and manages HTML5 games on Playgama from a coding agent: creates a game and fills in its form, uploads builds and covers, edits the in-app purchase catalog and leaderboards, returns a QA Tool link, and publishes a sandbox - a public link anyone can play with no moderation step. 22 tools, 11 of them read-only; submitting to moderation, deleting and payouts stay human actions in the cabinet.",
+  "description": "Publish in minutes, get the audience, start monetization, improve the game from telemetry - without leaving your agent. Playgama hosts HTML5 games. This remote server puts the Playgama developer console behind MCP, so the agent creates a game and fills in its form, uploads a build, covers, screenshots and trailer, and publishes it for qualification - a public link anyone can play before moderation. It can start a Playgama DSP campaign that brings the first players (beta), read preaggregated telemetry and the errors the Bridge SDK caught while players played, edit leaderboards and the in-app catalog, return a QA Tool link, and send an update of a game already in the catalog on the developer's explicit yes. 41 tools, 26 of them read-only; submitting to moderation and rolling a game back stay human actions in the console. Once the game clears the session threshold, rewarded, interstitial and banner ads switch on through Playgama Ad (access by request); payouts start at 100 USD. Authentication is OAuth 2.1 - no token to paste: the client opens a browser on first use and you allow the agent in the console.",
   "runtime": "node",
   "url": "https://github.com/Playgama/developer-cabinet-mcp",
   "readme": "https://wiki.playgama.com/playgama/mcp",
