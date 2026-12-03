@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Minimo",
+  "packageName": "@toolsdk-remote/minimo",
+  "description": "Run email, WhatsApp and SMS campaigns, automations, contacts and the shared inbox of a Minimo workspace from your AI assistant.",
+  "url": "https://github.com/thebareminimo/minimo-mcp",
+  "readme": "https://docs.minimo.it/guides/connect-your-agent",
+  "runtime": "node",
+  "license": "proprietary",
+  "logo": "https://raw.githubusercontent.com/thebareminimo/minimo-mcp/main/logo.png",
+  "author": "Minimo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.minimo.it/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp.invoke"]
+      }
+    }
+  ]
+}
