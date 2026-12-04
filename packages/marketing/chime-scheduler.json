@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Chime Scheduler",
+  "packageName": "@toolsdk-remote/co-getchime-scheduler",
+  "description": "Free hosted social media scheduler: schedule, publish, edit and cancel posts on LinkedIn, X, YouTube, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy from any MCP client. Free on every network except X (5 cents a post).",
+  "url": "https://github.com/wednesday-solutions/chime-scheduler",
+  "readme": "https://github.com/wednesday-solutions/chime-scheduler#readme",
+  "runtime": "node",
+  "author": "Wednesday Solutions",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://schedule.getchime.co/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
