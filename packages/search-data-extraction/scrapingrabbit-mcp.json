@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "ScrapingRabbit MCP",
+  "packageName": "scrapingrabbit-mcp",
+  "description": "Read-only web data for AI agents: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google, App Store and SEO data through one API key. Calls are charged only when they return data, and a new account gets 100 free credits.",
+  "url": "https://github.com/pushkarsingh32/scrapingrabbit-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "SCRAPINGRABBIT_API_KEY": {
+      "description": "Your ScrapingRabbit API key (starts with sr_live_). Create one at https://scrapingrabbit.com/login",
+      "required": true
+    }
+  }
+}
