@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "EmailTimer.app",
+  "packageName": "@toolsdk-remote/emailtimer",
+  "description": "Hosted EmailTimer.app MCP: create and update live email countdown timers and personalised image templates, get the embed code for any email platform, and read open analytics. Sign in with OAuth.",
+  "url": "https://emailtimer.app/integrations/mcp/",
+  "readme": "https://emailtimer.app/integrations/mcp/",
+  "runtime": "node",
+  "logo": "https://emailtimer.app/favicon.svg",
+  "author": "EmailTimer.app",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.emailtimer.app/mcp",
+      "auth": { "type": "oauth2", "scopes": ["read", "write"] }
+    }
+  ]
+}
