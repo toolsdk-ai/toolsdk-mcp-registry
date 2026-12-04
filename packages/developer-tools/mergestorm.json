@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Mergestorm",
+  "packageName": "@toolsdk-remote/mergestorm",
+  "description": "Hosted Mergestorm MCP server for GitHub pull requests: Vortex code review, Cyclone fixes for review findings, failing CI and merge conflicts, stacked PRs and a merge queue.",
+  "url": "https://github.com/marginsystems/mergestorm-mcp",
+  "readme": "https://mergestorm.ai/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://mergestorm.ai/images/android-chrome-512x512.png",
+  "author": "Mergestorm",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mergestorm.ai/api/v1/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
