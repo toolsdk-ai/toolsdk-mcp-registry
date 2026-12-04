@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "ATS Career Site Jobs API",
+  "packageName": "@toolsdk-remote/apify-ats-jobs-extractor",
+  "description": "Pure-HTTP MCP server extracting normalized job postings, parsed salaries, and workplace type from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, and Recruitee APIs or company /careers URLs via Apify MCP.",
+  "url": "https://github.com/tikzyre8-cmyk/ats-jobs-extractor",
+  "readme": "https://github.com/tikzyre8-cmyk/ats-jobs-extractor#readme",
+  "runtime": "node",
+  "author": "Apex Automation Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=deliberate_gratitude_shj/ats-jobs-extractor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
