@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Spatial Compiler",
+  "packageName": "@toolsdk-remote/spatial-compiler",
+  "description": "Your agent gets fully simulated, engine-ready 3D in seconds, from one call. Compiles a .spc.toml spec into assets for Godot, three.js, Unity, and Unreal.",
+  "url": "https://github.com/applied-manifold/mcp-npm",
+  "readme": "https://appliedmanifold.com/docs/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://appliedmanifold.com/icon-512.png",
+  "author": "Applied Manifold",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spatialcompiler.dev/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
