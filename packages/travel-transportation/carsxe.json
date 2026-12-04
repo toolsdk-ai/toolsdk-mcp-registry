@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "CarsXE",
+  "packageName": "@toolsdk-remote/carsxe",
+  "description": "Official CarsXE MCP server: VIN decoding, vehicle specs, market value, history, recalls, plate decoding, images, OBD codes.",
+  "url": "https://github.com/carsxe/carsxe-mcp-server",
+  "readme": "https://api.carsxe.com/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CarsXE",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.carsxe.com/mcp?source=toolsdk",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
