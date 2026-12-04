@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "ReleasePad",
+  "packageName": "@toolsdk-remote/releasepad",
+  "description": "Draft, publish, schedule and analyze ReleasePad changelog posts from any MCP client. Hosted Streamable HTTP server with OAuth 2.1. Requires a ReleasePad Pro plan.",
+  "url": "https://github.com/felixmacx/releasepad-mcp-server",
+  "readme": "https://www.releasepad.io/features/mcp-server/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ReleasePad",
+  "logo": "https://www.releasepad.io/assets/images/logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pro.releasepad.io/mcp",
+      "auth": { "type": "oauth2", "scopes": ["read", "write"] }
+    }
+  ]
+}
