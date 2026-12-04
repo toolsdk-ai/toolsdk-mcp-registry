@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "US Permits & SEC Form D KYB",
+  "packageName": "@toolsdk-remote/b2b-permits-formd-mcp-workflows",
+  "description": "Hosted Streamable HTTP MCP connectors via Apify Standby providing US commercial building permits, Texas Comptroller sales tax & TDLR business registrations, and SEC EDGAR Form D private placement KYB filings.",
+  "url": "https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows",
+  "readme": "https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "IntelliFin Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=intellifin-data/us-building-permits-mcp,intellifin-data/texas-business-permits-mcp,intellifin-data/sec-form-d-kyb-mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
