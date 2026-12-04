@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Pear",
+  "packageName": "@toolsdk-remote/pear",
+  "description": "Access Apple iCloud and Microsoft 365 calendars, contacts and mail, Microsoft To Do, and Gmail. OAuth requires a compatible client ID.",
+  "readme": "https://pearmcp.com/docs",
+  "url": "https://pearmcp.com",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pearmcp.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
