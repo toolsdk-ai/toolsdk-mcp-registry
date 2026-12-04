@@ -15,9 +15,7 @@
       "url": "https://masonry.so/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "masonry"
-        ]
+        "scopes": ["masonry"]
       }
     }
   ]
