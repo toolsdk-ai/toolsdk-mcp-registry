@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "CoPantry",
+  "packageName": "@toolsdk-remote/copantry",
+  "description": "Official hosted MCP server for CoPantry, a household food app: search and save recipes (from a link, PDF or text), check the pantry and what expires soon, plan meals on the shared household calendar, generate a shopping list for what is missing, and mark meals cooked. Sign in with a free CoPantry account (OAuth 2.1 with PKCE and dynamic client registration).",
+  "url": "https://github.com/copantry/copantry-mcp",
+  "readme": "https://www.copantry.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.copantry.com/icon-512.png",
+  "author": "CoPantry",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.copantry.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
