@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "TILLA",
+  "packageName": "@toolsdk-remote/tilla",
+  "description": "Market data for AI agents: US stocks, coins, futures, FX, rates, macro, spot ETF flows and our own Bitcoin node on one UTC clock - six years, 133,616 datapoints - plus TILLA Scan.",
+  "url": "https://github.com/TillaCrypto/tilla",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tillacrypto.com/mcp"
+    }
+  ]
+}
