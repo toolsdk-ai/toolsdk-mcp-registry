@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "API Anything",
+  "packageName": "api-anything",
+  "description": "Call websites as JSON APIs learned from their own requests. Ships 114 sites and 323 read operations, and runs locally over stdio.",
+  "url": "https://github.com/goodnight000/api-anything",
+  "readme": "https://github.com/goodnight000/api-anything#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "binArgs": ["mcp"],
+  "env": {
+    "API_ANYTHING_HOME": {
+      "description": "Directory for learned sites, sessions and settings. Defaults to ~/.api-anything.",
+      "required": false
+    },
+    "API_ANYTHING_BROWSER": {
+      "description": "Chromium browser used to learn sites and for the browser tier, by name (brave) or path. Defaults to Google Chrome.",
+      "required": false
+    }
+  }
+}
