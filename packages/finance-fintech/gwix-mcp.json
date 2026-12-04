@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "GWIX",
+  "packageName": "@toolsdk-remote/gwix-mcp",
+  "description": "Official hosted MCP server from GWIX: curated market intelligence with citations, covering pay, hiring demand, company, occupation, workforce and government economic data for over 240 countries and major territories. All 28 tools are read-only; using them requires a GWIX account (OAuth sign-in).",
+  "url": "https://github.com/GWIX-ai/gwix-mcp",
+  "readme": "https://gwix.ai/mcp",
+  "runtime": "node",
+  "author": "GWIX",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.gwix.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
