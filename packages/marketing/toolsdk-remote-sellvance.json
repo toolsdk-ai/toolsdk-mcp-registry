@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Sellvance",
+  "packageName": "@toolsdk-remote/sellvance",
+  "description": "Official hosted server for Sellvance, a B2B prospecting and cold email platform. Search 35M+ companies by industry, official codes, location, size and website technology; AI agents research and qualify each company and find the decision maker; then write sequences, review every email and run campaigns from your own mailboxes and domains. 309 tools, one per REST API endpoint. Campaigns start paused and every email passes compliance checks before sending. Requires a Sellvance account (free plan includes the MCP server); the workspace is picked at OAuth sign-in.",
+  "url": "https://github.com/Sellvance/sellvance-mcp",
+  "readme": "https://github.com/Sellvance/sellvance-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Sellvance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sellvance.com/mcp/",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
