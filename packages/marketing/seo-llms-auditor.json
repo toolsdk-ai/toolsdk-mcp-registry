@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Technical SEO & llms.txt AI Auditor",
+  "packageName": "@toolsdk-remote/seo-llms-auditor",
+  "description": "Pure-HTTP technical SEO page auditor, recursive XML/gzip sitemap extractor, and AI-search readiness checker for robots.txt AI crawlers and llms.txt files.",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/#seo-llms-auditor",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

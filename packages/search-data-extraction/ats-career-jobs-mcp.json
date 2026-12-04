@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Multi-ATS Career Jobs MCP",
+  "packageName": "@toolsdk-remote/ats-career-jobs-mcp",
+  "description": "Auto-detect ATS platforms (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Teamtailor) and extract live filtered open job postings via Streamable HTTP MCP.",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/#ats-career-jobs-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
