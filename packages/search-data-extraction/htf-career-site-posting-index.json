@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Career Site Posting Index | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-career-site-posting-index",
+  "description": "Find source-linked postings by employer domain and check whether saved jobs were removed. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/career-site-posting-index",
+  "readme": "https://howthtechnologyfactory.pro/products/career-site-posting-index.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

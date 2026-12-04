@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Meta Ad Library Change Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-meta-ad-change-review",
+  "description": "Compare two dated Meta Ad Library samples and review changes with source evidence. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/meta-ad-change-review",
+  "readme": "https://howthtechnologyfactory.pro/products/meta-ad-change-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/meta-ad-change-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
