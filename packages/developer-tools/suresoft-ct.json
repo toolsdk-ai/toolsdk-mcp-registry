@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SURESOFT CT",
+  "packageName": "@toolsdk-remote/suresoft-ct",
+  "description": "Answers questions about Suresoft CT, a unit and integration testing tool for C/C++ in functional-safety projects, using only its official product page: overview, page sections, FAQ search, supported languages, AI integration, resources and contact. Every answer cites the source URL. 8 read-only tools; no sign-in or API key.",
+  "url": "https://apps.suresofttech.com/ct/",
+  "readme": "https://apps.suresofttech.com/ct/",
+  "runtime": "node",
+  "author": "Suresofttech Inc.",
+  "logo": "https://apps.suresofttech.com/design-assets/images/overview/bi/ct-bi.svg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apps.suresofttech.com/ct/mcp"
+    }
+  ]
+}
