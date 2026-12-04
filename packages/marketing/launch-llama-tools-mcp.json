@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Launch Llama Tools MCP",
+  "packageName": "@toolsdk-remote/launch-llama-tools-mcp",
+  "description": "Launch Llama Tools is an agentic-first launch platform and Distribution as a Service. The hosted server (26 tools, no sign-in) checks a site's launch readiness, lists a product free on Launch Llama Tools, plans a campaign across up to 268 launch directories with measured DR, picks launch dates, drafts launch posts, shows launch-day upvotes and rank, and searches 8,700+ startups and 1,600+ newsletters. Founder tools such as listing updates and hands-off directory submission need OAuth sign-in at a separate endpoint and are not covered by this entry.",
+  "url": "https://github.com/tom-otto-engineer/launch-llama-cursor-plugin",
+  "readme": "https://tools.launchllama.co/developers/docs/mcp-install",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Launch Llama Tools",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tools.launchllama.co/mcp"
+    }
+  ]
+}
