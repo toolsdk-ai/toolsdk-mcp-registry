@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Almighty 3D",
+  "packageName": "@toolsdk-remote/almighty-3d",
+  "description": "Free browser 3D conversion pipelines, verified Godot/Unity/Unreal/Three.js/Babylon.js import code, public 3D gallery search, and 3D Studio prompt prep. No API key required.",
+  "url": "https://github.com/founden-bot/almighty-3d-mcp",
+  "readme": "https://almighty.you/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/founden-bot/almighty-3d-mcp/main/logo.png",
+  "author": "Almighty 3D",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://almighty.you/api/mcp"
+    }
+  ]
+}
