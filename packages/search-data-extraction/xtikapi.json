@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "XTikAPI",
+  "packageName": "@toolsdk-remote/xtikapi",
+  "description": "Hosted MCP server with read-only public social media data across 19 platforms (229 normalized endpoints): Douyin, Xiaohongshu (RedNote), WeChat Official Accounts, WeChat Channels, Kuaishou, Bilibili, Weibo, Zhihu, Xingtu, Pugongying, TikTok, YouTube, Instagram, X (Twitter), Reddit, Threads, Telegram, and LinkedIn. Tools find, describe, and account are free; call fetches one page per request from $0.002 to $0.04 with optional max_price_usd safety caps and idempotency_key, and failed calls are never charged. Supports OAuth 2.1 or a Bearer API key, with free starter credits and no card required.",
+  "url": "https://github.com/xtikapi/xtikapi",
+  "readme": "https://xtikapi.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://xtikapi.com/apple-touch-icon.png",
+  "author": "XTikAPI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://xtikapi.com/v1/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp"
+        ]
+      }
+    }
+  ]
+}
