@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Anti-Slop Kit",
+  "packageName": "@toolsdk-remote/antislop-kit",
+  "description": "Scan any public URL for generic Inter/Tailwind AI-slop tells (0-100), load 8 free MIT 9-section DESIGN.md + Tailwind v3/v4 OKLCH presets, and compile custom SIL OFL 1.1 variable display WOFF2/TTF + SVG wordmark kits.",
+  "url": "https://github.com/buckrosen/antislop-kit",
+  "readme": "https://github.com/buckrosen/antislop-kit/blob/main/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "buckrosen",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://core-diamonds-repairs-davidson.trycloudflare.com/mcp"
+    }
+  ]
+}
