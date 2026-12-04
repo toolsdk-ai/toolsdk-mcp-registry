@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "HTTP Technical SEO & Link Auditor",
+  "packageName": "@toolsdk-remote/apify-http-seo-link-auditor",
+  "description": "Pure-HTTP MCP server auditing websites in 128 MB RAM for broken 4xx/5xx links, broken #fragment anchors, multi-hop redirect chains, canonicals, noindex, JSON-LD, OpenGraph, robots.txt, and llms.txt via Apify MCP.",
+  "url": "https://github.com/tikzyre8-cmyk/http-seo-link-auditor",
+  "readme": "https://github.com/tikzyre8-cmyk/http-seo-link-auditor#readme",
+  "runtime": "node",
+  "author": "Apex Automation Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=deliberate_gratitude_shj/http-seo-link-auditor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
