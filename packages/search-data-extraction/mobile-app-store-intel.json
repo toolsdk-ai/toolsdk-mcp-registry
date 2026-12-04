@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Mobile App Store Intel (iOS & Google Play)",
+  "packageName": "@toolsdk-remote/mobile-app-store-intel",
+  "description": "Pure-HTTP Apple App Store and Google Play intelligence: keyword search, normalized app profiles, filtered paginated user reviews, and top country charts.",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/#mobile-app-store-intel",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
