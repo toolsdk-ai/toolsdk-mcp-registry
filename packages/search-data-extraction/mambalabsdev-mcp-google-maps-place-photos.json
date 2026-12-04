@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Google Maps Place Photos",
+  "packageName": "@mambalabsdev/mcp-google-maps-place-photos",
+  "description": "MCP server for Google Maps Place Photos. Place photos with author credits through the official Places API on your own key. Runs on Apify.",
+  "url": "https://github.com/mambalabsdev/mcp-google-maps-place-photos",
+  "readme": "https://github.com/mambalabsdev/mcp-google-maps-place-photos#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}

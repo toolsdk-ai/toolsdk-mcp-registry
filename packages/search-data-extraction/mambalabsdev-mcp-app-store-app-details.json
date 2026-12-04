@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "App Store App Details",
+  "packageName": "@mambalabsdev/mcp-app-store-app-details",
+  "description": "MCP server for App Store App Details: ratings, price, version, and developer links for iOS apps.",
+  "url": "https://github.com/mambalabsdev/mcp-app-store-app-details",
+  "readme": "https://github.com/mambalabsdev/mcp-app-store-app-details#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mamba Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
