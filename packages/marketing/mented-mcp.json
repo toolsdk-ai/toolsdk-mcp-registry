@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Mented",
+  "packageName": "@toolsdk-remote/mented-mcp",
+  "description": "Checks whether a public website is ready for AI agents and AI search (robots.txt rules for AI crawlers, sitemap, llms.txt, HTTPS, schema.org markup, text without JavaScript) and returns a score out of 100 with every fix to make, most important first. One read-only tool, check_site; no authentication.",
+  "url": "https://github.com/skillseedorg/mented-mcp",
+  "readme": "https://trymented.com/docs/apps/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.trymented.com/mcp"
+    }
+  ]
+}
