@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "FinHot",
+  "packageName": "@toolsdk-remote/finhot",
+  "description": "Free bilingual Chinese and global financial news intelligence: hot topics, curated items, daily/weekly/monthly briefs, event timelines, search, and story details through seven read-only tools. No API key or account required.",
+  "url": "https://github.com/wangdada8208/finhot-mcp",
+  "readme": "https://finhot.wangdada8208.xyz/api/v1/agent",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/wangdada8208/finhot-mcp/main/assets/icon-400.png",
+  "author": "FinHot",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finhot.wangdada8208.xyz/api/mcp"
+    }
+  ]
+}
