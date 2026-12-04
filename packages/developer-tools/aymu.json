@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Aymu",
+  "packageName": "@toolsdk-remote/aymu",
+  "description": "Search Astro + Tailwind CSS website templates and standalone sections, compare previews on a selection board, and prepare a verified install into your project with the open-source aymu CLI.",
+  "url": "https://aymu.dev/docs/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aymu.dev/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
