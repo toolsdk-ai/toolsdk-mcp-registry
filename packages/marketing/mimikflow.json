@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "MimikFlow",
   "packageName": "@toolsdk-remote/mimikflow",
-  "description": "Official hosted MCP server of MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings. Sign in with OAuth 2.1; paid plans with a 14-day free trial. Closed-source service; the linked GitHub repository holds the public manifests and client configs, not the server code.",
+  "description": "Official hosted MCP server of MimikFlow, an AI SDR: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. Sign in with OAuth 2.1; paid plans with a 14-day free trial. Closed-source service; the linked GitHub repository holds the public manifests and client configs, not the server code.",
   "url": "https://github.com/mohamedalani/mimikflow-mcp",
   "readme": "https://mimikflow.com/features/mcp",
   "runtime": "node",
