@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Free Image to Video",
+  "packageName": "@toolsdk-remote/freeimagetovideo",
+  "description": "Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Every video comes with sound and no watermark. Hosted streamable-HTTP MCP server for generating MiniMax H3 video clips (480p-1080p) with sound from text prompts or image URLs and polling job status via OAuth 2.1 on the user's paid plan.",
+  "readme": "https://freeimagetovideo.ai/mcp",
+  "url": "https://freeimagetovideo.ai",
+  "runtime": "node",
+  "logo": "https://freeimagetovideo.ai/logo.png",
+  "author": "Free Image to Video",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://freeimagetovideo.ai/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:tools"]
+      }
+    }
+  ]
+}
