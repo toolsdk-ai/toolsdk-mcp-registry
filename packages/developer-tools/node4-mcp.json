@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Node4",
+  "packageName": "@toolsdk-remote/io-node4-mcp",
+  "description": "Ask your AI assistant about your Node4 proxies, connection limits, bandwidth, plans and invoices; with changes allowed at sign-in, manage allowed IPs and proxy logins.",
+  "url": "https://github.com/Node4-io/node4-mcp",
+  "readme": "https://node4.io/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://node4.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["node4:read", "node4:write"]
+      }
+    }
+  ]
+}
