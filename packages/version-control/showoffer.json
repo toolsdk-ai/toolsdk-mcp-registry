@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "ShowOffer",
+  "packageName": "showoffer",
+  "description": "Scans your own GitHub activity for a period (PRs merged, reviews given, time to merge, time to first review, PR size, merge rate, commits, active days), compares it with the period before, and draws the result as PNG pages and a PDF for self-reviews, promotion cases and CVs. Read-only; the token goes only to api.github.com.",
+  "url": "https://github.com/4thwithme/showoffer-mcp",
+  "readme": "https://github.com/4thwithme/showoffer-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "4thwithme",
+  "env": {
+    "GITHUB_TOKEN": {
+      "description": "GitHub token with read access. Optional when a token is stored with `npx showoffer login` (OS keychain) or the GitHub CLI is signed in.",
+      "required": false,
+      "secret": true
+    },
+    "SHOWOFFER_OUT": {
+      "description": "Folder for the report PNG and PDF files. Default: a showoffer folder in the temp folder.",
+      "required": false
+    },
+    "SHOWOFFER_CHROME": {
+      "description": "Path to Chrome, Edge, Brave or Chromium, when it is not found on its own.",
+      "required": false
+    }
+  }
+}
