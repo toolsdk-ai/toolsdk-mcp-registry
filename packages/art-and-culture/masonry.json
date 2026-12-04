@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Masonry",
+  "packageName": "@toolsdk-remote/masonry",
+  "description": "Hosted MCP server for Masonry: make AI videos, reels, voiceovers, music and images in the user's own Masonry workspace. Generate and animate clips, edit video, cut captioned shorts from long videos, join clips with narration, music and captions into one finished video, run studio product shoots from product photos, and keep one character across a series. Sign-in is OAuth 2.1 on masonry.so with no API key; generations use the workspace's credits. Published in the Official MCP Registry as so.masonry/masonry.",
+  "url": "https://masonry.so/mcp-server",
+  "readme": "https://masonry.so/mcp-server",
+  "runtime": "node",
+  "logo": "https://masonry.so/favicon.ico",
+  "author": "Masonry",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://masonry.so/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "masonry"
+        ]
+      }
+    }
+  ]
+}
