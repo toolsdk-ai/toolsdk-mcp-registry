@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Specita",
+  "packageName": "@toolsdk-remote/specita",
+  "description": "Read-only release evidence for coding agents: apps, releases, findings with cited source files, deliveries and Sentry runtime data for one exact version. OAuth 2.1 sign-in, one workspace per connection.",
+  "url": "https://github.com/temoorx/specita-mcp",
+  "readme": "https://specita.com/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Specita",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.specita.com/mcp"
+    }
+  ]
+}
