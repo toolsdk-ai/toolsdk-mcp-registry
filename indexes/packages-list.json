@@ -63204,5 +63204,285 @@
   "slatebox-mcp": {
     "path": "other-tools-and-integrations/slatebox-mcp.json",
     "category": "other-tools-and-integrations"
+  },
+  "@hyperprobe/mcp-server": {
+    "path": "developer-tools/hyperprobe-mcp.json",
+    "category": "developer-tools"
+  },
+  "@mambalabsdev/mcp-app-store-app-details": {
+    "path": "search-data-extraction/mambalabsdev-mcp-app-store-app-details.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline": {
+    "path": "search-data-extraction/mambalabsdev-mcp-clinical-trials-sponsor-pipeline.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-form-5500-benefit-plans": {
+    "path": "search-data-extraction/mambalabsdev-mcp-form-5500-benefit-plans.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-google-maps-place-photos": {
+    "path": "search-data-extraction/mambalabsdev-mcp-google-maps-place-photos.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-hn-who-is-hiring-jobs": {
+    "path": "search-data-extraction/mambalabsdev-mcp-hn-who-is-hiring-jobs.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-us-warn-layoff-notices": {
+    "path": "search-data-extraction/mambalabsdev-mcp-us-warn-layoff-notices.json",
+    "category": "search-data-extraction"
+  },
+  "@mambalabsdev/mcp-wikidata-company-facts": {
+    "path": "search-data-extraction/mambalabsdev-mcp-wikidata-company-facts.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/almighty-3d": {
+    "path": "gaming/almighty-3d.json",
+    "category": "gaming"
+  },
+  "@toolsdk-remote/antislop-kit": {
+    "path": "developer-tools/antislop-kit.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/autotouch-ai": {
+    "path": "marketing/autotouch-ai.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/b2b-permits-formd-mcp-workflows": {
+    "path": "search-data-extraction/b2b-permits-formd-mcp-workflows.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/carsxe": {
+    "path": "travel-transportation/carsxe.json",
+    "category": "travel-transportation"
+  },
+  "@toolsdk-remote/china-snapshot": {
+    "path": "search-data-extraction/china-snapshot.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/chordsi": {
+    "path": "finance-fintech/chordsi.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/clauderewrite": {
+    "path": "other-tools-and-integrations/clauderewrite.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/co-getchime-scheduler": {
+    "path": "marketing/chime-scheduler.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/copantry": {
+    "path": "other-tools-and-integrations/copantry-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/dio-odi-mcp": {
+    "path": "knowledge-memory/dio-odi-mcp.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/emailtimer": {
+    "path": "marketing/emailtimer.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/freeimagetovideo": {
+    "path": "art-and-culture/freeimagetovideo.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/htf-career-site-posting-index": {
+    "path": "search-data-extraction/htf-career-site-posting-index.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-company-profile-evidence-review": {
+    "path": "search-data-extraction/htf-company-profile-evidence-review.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-employer-job-search-pay-review": {
+    "path": "search-data-extraction/htf-employer-job-search-pay-review.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-facebook-comment-thread-audit": {
+    "path": "marketing/htf-facebook-comment-thread-audit.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-facebook-page-identity-review": {
+    "path": "marketing/htf-facebook-page-identity-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-job-search-eligibility-review": {
+    "path": "search-data-extraction/htf-job-search-eligibility-review.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-linkedin-post-timeline-review": {
+    "path": "marketing/htf-linkedin-post-timeline-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-linkedin-post-topic-review": {
+    "path": "marketing/htf-linkedin-post-topic-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-linkedin-profile-evidence-review": {
+    "path": "file-systems/htf-linkedin-profile-evidence-review.json",
+    "category": "file-systems"
+  },
+  "@toolsdk-remote/htf-meta-ad-change-review": {
+    "path": "marketing/htf-meta-ad-change-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-professional-people-evidence-search": {
+    "path": "search-data-extraction/htf-professional-people-evidence-search.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/htf-reddit-thread-evidence-review": {
+    "path": "marketing/htf-reddit-thread-evidence-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-tiktok-comment-question-review": {
+    "path": "marketing/htf-tiktok-comment-question-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/htf-x-post-evidence-review": {
+    "path": "marketing/htf-x-post-evidence-review.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/hwpx-korean-forms": {
+    "path": "other-tools-and-integrations/hwpx-korean-forms.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/internationalcall-dialing": {
+    "path": "communication/internationalcall-dialing.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/launch-llama-tools-mcp": {
+    "path": "marketing/launch-llama-tools-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/launch-preflight": {
+    "path": "security/launch-preflight.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/llms-txt-foundry": {
+    "path": "marketing/llms-txt-foundry.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/mented-mcp": {
+    "path": "marketing/mented-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/minimo": {
+    "path": "marketing/minimo.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/outreachgenie-workspace": {
+    "path": "customer-data-platforms/outreachgenie-workspace.json",
+    "category": "customer-data-platforms"
+  },
+  "@toolsdk-remote/postsyncer": {
+    "path": "marketing/postsyncer.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/realtimer": {
+    "path": "knowledge-memory/realtimer.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/rel8ble-scrapers": {
+    "path": "search-data-extraction/rel8ble-scrapers.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/simple-muscle-mcp": {
+    "path": "uncategorized/simple-muscle-mcp.json",
+    "category": "uncategorized"
+  },
+  "@toolsdk-remote/simple-photo-gallery-mcp": {
+    "path": "art-and-culture/simple-photo-gallery-mcp.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/simplelisten-mcp": {
+    "path": "uncategorized/simplelisten-mcp.json",
+    "category": "uncategorized"
+  },
+  "@toolsdk-remote/simplepost-mcp": {
+    "path": "marketing/simplepost-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/spatial-compiler": {
+    "path": "developer-tools/spatial-compiler.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/specita": {
+    "path": "developer-tools/specita.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/suresoft-ct": {
+    "path": "developer-tools/suresoft-ct.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/tilla": {
+    "path": "finance-fintech/tilla.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/unhidea-research-mcp": {
+    "path": "finance-fintech/unhidea-research-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/visdenda-seo": {
+    "path": "search-data-extraction/visdenda-seo.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/windsock": {
+    "path": "travel-transportation/windsock.json",
+    "category": "travel-transportation"
+  },
+  "@toolsdk-remote/zugferd-bereit": {
+    "path": "finance-fintech/zugferd-bereit.json",
+    "category": "finance-fintech"
+  },
+  "api-anything": {
+    "path": "search-data-extraction/api-anything.json",
+    "category": "search-data-extraction"
+  },
+  "coronium-proxy-mcp": {
+    "path": "browser-automation/coronium-proxy-mcp.json",
+    "category": "browser-automation"
+  },
+  "opensmm-mcp-server": {
+    "path": "marketing/opensmm-mcp-server.json",
+    "category": "marketing"
+  },
+  "plumbcheck": {
+    "path": "developer-tools/plumbcheck.json",
+    "category": "developer-tools"
+  },
+  "scrapingrabbit-mcp": {
+    "path": "search-data-extraction/scrapingrabbit-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "showoffer": {
+    "path": "version-control/showoffer.json",
+    "category": "version-control"
+  },
+  "sirenic-mcp": {
+    "path": "finance-fintech/sirenic-mcp.json",
+    "category": "finance-fintech"
+  },
+  "wiro-agent-connectors-ga4": {
+    "path": "marketing/wiro-agent-connectors-ga4.json",
+    "category": "marketing"
+  },
+  "wiro-agent-connectors-google-ads": {
+    "path": "marketing/wiro-agent-connectors-google-ads.json",
+    "category": "marketing"
+  },
+  "wiro-agent-connectors-mailchimp": {
+    "path": "marketing/wiro-agent-connectors-mailchimp.json",
+    "category": "marketing"
+  },
+  "wiro-agent-connectors-meta-ads": {
+    "path": "marketing/wiro-agent-connectors-meta-ads.json",
+    "category": "marketing"
+  },
+  "wiro-agent-connectors-youtube": {
+    "path": "marketing/wiro-agent-connectors-youtube.json",
+    "category": "marketing"
   }
 }

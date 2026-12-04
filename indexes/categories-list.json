@@ -577,7 +577,9 @@
       "@toolsdk-remote/maru-japan-hands",
       "@toolsdk-remote/mooncalendar",
       "@toolsdk-remote/perklo",
-      "@toolsdk-remote/farmacia-premier"
+      "@toolsdk-remote/farmacia-premier",
+      "@toolsdk-remote/simple-muscle-mcp",
+      "@toolsdk-remote/simplelisten-mcp"
     ]
   },
   "aggregators": {
@@ -875,7 +877,9 @@
       "wavpolish-mcp",
       "@toolsdk-remote/animate4me",
       "@toolsdk-remote/lissin",
-      "modelflare"
+      "modelflare",
+      "@toolsdk-remote/freeimagetovideo",
+      "@toolsdk-remote/simple-photo-gallery-mcp"
     ]
   },
   "browser-automation": {
@@ -1066,7 +1070,8 @@
       "@portproof/mcp",
       "snaprender-mcp",
       "@toolsdk-remote/browsergpt-agent-by-nova-civai",
-      "benchfleet-mcp"
+      "benchfleet-mcp",
+      "coronium-proxy-mcp"
     ]
   },
   "cloud-platforms": {
@@ -1810,7 +1815,8 @@
       "@toolsdk-remote/linkgents",
       "alice-and-bot-mcp",
       "@toolsdk-remote/whatsapp-agent-by-calypso",
-      "@toolsdk-remote/winly-mcp"
+      "@toolsdk-remote/winly-mcp",
+      "@toolsdk-remote/internationalcall-dialing"
     ]
   },
   "customer-data-platforms": {
@@ -1849,7 +1855,8 @@
       "@toolsdk-remote/com-addtocrm-crm",
       "@toolsdk-remote/relaticle",
       "@toolsdk-remote/customermates",
-      "@toolsdk-remote/sprouts-data"
+      "@toolsdk-remote/sprouts-data",
+      "@toolsdk-remote/outreachgenie-workspace"
     ]
   },
   "databases": {
@@ -2655,7 +2662,13 @@
       "klar-mcp",
       "@toolsdk-remote/cnamio",
       "@toolsdk-remote/tekyous",
-      "@xenoci/box"
+      "@xenoci/box",
+      "@hyperprobe/mcp-server",
+      "@toolsdk-remote/antislop-kit",
+      "@toolsdk-remote/spatial-compiler",
+      "@toolsdk-remote/specita",
+      "@toolsdk-remote/suresoft-ct",
+      "plumbcheck"
     ]
   },
   "data-science-tools": {
@@ -2957,7 +2970,8 @@
       "@toolsdk-remote/converter-studio",
       "mcp-server-paperless",
       "@toolsdk-remote/htf-pdf-toolkit",
-      "@toolsdk-remote/nubbo"
+      "@toolsdk-remote/nubbo",
+      "@toolsdk-remote/htf-linkedin-profile-evidence-review"
     ]
   },
   "finance-fintech": {
@@ -3402,7 +3416,12 @@
       "@toolsdk-remote/com-betterllama-chile-data",
       "@toolsdk-remote/dilutionscan-mcp",
       "@toolsdk-remote/ours-meme-baw",
-      "@toolsdk-remote/splitscanner-mcp"
+      "@toolsdk-remote/splitscanner-mcp",
+      "@toolsdk-remote/chordsi",
+      "@toolsdk-remote/tilla",
+      "@toolsdk-remote/unhidea-research-mcp",
+      "@toolsdk-remote/zugferd-bereit",
+      "sirenic-mcp"
     ]
   },
   "gaming": {
@@ -3464,7 +3483,8 @@
       "@toolsdk-remote/the-commons-live-games",
       "@toolsdk-remote/ripseek",
       "avatarsay-mcp",
-      "@toolsdk-remote/vfxsmith"
+      "@toolsdk-remote/vfxsmith",
+      "@toolsdk-remote/almighty-3d"
     ]
   },
   "knowledge-memory": {
@@ -3730,7 +3750,9 @@
       "@toolsdk-remote/inkdraft-ipad",
       "@toolsdk-remote/memroot",
       "@toolsdk-remote/valorbrain",
-      "@toolsdk-remote/ilolink-mcp"
+      "@toolsdk-remote/ilolink-mcp",
+      "@toolsdk-remote/dio-odi-mcp",
+      "@toolsdk-remote/realtimer"
     ]
   },
   "location-services": {
@@ -4109,7 +4131,30 @@
       "@toolsdk-remote/zerobounce",
       "@zerobounce/mcp",
       "@toolsdk-remote/bannerandbooth",
-      "@toolsdk-remote/spclips"
+      "@toolsdk-remote/spclips",
+      "@toolsdk-remote/autotouch-ai",
+      "@toolsdk-remote/co-getchime-scheduler",
+      "@toolsdk-remote/emailtimer",
+      "@toolsdk-remote/htf-facebook-comment-thread-audit",
+      "@toolsdk-remote/htf-facebook-page-identity-review",
+      "@toolsdk-remote/htf-linkedin-post-timeline-review",
+      "@toolsdk-remote/htf-linkedin-post-topic-review",
+      "@toolsdk-remote/htf-meta-ad-change-review",
+      "@toolsdk-remote/htf-reddit-thread-evidence-review",
+      "@toolsdk-remote/htf-tiktok-comment-question-review",
+      "@toolsdk-remote/htf-x-post-evidence-review",
+      "@toolsdk-remote/launch-llama-tools-mcp",
+      "@toolsdk-remote/llms-txt-foundry",
+      "@toolsdk-remote/mented-mcp",
+      "@toolsdk-remote/minimo",
+      "@toolsdk-remote/postsyncer",
+      "@toolsdk-remote/simplepost-mcp",
+      "opensmm-mcp-server",
+      "wiro-agent-connectors-ga4",
+      "wiro-agent-connectors-google-ads",
+      "wiro-agent-connectors-mailchimp",
+      "wiro-agent-connectors-meta-ads",
+      "wiro-agent-connectors-youtube"
     ]
   },
   "monitoring": {
@@ -5018,7 +5063,25 @@
       "@mambalabsdev/mcp-stepstone-jobs",
       "@toolsdk-remote/call402",
       "@toolsdk-remote/lordevo-shop",
-      "@toolsdk-remote/openradar"
+      "@toolsdk-remote/openradar",
+      "@mambalabsdev/mcp-app-store-app-details",
+      "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline",
+      "@mambalabsdev/mcp-form-5500-benefit-plans",
+      "@mambalabsdev/mcp-google-maps-place-photos",
+      "@mambalabsdev/mcp-hn-who-is-hiring-jobs",
+      "@mambalabsdev/mcp-us-warn-layoff-notices",
+      "@mambalabsdev/mcp-wikidata-company-facts",
+      "@toolsdk-remote/b2b-permits-formd-mcp-workflows",
+      "@toolsdk-remote/china-snapshot",
+      "@toolsdk-remote/htf-career-site-posting-index",
+      "@toolsdk-remote/htf-company-profile-evidence-review",
+      "@toolsdk-remote/htf-employer-job-search-pay-review",
+      "@toolsdk-remote/htf-job-search-eligibility-review",
+      "@toolsdk-remote/htf-professional-people-evidence-search",
+      "@toolsdk-remote/rel8ble-scrapers",
+      "@toolsdk-remote/visdenda-seo",
+      "api-anything",
+      "scrapingrabbit-mcp"
     ]
   },
   "security": {
@@ -5208,7 +5271,8 @@
       "@toolsdk-remote/the-network-tools",
       "caelo",
       "sprutmonitor-mcp",
-      "@toolsdk-remote/htf-email-domain-checker"
+      "@toolsdk-remote/htf-email-domain-checker",
+      "@toolsdk-remote/launch-preflight"
     ]
   },
   "sports": {
@@ -5446,7 +5510,9 @@
       "@toolsdk-remote/com-simowl-esim",
       "@toolsdk-remote/johnvc-google-flights",
       "@toolsdk-remote/nxtl-esim",
-      "@toolsdk-remote/weeple-logistics"
+      "@toolsdk-remote/weeple-logistics",
+      "@toolsdk-remote/carsxe",
+      "@toolsdk-remote/windsock"
     ]
   },
   "version-control": {
@@ -5533,7 +5599,8 @@
       "@modelcontextprotocol/server-gitlab",
       "local-git",
       "github-pr-&-issue-analyzer",
-      "@toolsdk-remote/carbon-forge"
+      "@toolsdk-remote/carbon-forge",
+      "showoffer"
     ]
   },
   "other-tools-and-integrations": {
@@ -6471,7 +6538,10 @@
       "editin-record",
       "@toolsdk-remote/eventtia-mcp",
       "@toolsdk-remote/slatebox",
-      "slatebox-mcp"
+      "slatebox-mcp",
+      "@toolsdk-remote/clauderewrite",
+      "@toolsdk-remote/copantry",
+      "@toolsdk-remote/hwpx-korean-forms"
     ]
   }
 }
