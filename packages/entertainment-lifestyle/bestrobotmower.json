@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "BestRobotMower.co",
+  "packageName": "@toolsdk-remote/bestrobotmower",
+  "description": "Compare 80+ wire-free, RTK, and LiDAR robot lawn mowers by lawn area, slope, specs, daily store prices (US, AU, CA, UK, EU), and real 30-day-low deals. Read-only, no authentication.",
+  "url": "https://github.com/yumaheymans/bestrobotmower-mcp",
+  "readme": "https://bestrobotmower.co/assistants",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "logo": "https://bestrobotmower.co/brand/icon-400.png",
+  "author": "BestRobotMower.co",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bestrobotmower.co/api/mcp"
+    }
+  ]
+}
