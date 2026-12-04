@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "LinkedIn Profile Post Timeline Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-linkedin-post-timeline-review",
+  "description": "Compare authorised LinkedIn post snapshots for new posts, text changes and available counts. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/linkedin-post-timeline-review",
+  "readme": "https://howthtechnologyfactory.pro/products/linkedin-post-timeline-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-timeline-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

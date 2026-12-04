@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Facebook Page Identity Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-facebook-page-identity-review",
+  "description": "Find source-backed Facebook Page links and compare dated Page records for identity changes. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/facebook-page-identity-review",
+  "readme": "https://howthtechnologyfactory.pro/products/facebook-page-identity-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-page-identity-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
