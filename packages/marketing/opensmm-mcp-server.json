@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "OpenSMM",
+  "packageName": "opensmm-mcp-server",
+  "description": "Order social media growth services (followers, likes, views, members) from an AI agent: search a provider-neutral catalog, get a quote, create an idempotent order and track execution over MCP or REST.",
+  "url": "https://github.com/opensmm-protocol/mcp-server",
+  "readme": "https://github.com/opensmm-protocol/mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "opensmm-protocol",
+  "env": {}
+}
