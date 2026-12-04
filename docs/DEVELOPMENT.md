@@ -61,7 +61,7 @@ Before you begin, ensure your development environment meets the following requir
 - **Web Framework**: Hono.js + OpenAPI (Zod)
 - **Architecture**: Domain-Driven Design (DDD) + Service Object Pattern
 - **Search Service**: MeiliSearch (optional)
-- **Sandbox Providers**: LOCAL / Sandock / Daytona / E2B
+- **Sandbox Providers**: LOCAL / Sandock / Daytona / E2B / boxd
 - **Build Tool**: TypeScript Compiler (tsc)
 - **Code Formatting**: Biome
 - **Testing**: Vitest
@@ -82,6 +82,7 @@ This project has two main purposes:
   - **Sandock** - Lightweight Docker sandbox for AI agents
   - **Daytona** - Cloud development environments
   - **E2B** - Code interpreter sandbox
+  - **boxd** - Isolated cloud machines, one per sandbox
 - 🌐 **RESTful API** - Complete API with OpenAPI/Swagger documentation
 - ⚡ **Performance** - Async execution with connection pooling
 
@@ -542,6 +543,12 @@ If you need to customize, you can configure the following variables:
 | `DAYTONA_API_KEY` | Daytona API Key (required when switching Provider) | - |
 | `DAYTONA_API_URL` | Daytona service URL | - |
 | `E2B_API_KEY` | E2B API Key (required when switching Provider) | - |
+| `BOXD_API_KEY` | boxd API Key (required when switching Provider) | - |
+| `BOXD_ORG` | boxd organization for sandbox machines | the API key's org, or personal |
+| `BOXD_REGION` | boxd region (`fra`, `nyc`) | the API's default |
+| `BOXD_SNAPSHOT` | boxd snapshot to start sandbox machines from | - |
+| `BOXD_MACHINE_PREFIX` | Name prefix for sandbox machines | `toolsdk-mcp` |
+| `BOXD_AUTO_DESTROY_SECONDS` | Delete a sandbox machine this long after it starts, in case it is not cleaned up (`0` turns it off) | `3600` |
 
 #### Sandbox Provider Options
 
@@ -549,6 +556,7 @@ If you need to customize, you can configure the following variables:
 - **LOCAL** - Direct local execution, no isolation (for development and testing)
 - **DAYTONA** - Cloud development environment (team collaboration)
 - **E2B** - Code interpreter sandbox (specific scenarios)
+- **BOXD** - Isolated [boxd](https://boxd.sh?ref=toolsdk-mcp-registry) machine per sandbox. Each new machine installs pnpm and the MCP SDK before its first tool call (a few seconds). Set `BOXD_SNAPSHOT` to a snapshot of a machine that already has them to skip that step
 
 </details>
 
