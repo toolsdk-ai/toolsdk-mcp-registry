@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Coronium Mobile Proxies",
+  "packageName": "coronium-proxy-mcp",
+  "description": "Official MCP server for Coronium dedicated 4G/5G mobile proxy lines (real SIMs on carrier networks): list owned proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock by country and carrier, quote renewals and work with support tickets. With no token, coronium_create_account opens an account for the agent. Buying and renewing (buyer profile) stays off unless CORONIUM_ENABLE_SPENDING=1 and each purchase needs the person's approved total. Accounts are funded through the Coronium REST API by card, USDT/BTC, Stripe MPP (Link CLI) or x402 USDC on Base. Hosted OAuth endpoint: https://api.coronium.io/mcp (never spends).",
+  "url": "https://github.com/coroniumio/coronium-proxy-mcp",
+  "readme": "https://github.com/coroniumio/coronium-proxy-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "CORONIUM_API_TOKEN": {
+      "description": "Coronium API key from https://dashboard.coronium.io/en/account#api-access (Account, API Access). Leave empty to let the agent open an account with coronium_create_account.",
+      "required": false,
+      "secret": true
+    },
+    "CORONIUM_TOOL_PROFILE": {
+      "description": "Tool set: directory (22 tools, no spending), buyer, or full (default).",
+      "required": false
+    },
+    "CORONIUM_ENABLE_SPENDING": {
+      "description": "Set to 1 to allow purchases and renewals. Off by default.",
+      "required": false
+    }
+  }
+}
