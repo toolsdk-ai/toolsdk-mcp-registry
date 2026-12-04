@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Wiro Agent Connectors: Google Analytics 4",
+  "key": "wiro-agent-connectors-ga4",
+  "packageName": "@wiro-ai/wiro-agent-connectors",
+  "description": "Google Analytics 4 reports through the Data and Admin APIs: reports on any metrics and dimensions over several date ranges, realtime reports, batched reports, metadata and compatibility checks. Part of Wiro Agent Connectors; runs with your own Google OAuth token.",
+  "url": "https://github.com/wiroai/Wiro-Agent-Connectors",
+  "readme": "https://github.com/wiroai/Wiro-Agent-Connectors/blob/main/src/vendors/ga4/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://wiro.ai/images/favicon/icon-512x512.png",
+  "author": "Wiro AI",
+  "binArgs": ["ga4"],
+  "env": {
+    "GA4_ACCESS_TOKEN": {
+      "description": "Google OAuth access token for a Google account that can open the properties, with the analytics.readonly and analytics.edit scopes.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
