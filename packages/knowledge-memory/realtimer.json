@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Realtimer",
+  "packageName": "@toolsdk-remote/realtimer",
+  "description": "Read your saved Realtimer call transcripts and AI summaries (sales, real estate and recruiting calls recorded by the Realtimer app for Mac and Windows). list_calls finds calls by client, company or topic; get_call returns a call's summary and full transcript. Read-only. Sign-in with a Realtimer account; saved calls need Realtimer Pro.",
+  "url": "https://realtimer.ai/",
+  "readme": "https://realtimer.ai/help/claude/",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Realtimer",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://realtimer.ai/api/mcp",
+      "auth": { "type": "oauth2", "scopes": ["calls:read"] }
+    }
+  ]
+}
