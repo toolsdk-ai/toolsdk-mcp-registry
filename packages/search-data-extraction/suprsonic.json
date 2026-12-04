@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Suprsonic",
+  "packageName": "@toolsdk-remote/suprsonic",
+  "description": "Unified agent API and remote MCP server giving AI agents 25+ capabilities through one connection: web search, web scraping (#1 on Datacircle), screenshots, email finding & verification, profile & company enrichment, site intelligence, and audio/video transcription. Connects via OAuth or API key (25 free credits, no card) or pay-per-call over MPP/x402.",
+  "url": "https://github.com/O-mega-Enterprise/suprsonic-mcp",
+  "readme": "https://suprsonic.ai/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/O-mega-Enterprise/suprsonic-mcp/main/icon.png",
+  "author": "O-mega Enterprise, Inc.",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://suprsonic.ai/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
