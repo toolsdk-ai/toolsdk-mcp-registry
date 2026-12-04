@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "name": "PlumbCheck",
+  "packageName": "plumbcheck",
+  "bin": "bin/plumbcheck-control.js",
+  "description": "Lets an AI assistant write, validate and run regression tests for AI agents' tool calls: draft a JSON contract from a description (allowed, denied and approval-required tools), run the suite against replayed fixtures with zero live tool calls, then explain, compare and export the runs. Works on a local workspace; no account or API key.",
+  "url": "https://github.com/stepan4002/plumbcheck",
+  "readme": "https://github.com/stepan4002/plumbcheck/blob/main/docs/MCP.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "stepan4002",
+  "env": {}
+}
