@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Rightmark",
+  "packageName": "@toolsdk-remote/rightmark",
+  "description": "Appraise private AI training datasets against 50 published Price Index benchmarks across 12 families, browse active buyer Hot Data requests, and prepare anonymized licensing dossiers with zero raw data uploaded to chat.",
+  "url": "https://github.com/belkins-labs/rightmark-mcp",
+  "readme": "https://rightmark.ai/connect-ai/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://rightmark.ai/apple-icon.png",
+  "author": "Rightmark",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rightmark.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
