@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Domain Intelligence, Email Security & Tech Stack API",
+  "packageName": "@toolsdk-remote/apify-domain-intel-api",
+  "description": "Pure-Node.js MCP server (58.5 MB RAM) for batch DNS, email host & gateway detection, SPF/DMARC readiness scoring (0-100), IANA RDAP registration, live TLS/SSL expiry, and HTTP/CDN/tech-stack fingerprinting via Apify MCP.",
+  "url": "https://github.com/tikzyre8-cmyk/domain-intel-api",
+  "readme": "https://github.com/tikzyre8-cmyk/domain-intel-api#readme",
+  "runtime": "node",
+  "author": "Apex Automation Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=deliberate_gratitude_shj/domain-intel-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
