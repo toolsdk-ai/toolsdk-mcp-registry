@@ -1,0 +1,29 @@
+{
+  "type": "mcp-server",
+  "name": "Memoreal MCP",
+  "packageName": "@kolivri/memoreal-mcp",
+  "packageVersion": "1.1.1",
+  "description": "Deterministic long-term memory and polyglot code intelligence MCP server with 32 tools for AI coding agents across 17 harnesses, supporting stdio and Streamable HTTP at https://mcp.memoreal.kolivri.com/v1/mcp.",
+  "url": "https://github.com/kolivritech/memoreal-mcp",
+  "readme": "https://github.com/kolivritech/memoreal-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/kolivritech/memoreal-mcp/main/assets/logo-400.png",
+  "author": "Kolivri",
+  "env": {
+    "MEMOREAL_API_KEY": {
+      "description": "Memoreal Cloud API key from https://memoreal.kolivri.com/register (optional at startup when using interactive browser OAuth via connect_account)",
+      "required": false,
+      "secret": true
+    },
+    "MEMOREAL_NAMESPACE": {
+      "description": "Default project or workspace namespace when omitted from tool arguments",
+      "required": false
+    },
+    "MEMOREAL_API_URL": {
+      "description": "Memoreal Cloud API base URL",
+      "required": false,
+      "default": "https://memoreal.kolivri.com"
+    }
+  }
+}
