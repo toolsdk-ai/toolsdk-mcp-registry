@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Propheus Digital Atlas",
+  "packageName": "@toolsdk-remote/propheus-digital-atlas",
+  "description": "Real-world US location intelligence for AI agents across 20 tools: demographics, household spending, livability scores, H3-9 spatial economics, places, drive/walk trade areas, lookalike area similarity, and site scorecards across all 50 US states.",
+  "url": "https://github.com/Propheus/digital-atlas",
+  "readme": "https://propheus.com/digital-atlas/mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "logo": "https://propheus.com/icon-512.png",
+  "author": "Propheus",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.propheus.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
