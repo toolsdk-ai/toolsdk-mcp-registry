@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Google Trends History Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-google-trends-history-review",
+  "description": "Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/google-trends-history-review",
+  "readme": "https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

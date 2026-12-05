@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "EU Procurement Lead Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-eu-procurement-lead-review",
+  "description": "Review published EU tenders by CPV and prioritise leads by the original tender dates. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+  "readme": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Google Sheets Keyed Reconciliation | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-sheet-keyed-reconciliation",
+  "description": "Preview Google Sheets changes by SKU, verify approved writes, and export the review. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation",
+  "readme": "https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
