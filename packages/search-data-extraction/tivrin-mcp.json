@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "Tivrin MCP Server",
+  "packageName": "tivrin-mcp",
+  "description": "Zero-auth MCP server and stdio bridge querying 600,000+ live direct-employer open roles across 33,000+ company career sites and employer-stated salary benchmarks (public Streamable HTTP endpoint at https://tivrin.com/mcp/public).",
+  "url": "https://github.com/Tivrin/tivrin-mcp-server",
+  "readme": "https://github.com/Tivrin/tivrin-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Tivrin",
+  "env": {}
+}
