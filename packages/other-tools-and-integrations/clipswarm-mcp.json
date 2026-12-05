@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "ClipSwarm (stdio)",
+  "packageName": "clipswarm-mcp",
+  "description": "Local stdio ClipSwarm MCP bridge: turn YouTube, Kick, and Twitch streams into captioned vertical shorts, chat with ClipSwarm's AI clip editor, schedule social posts, and create public watch links.",
+  "url": "https://github.com/marginsystems/clipswarm-mcp",
+  "readme": "https://github.com/marginsystems/clipswarm-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://clipswarm.ai/apple-touch-icon.png",
+  "author": "ClipSwarm",
+  "env": {
+    "CLIPSWARM_API_KEY": {
+      "description": "ClipSwarm API key (sck_...) from https://clipswarm.ai/dashboard under Integrations.",
+      "required": true,
+      "secret": true
+    },
+    "CLIPSWARM_URL": {
+      "description": "Optional custom ClipSwarm MCP endpoint URL (defaults to https://clipswarm.ai/v1/mcp).",
+      "required": false
+    }
+  }
+}
