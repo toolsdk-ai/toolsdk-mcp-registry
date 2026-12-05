@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "AIPayGen",
+  "packageName": "aipaygen-mcp",
+  "description": "Pay-per-call tools for agents: web and company intel, crypto, media. Free API key with no card, or pay per call in USDC with x402.",
+  "url": "https://github.com/Damien829/aipaygen",
+  "readme": "https://github.com/Damien829/aipaygen#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "AIPAYGEN_API_KEY": {
+      "description": "Optional prepaid key (apg_...). Get a free one at https://aipaygen.com/start. Without it, paid tools answer with an x402 price.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
