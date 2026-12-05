@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "StormEval",
+  "packageName": "@toolsdk-remote/stormeval",
+  "description": "Open AI code review benchmark MCP server: list PR tracks, inspect published scores, and submit tool reviews for free sponsored GPT-5.2 judging.",
+  "url": "https://github.com/marginsystems/stormeval-bench",
+  "readme": "https://github.com/marginsystems/stormeval-bench#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "logo": "https://mergestorm.ai/images/android-chrome-512x512.png",
+  "author": "Mergestorm",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mergestorm.ai/api/v1/stormeval/mcp"
+    }
+  ]
+}
