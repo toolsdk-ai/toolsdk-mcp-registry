@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Sprites",
+  "packageName": "@toolsdk-remote/sprites",
+  "description": "Hosted MCP server for Sprites, an AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO. It audits accounts, finds wasted spend and proposes changes as approval cards that only run after you approve. A Sprites account is required.",
+  "url": "https://www.sprites.ai",
+  "readme": "https://github.com/sprites-ai/ads-mcp-servers",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Sprites",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
