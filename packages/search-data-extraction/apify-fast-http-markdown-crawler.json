@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Fast HTTP Markdown Crawler",
+  "packageName": "@toolsdk-remote/apify-fast-http-markdown-crawler",
+  "description": "Zero-browser Node.js/TypeScript MCP server (39.8 MB peak RAM) crawling single URLs, batches, same-domain trees, and XML sitemaps into clean RAG Markdown with /llms.txt + /llms-full.txt parsing, boilerplate stripping, metadata, and token counts.",
+  "url": "https://github.com/tikzyre8-cmyk/fast-http-markdown-crawler",
+  "readme": "https://github.com/tikzyre8-cmyk/fast-http-markdown-crawler#readme",
+  "runtime": "node",
+  "author": "Apex Automation Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=deliberate_gratitude_shj/fast-http-markdown-crawler",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
