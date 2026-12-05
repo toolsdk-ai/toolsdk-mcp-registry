@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Polymarket & Kalshi Odds, Orderbook & Arb Scraper (MCP)",
+  "packageName": "@toolsdk-remote/prediction-markets-mcp",
+  "description": "Live pure-HTTP prediction market odds, L2 orderbooks, 24h volume leaders, and cross-venue spreads across Polymarket & Kalshi on Apify ($0 Actor start fee, OAuth 2.1).",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/servers/prediction-markets-mcp.html",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/prediction-markets-mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
