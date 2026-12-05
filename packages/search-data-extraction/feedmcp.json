@@ -15,9 +15,7 @@
       "url": "https://api.feedmcp.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "api"
-        ]
+        "scopes": ["api"]
       }
     }
   ]
