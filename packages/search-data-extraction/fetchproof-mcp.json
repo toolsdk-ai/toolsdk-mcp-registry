@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Fetchproof MCP",
+  "packageName": "@fetchproof/mcp",
+  "packageVersion": "0.1.1",
+  "description": "133 tools for public social, ad-library, and race-result data, including YouTube, TikTok, Instagram, Reddit, Pinterest, the Meta Ad Library, LinkedIn, and official race results by bib. Prepaid credits with 100 free credits and no subscription. FETCHPROOF_API_KEY is required for tools/call; initialize and tools/list work without a key. Hosted Streamable HTTP endpoint at https://api.fetchproof.com/mcp (send the key as Authorization: Bearer or x-api-key), or run the stdio server via npx @fetchproof/mcp. Published in the official MCP Registry as com.fetchproof/mcp.",
+  "url": "https://github.com/slurpsyrup/fetchproof-mcp",
+  "readme": "https://github.com/slurpsyrup/fetchproof-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "LUXITAG LLC",
+  "env": {
+    "FETCHPROOF_API_KEY": {
+      "description": "Fetchproof API key from https://app.fetchproof.com. Required for tools/call; initialize and tools/list work without a key.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
