@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "ThreeNative Sculpt MCP",
+  "packageName": "threenative-sculpt-mcp",
+  "description": "MCP server with twelve fail-closed tools that guide and gate how an agent turns a reference image into user-owned procedural Three.js source.",
+  "url": "https://github.com/ThreeNativeHQ/threenative-sculpt-mcp",
+  "readme": "https://github.com/ThreeNativeHQ/threenative-sculpt-mcp#readme",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "author": "ThreeNative",
+  "env": {}
+}
