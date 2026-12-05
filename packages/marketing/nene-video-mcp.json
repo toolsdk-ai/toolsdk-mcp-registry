@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "NENE Video",
+  "packageName": "@toolsdk-remote/nene-video-mcp",
+  "description": "Zero-auth remote MCP server to generate AI videos (Kling 4.0, Seedance 2.5, MiniMax H3, Gemini Omni 1.2), free preview images (3/hr per IP), and 60fps motion graphics in Claude, ChatGPT & Cursor without an API key.",
+  "url": "https://github.com/tengbot/nene-video-mcp",
+  "readme": "https://github.com/tengbot/nene-video-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "NENE Video",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.nene.video/mcp"
+    }
+  ]
+}
