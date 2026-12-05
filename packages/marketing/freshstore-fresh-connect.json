@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Fresh Connect by FreshStore",
+  "packageName": "@toolsdk-remote/freshstore-fresh-connect",
+  "description": "Read and edit the affiliate sites on your FreshStore account: products, articles, pages, categories and site stats.",
+  "url": "https://www.freshstore.com/features/connect-your-ai",
+  "readme": "https://guides.freshstore.com/article/826-connect-your-ai-app-with-fresh-connect",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://my.freshstore.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:use"]
+      }
+    }
+  ]
+}
