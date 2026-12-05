@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Sheet Transfer Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-sheet-transfer-review",
+  "description": "Preview and verify a bounded Google Sheets transfer into a new tab with typed values. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/sheet-transfer-review",
+  "readme": "https://howthtechnologyfactory.pro/products/sheet-transfer-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Trending Now Region Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-trending-now-region-review",
+  "description": "Review current Google Trends topics by country and compare matching titles across regions. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/trending-now-region-review",
+  "readme": "https://howthtechnologyfactory.pro/products/trending-now-region-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Storefront Catalog Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-storefront-catalog-review",
+  "description": "Review public Shopify and WooCommerce prices and availability with source and currency. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/storefront-catalog-review",
+  "readme": "https://howthtechnologyfactory.pro/products/storefront-catalog-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
