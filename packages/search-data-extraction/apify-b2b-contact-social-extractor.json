@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "B2B Contact, Email, Phone & Social Profile Extractor",
+  "packageName": "@toolsdk-remote/apify-b2b-contact-social-extractor",
+  "description": "Zero-browser Node.js/TypeScript MCP server (101 MB peak RAM) crawling company homepages plus /contact, /about, /team, /imprint, and /legal pages to extract deduplicated emails (role vs. personal), normalized phones, 7 social networks, and JSON-LD addresses.",
+  "url": "https://github.com/tikzyre8-cmyk/b2b-contact-social-extractor",
+  "readme": "https://github.com/tikzyre8-cmyk/b2b-contact-social-extractor#readme",
+  "runtime": "node",
+  "author": "Apex Automation Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=deliberate_gratitude_shj/b2b-contact-social-extractor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
