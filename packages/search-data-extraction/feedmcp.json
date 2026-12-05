@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "FeedMCP",
+  "packageName": "@toolsdk-remote/feedmcp",
+  "description": "Hosted MCP server with read-only public data across 21 global and Chinese platforms (193 endpoints): Xiaohongshu (RedNote, including PGY creator and keyword data), Douyin (including Xingtu creator data and Ocean Engine trend index), WeChat Official Accounts, Channels and Search, Weibo, Bilibili, Zhihu, Kuaishou, TikTok, YouTube, Instagram, X, Reddit, LinkedIn, Threads, Pinterest, Telegram, Facebook, and Meta and Google ad libraries. find and describe are free without signing in; call fetches one page per endpoint from $0.0003 with failed calls free. Supports OAuth 2.1 (dynamic client registration) or Bearer API key.",
+  "url": "https://github.com/FeedMCP/feedmcp",
+  "readme": "https://feedmcp.com/mcp/",
+  "runtime": "node",
+  "logo": "https://feedmcp.com/favicon.svg",
+  "author": "FeedMCP",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.feedmcp.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "api"
+        ]
+      }
+    }
+  ]
+}
