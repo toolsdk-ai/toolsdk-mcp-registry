@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "SEC EDGAR Scraper: 10-K/10-Q, XBRL, Form 4 & Form D (MCP)",
+  "packageName": "@toolsdk-remote/sec-edgar-filings-mcp",
+  "description": "Official pure-HTTP SEC EDGAR API for 10-K/10-Q/8-K filings, normalized XBRL financials, Form 4 insider trades, and Form D startup raises on Apify ($0 start fee, OAuth 2.1).",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/servers/sec-edgar-filings-mcp.html",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/sec-edgar-filings-mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

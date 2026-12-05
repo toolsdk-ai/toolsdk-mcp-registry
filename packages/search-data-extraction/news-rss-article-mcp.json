@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Google News, RSS Feed & Article Markdown Scraper (MCP)",
+  "packageName": "@toolsdk-remote/news-rss-article-mcp",
+  "description": "Pure-HTTP Google News & Hacker News search, RSS/Atom feed aggregation, and clean Markdown article extraction on Apify ($0 Actor start fee, OAuth 2.1 Streamable HTTP).",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/servers/news-rss-article-mcp.html",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/news-rss-article-mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
