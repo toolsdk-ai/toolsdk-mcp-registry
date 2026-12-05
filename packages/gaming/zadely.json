@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Zadely",
+  "packageName": "@toolsdk-remote/zadely",
+  "description": "Search curated AI-made browser games by genre, credited AI tool, game engine, multiplayer, and phone support, list Vibe Jam winners, or prepare creator game submission drafts. Hosted read-only remote Streamable HTTP server with no authentication required.",
+  "url": "https://zadely.com",
+  "readme": "https://zadely.com/mcp-server/",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://zadely.com/apple-touch-icon.png",
+  "author": "Zadely",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zadely.com/mcp/"
+    }
+  ]
+}
