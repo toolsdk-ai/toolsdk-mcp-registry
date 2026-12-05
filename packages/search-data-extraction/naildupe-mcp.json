@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "NailDupe",
+  "packageName": "@toolsdk-remote/naildupe-mcp",
+  "description": "Searches nail products on AliExpress (gel polish by colour, cat eye and builder gel, chrome powders, rhinestones, press-on nails, lamps) with prices in the delivery country's currency and labels for what a listing needs or cannot prove (gel needs a lamp, cat eye needs a magnet), and searches and returns NailDupe's nail guides. Read-only, no authentication.",
+  "url": "https://github.com/skazi1976/naildupe",
+  "readme": "https://naildupe.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://naildupe.com/mcp"
+    }
+  ]
+}
