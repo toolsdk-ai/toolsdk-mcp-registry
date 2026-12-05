@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Keyword Planner Export Review | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-keyword-demand-evidence",
+  "description": "Review Google Keyword Planner exports, keeping search ranges, missing values and bid currency. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/keyword-demand-evidence",
+  "readme": "https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
