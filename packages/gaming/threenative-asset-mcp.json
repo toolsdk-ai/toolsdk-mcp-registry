@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "ThreeNative Asset MCP",
+  "packageName": "threenative-asset-mcp",
+  "description": "MCP server that lets AI agents find, inspect and download game-ready 3D models, textures, HDRIs, animations and audio from several providers.",
+  "url": "https://github.com/ThreeNativeHQ/threenative-asset-mcp",
+  "readme": "https://github.com/ThreeNativeHQ/threenative-asset-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ThreeNative",
+  "env": {
+    "SKETCHFAB_API_TOKEN": {
+      "description": "Sketchfab API token. Needed only to download Sketchfab models.",
+      "required": false,
+      "secret": true
+    },
+    "ELEVENLABS_API_KEY": {
+      "description": "ElevenLabs API key. Needed only to generate audio.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
