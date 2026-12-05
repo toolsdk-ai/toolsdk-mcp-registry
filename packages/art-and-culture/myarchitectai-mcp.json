@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "MyArchitectAI",
+  "packageName": "@myarchitectai/mcp",
+  "description": "Photorealistic architectural renders from sketches, CAD exports and photos, plus prompt edits, retexturing, lighting and atmosphere changes, style transfer, animation and 4K/8K upscaling through the MyArchitectAI API.",
+  "url": "https://github.com/MyArchitectAI/myarchitectai-api-mcp",
+  "readme": "https://github.com/MyArchitectAI/myarchitectai-api-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "MYARCHITECTAI_API_KEY": {
+      "description": "MyArchitectAI API key from https://portal.myarchitectai.com.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
