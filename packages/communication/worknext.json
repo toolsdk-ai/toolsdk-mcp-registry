@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "WorkNext",
+  "packageName": "@toolsdk-remote/worknext",
+  "description": "Hosted MCP server for WorkNext: what to work on next from Gmail, Slack and Google Calendar. Read the user's lists (replies owed, waiting on, promises, meetings), mark items done, snooze them or add a task note, and, on connections the user allows to act, send an approved reply in the same thread, answer or create meetings, and create Google Docs, Sheets or Slides. Needs a WorkNext account (3-day free trial, then $19 a month).",
+  "url": "https://github.com/Heybe-ai/worknext-mcp",
+  "readme": "https://worknext.tech/ai-assistants",
+  "runtime": "node",
+  "author": "HeyNews LLC",
+  "logo": "https://worknext.tech/brand/worknext-mark-white-on-green-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://worknext.tech/mcp",
+      "auth": { "type": "oauth2", "scopes": ["worknext"] }
+    }
+  ]
+}
