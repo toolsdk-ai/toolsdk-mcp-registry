@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "ColdMemory",
+  "packageName": "coldmemory",
+  "packageVersion": "0.3.6",
+  "bin": "coldmemory",
+  "binArgs": ["mcp", "--local-unsigned", "--tools", "memory_ask"],
+  "description": "Local-first AI agent memory MCP server written in pure Python stdlib (zero third-party dependencies, Apache-2.0). Reads local Markdown notes and repo docs from disk on every call with live file:line verification, a Keyed Decision Ledger, instant rm forget, and a 234-token single-tool schema (memory_ask). Create a 0700 store with `coldmemory init --store <path> <notes_dir>` and pass `--store <path>` when launching `uvx coldmemory mcp --local-unsigned --tools memory_ask --store <path>`.",
+  "url": "https://github.com/coldstack-dev/coldstack/tree/main/memory",
+  "readme": "https://github.com/coldstack-dev/coldstack/blob/main/memory/README.md",
+  "author": "ColdStack",
+  "license": "Apache-2.0",
+  "runtime": "python",
+  "env": {}
+}
