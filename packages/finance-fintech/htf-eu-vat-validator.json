@@ -12,7 +12,7 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
-      "auth": {"type": "oauth2"}
+      "auth": { "type": "oauth2" }
     }
   ]
 }
