@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Youtube Advanced Suite",
+  "packageName": "plaudo-yt",
+  "binArgs": ["mcp"],
+  "description": "Read-only MCP server over your own YouTube channel analytics: channel overview, videos, daily series, traffic sources with impressions and CTR, retention curves, audience and comments, read from a local SQLite history that plaudo-yt captures from YouTube Studio with your own sign-in. The server never calls YouTube; run plaudo-yt serve once to sign in and capture. Unofficial, not affiliated with YouTube or Google.",
+  "url": "https://github.com/nicklaunches/youtube-advanced-suite",
+  "readme": "https://github.com/nicklaunches/youtube-advanced-suite#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "nicklaunches",
+  "env": {
+    "PLAUDO_HOME": {
+      "description": "Data folder holding the captured SQLite database; defaults to the platform data directory.",
+      "required": false
+    }
+  }
+}
