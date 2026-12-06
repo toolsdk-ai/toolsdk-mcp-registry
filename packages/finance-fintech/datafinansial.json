@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "DataFinansial",
+  "packageName": "@toolsdk-remote/datafinansial",
+  "description": "Free hosted read-only MCP server for Indonesia Stock Exchange (IDX/BEI) financial statements with PDF source-page provenance, 12 tools, 21 core concepts, and up to 30 annual / 40 quarterly periods. Requires a free DataFinansial account (OAuth 2.1 or PAT).",
+  "url": "https://github.com/DataFinansial/datafinansial-mcp",
+  "readme": "https://github.com/DataFinansial/datafinansial-mcp#readme",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "DataFinansial",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.datafinansial.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["email"]
+      }
+    }
+  ]
+}
