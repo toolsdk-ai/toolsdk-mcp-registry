@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Workspace369",
+  "packageName": "@toolsdk-remote/com-workspace369-mcp",
+  "description": "Official remote MCP server for Workspace369 client-work CRM: manage clients, deals, branded proposals, contracts signed online, invoices, projects, tasks, scheduling, and follow-ups from Claude, ChatGPT, and Cursor (client sends wait for approval by default).",
+  "url": "https://github.com/Workspace369-LLC/workspace369-mcp",
+  "readme": "https://workspace369.com/integrations/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://workspace369.com/favicon/android-chrome-512x512.png",
+  "author": "Workspace369 LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.workspace369.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
