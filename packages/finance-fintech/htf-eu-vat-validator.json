@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "EU VAT Validator (VIES) by HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-eu-vat-validator",
+  "description": "Check EU VAT numbers against VIES for customer and supplier review. Connect with your own Apify account. See the product page for Actor usage charges.",
+  "url": "https://apify.com/apifmcpfactory/eu-vat-validator",
+  "readme": "https://howthtechnologyfactory.pro/products/eu-vat-validator.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
