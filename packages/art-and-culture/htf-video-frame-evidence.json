@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Video Frame Evidence | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-video-frame-evidence",
+  "description": "Check frames at edit cues in a WebM clip and export a printable sheet with measured timestamps. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/video-frame-evidence",
+  "readme": "https://howthtechnologyfactory.pro/products/video-frame-evidence.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/video-frame-evidence",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
