@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Apex Flow Web Scraper",
+  "packageName": "apex-flow-web-scraper",
+  "description": "Firecrawl-compatible web scraping for MCP clients: scrape pages to clean Markdown, read batches of URLs, check pages for changes, map sitemaps, crawl sites and search the web, through the hosted Apex Flow Web Scraper API.",
+  "url": "https://github.com/Apexflowlabsllc/apex-flow-web-scraper",
+  "readme": "https://github.com/Apexflowlabsllc/apex-flow-web-scraper#readme",
+  "runtime": "python",
+  "license": "BUSL-1.1",
+  "author": "Apex Flow Labs",
+  "env": {
+    "APEX_SCRAPER_API_KEY": {
+      "description": "API key for the Apex Flow Web Scraper hosted API (free trial key at https://webscraper.apexflowlabs.com).",
+      "required": true,
+      "secret": true
+    }
+  }
+}
