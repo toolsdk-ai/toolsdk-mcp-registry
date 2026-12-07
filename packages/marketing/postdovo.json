@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "PostDovo",
+  "packageName": "@toolsdk-remote/postdovo",
+  "description": "Plan, draft, schedule and publish social media posts on the accounts you connected in PostDovo (Instagram, LinkedIn, X, TikTok and more), with images, videos and carousels. Sign in with your own PostDovo account; publishing runs only after you confirm a preview.",
+  "readme": "https://postdovo.com/agents/",
+  "runtime": "node",
+  "author": "PostDovo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.postdovo.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
