@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "ReUI",
+  "packageName": "@toolsdk-remote/reui",
+  "description": "The ReUI MCP server puts the live ReUI registry inside your coding agent - scored search, real component APIs, and exact install commands over one endpoint. It is free with a ReUI account: the first connection opens a \"Sign in with ReUI\" approval in your browser, and a free account is created in that flow if you do not have one.",
+  "url": "https://github.com/keenthemes/reui",
+  "readme": "https://reui.io/docs/mcp?utm_source=toolsdk&utm_medium=directory&utm_campaign=reui-dec26",
+  "runtime": "node",
+  "author": "ReUI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.reui.io",
+      "auth": { "type": "oauth2", "scopes": ["mcp"] }
+    }
+  ]
+}
