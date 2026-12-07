@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Substack & Apple Podcasts Scraper: Posts, RSS & Emails (MCP)",
+  "packageName": "@toolsdk-remote/substack-podcast-intel",
+  "description": "Pure-HTTP Substack publication discovery & Markdown posts plus Apple Podcasts search, charts, reviews, RSS feeds, and host emails on Apify ($0 start fee, OAuth 2.1).",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/servers/substack-podcast-intel.html",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/substack-podcast-intel",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

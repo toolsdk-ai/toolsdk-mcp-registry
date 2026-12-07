@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Chrome, Firefox, VS Code & WP Extension Scraper (MCP)",
+  "packageName": "@toolsdk-remote/extension-plugin-intel",
+  "description": "Pure-HTTP extension & plugin intelligence across Chrome Web Store, Firefox AMO, VS Code Marketplace, and WordPress.org with ratings and reviews on Apify ($0 start fee, OAuth 2.1).",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/servers/extension-plugin-intel.html",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/extension-plugin-intel",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
