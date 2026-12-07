@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "TwoSheep.io MCP",
+  "packageName": "@2sheep/mcp",
+  "description": "Official MCP server and bot runner for TwoSheep.io, a 100% free, ad-free online alternative to Catan (2-8 players, 12 free expansions, custom hex maps, neural-network bots). Exposes 17 keyless stdio tools for lobbies, turns, legal actions, chat, and map creation.",
+  "url": "https://github.com/twosheep-io/mcp",
+  "readme": "https://twosheep.io/mcp",
+  "runtime": "node",
+  "license": "UNLICENSED",
+  "author": "TwoSheep.io",
+  "env": {}
+}
