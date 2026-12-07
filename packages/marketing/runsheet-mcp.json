@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Runsheet (local)",
+  "packageName": "runsheet-mcp",
+  "description": "Runsheet's local MCP server for YouTube: uploads a video file from your own machine straight to YouTube (public with a publish time, unlisted or private), and forwards every other Runsheet tool to the hosted server with the same key: the channel's schedule, library, stats and watched channels, rescheduling, retitling, playlists, and drafting titles, descriptions, tags, chapters and scripts. Needs a Runsheet account; Free plan available.",
+  "url": "https://github.com/KalpeshMahida0212/runsheet-mcp",
+  "readme": "https://github.com/KalpeshMahida0212/runsheet-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Kalpesh Mahida",
+  "logo": "https://runsheet.buildifyapp.in/press/runsheet-logo-512.png",
+  "env": {
+    "RUNSHEET_API_KEY": {
+      "description": "Runsheet API key (rsk_live_...), made in Runsheet under Settings, API keys. Tick Upload from this machine for uploads.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
