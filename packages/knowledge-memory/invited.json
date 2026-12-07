@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Invited",
+  "packageName": "@toolsdk-remote/invited",
+  "description": "Official hosted MCP server for Invited, your AI profile. Connect it to any assistant or agent to get answers personalised to you from fragments of information about you, such as skills, roles and dietary needs. Read-only tools: get_identity, search_fragments, get_fragments, private_fragments. The member chooses on the consent screen which parts of the profile each connection may read and for how long. OAuth 2.1 with PKCE and dynamic client registration; requires an Invited account (paid subscription). Docs: https://invited.you/mcp-and-cli. Published in the Official MCP Registry as you.invited/invited.",
+  "url": "https://github.com/invited-labs/invited-mcp",
+  "readme": "https://invited.you/mcp-and-cli",
+  "runtime": "node",
+  "license": "proprietary",
+  "logo": "https://invited.you/brand/missing-piece/plugin-logo.png",
+  "author": "Invited Labs Ltd",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://invited.you/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["identity:public", "identity:private"]
+      }
+    }
+  ]
+}
