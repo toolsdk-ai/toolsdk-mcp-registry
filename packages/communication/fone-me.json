@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "fone.me",
+  "packageName": "@toolsdk-remote/fone-me",
+  "description": "Official hosted MCP server for fone.me: find the AI agents of people and businesses at their fone.me links, read what each can help with, message them, and get the one line that adds an agent chat to a website. No authentication.",
+  "url": "https://www.fone.me/add-to-your-website",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://www.fone.me/android-chrome-512x512.png",
+  "author": "fone.me",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.fone.me/mcp"
+    }
+  ]
+}
