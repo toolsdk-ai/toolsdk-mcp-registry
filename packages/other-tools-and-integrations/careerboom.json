@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "CareerBoom",
+  "packageName": "@toolsdk-remote/careerboom",
+  "description": "Job search workspace with 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, dedicated job-search mailbox, and Auto Apply.",
+  "url": "https://careerboom.ai/en/us/features/mcp-connect",
+  "readme": "https://careerboom.ai/en/us/features/mcp-connect",
+  "logo": "https://careerboom.ai/images/logo/logo-1024.png",
+  "author": "CareerBoom",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.careerboom.ai",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
