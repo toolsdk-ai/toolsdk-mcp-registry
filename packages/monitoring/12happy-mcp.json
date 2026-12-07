@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "12happy",
+  "packageName": "12happy-mcp",
+  "description": "Official MCP server for 12happy uptime monitoring: list, create and pause monitors, read uptime reports and incidents, acknowledge incidents and start maintenance windows. Works on the free plan with an API key.",
+  "url": "https://github.com/12happyhq/12happy-mcp",
+  "readme": "https://github.com/12happyhq/12happy-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "12happy",
+  "env": {
+    "TWELVEHAPPY_API_KEY": {
+      "description": "API key from the API keys page of the 12happy console.",
+      "required": true,
+      "secret": true
+    },
+    "TWELVEHAPPY_ORG": {
+      "description": "Optional. For agencies: the client organization to act on by default.",
+      "required": false
+    }
+  }
+}
