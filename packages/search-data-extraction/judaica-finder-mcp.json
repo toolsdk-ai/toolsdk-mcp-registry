@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Judaica Finder",
+  "packageName": "@toolsdk-remote/judaica-finder-mcp",
+  "description": "Searches Judaica and Jewish gifts on AliExpress with prices in the delivery country's currency and labels for what a listing cannot prove (a mezuzah listing is the case only, gold usually means plating), and searches and returns Judaica Finder's buying guides. Read-only, no authentication.",
+  "url": "https://github.com/skazi1976/judaica-finder",
+  "readme": "https://judaicafinder.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://judaicafinder.com/mcp"
+    }
+  ]
+}
