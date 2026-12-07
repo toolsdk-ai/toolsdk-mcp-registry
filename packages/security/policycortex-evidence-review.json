@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "PolicyCortex Evidence Review",
+  "packageName": "@toolsdk-remote/policycortex-evidence-review",
+  "description": "Read-only Model Context Protocol (MCP) server for reviewing PolicyCortex POA&M exports and verifying SHA3-256 NIST SP 800-53, NIST SP 800-171, FedRAMP, CMMC, and eMASS compliance evidence chains offline.",
+  "url": "https://github.com/PolicyCortex/policycortex-mcp",
+  "readme": "https://github.com/PolicyCortex/policycortex-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "PolicyCortex",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.policycortex.com/mcp"
+    }
+  ]
+}
