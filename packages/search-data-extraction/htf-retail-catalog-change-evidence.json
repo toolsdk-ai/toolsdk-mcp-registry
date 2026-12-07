@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Barcode Price History | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-retail-catalog-change-evidence",
+  "description": "Compare dated barcode price observations from Open Prices by retailer, date and currency. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence",
+  "readme": "https://howthtechnologyfactory.pro/products/barcode-price-history.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
