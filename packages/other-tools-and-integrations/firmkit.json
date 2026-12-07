@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Firmkit",
+  "packageName": "@toolsdk-remote/firmkit",
+  "description": "Hosted MCP server where your AI starts and runs a company with you: website and app hosting, own domain, company email, Stripe payments, analytics and Git repos. Sign in with Google over OAuth; no API key.",
+  "url": "https://github.com/janwilmake/openpolsia",
+  "readme": "https://firmkit.cc/docs",
+  "runtime": "node",
+  "license": "AGPL-3.0",
+  "author": "Firmkit",
+  "logo": "https://firmkit.cc/logo-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://firmkit.cc/mcp?ref=toolsdk",
+      "auth": { "type": "oauth2", "scopes": ["full"] }
+    }
+  ]
+}
