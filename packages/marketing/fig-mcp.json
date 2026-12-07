@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Fig Email Verification",
+  "packageName": "fig-mcp",
+  "description": "Checks whether email addresses can receive mail before you send: syntax, MX records and an SMTP mailbox check that never sends a message. Returns valid, invalid, risky or unknown with a reason.",
+  "url": "https://github.com/navin4078/fig-mcp",
+  "readme": "https://github.com/navin4078/fig-mcp#readme",
+  "runtime": "node",
+  "license": "UNLICENSED",
+  "env": {
+    "FIG_API_KEY": {
+      "description": "Fig API key. Optional when `npx fig-verify login` has saved one on the machine.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
