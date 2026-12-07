@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "StructMint B2B Automation Kit",
+  "packageName": "@toolsdk-remote/structmint-automation-kit",
+  "description": "8 Apify automation tools for Google Sheets sync, PDF tables & OCR, PageSpeed Core Web Vitals audits, bulk media downloads, Whisper transcription, 2x/4x upscaling, and lead deduplication. Sign in with Apify OAuth.",
+  "url": "https://apify.com/structmint",
+  "readme": "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit",
+  "author": "StructMint",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=structmint/google-sheets-dataset-sync,structmint/pdf-image-ocr-text-extractor,structmint/pagespeed-lighthouse-cwv-auditor,structmint/pdf-structured-tables-watch,structmint/bulk-file-media-downloader,structmint/audio-podcast-transcriber,structmint/ai-image-upscaler-2x-4x-batch,structmint/dataset-lead-dedupe-normalizer",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
