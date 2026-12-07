@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "IMBA Wallet MCP",
+  "packageName": "@imba_wallet/agent-mcp-docs",
+  "description": "Ed25519-signed multi-chain crypto wallets (USDT, TON, BTC), virtual Visa/Mastercard cards, global travel eSIMs, and digital gift cards for AI agents. Includes a free keyless read-only Docs MCP server and a Streamable HTTP / stdio Spend MCP server.",
+  "url": "https://github.com/IMBAwallet/agent-mcp",
+  "readme": "https://api-docs.imbawallet.com/agent/guides/mcp",
+  "runtime": "node",
+  "author": "Asha Wallet LLC (IMBA Wallet)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://imbawallet.com/mcp/docs"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://imbawallet.com/mcp/spend"
+    }
+  ]
+}
