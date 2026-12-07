@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "KoalaFix",
+  "packageName": "@toolsdk-remote/koalafix",
+  "description": "One shared memory for your team's AI agents, and a check-in before each edit so they don't collide. OAuth 2.1 sign-in.",
+  "url": "https://github.com/KoalaFix/koalafix-connect",
+  "readme": "https://www.koalafix.com/mcp-server",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "KoalaFix",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.koalafix.com/mcp"
+    }
+  ]
+}
