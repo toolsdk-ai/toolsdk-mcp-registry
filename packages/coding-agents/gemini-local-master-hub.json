@@ -3,8 +3,10 @@
   "name": "Gemini Local Master Hub",
   "packageName": "gemini-local-master-hub",
   "bin": "gemini-local-master-hub",
-  "binArgs": ["--stdio"],
-  "description": "Windows-native all-in-one local MCP hub with 48 tools: file/ripgrep/code-outline tooling, persistent PowerShell & memory, pluggable multi-agent dispatcher (dispatch_agent), dual browser automation (cua-driver + Chrome DevTools), Win32/UIA desktop GUI control, and local WinRT OCR.",
+  "binArgs": [
+    "--stdio"
+  ],
+  "description": "Cross-platform (Windows/macOS/Linux) all-in-one local MCP hub with 48 tools: Tailscale Funnel & Cloudflare Tunnel, SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (:28791), pluggable multi-agent dispatcher (dispatch_agent), fuzzy edits + write receipts, dual browser automation, and WinRT OCR.",
   "url": "https://github.com/441777523/gemini-local-master-hub",
   "readme": "https://github.com/441777523/gemini-local-master-hub#readme",
   "runtime": "node",
