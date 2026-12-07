@@ -3,9 +3,7 @@
   "name": "Gemini Local Master Hub",
   "packageName": "gemini-local-master-hub",
   "bin": "gemini-local-master-hub",
-  "binArgs": [
-    "--stdio"
-  ],
+  "binArgs": ["--stdio"],
   "description": "Windows-native all-in-one local MCP hub with 48 tools: file/ripgrep/code-outline tooling, persistent PowerShell & memory, pluggable multi-agent dispatcher (dispatch_agent), dual browser automation (cua-driver + Chrome DevTools), Win32/UIA desktop GUI control, and local WinRT OCR.",
   "url": "https://github.com/441777523/gemini-local-master-hub",
   "readme": "https://github.com/441777523/gemini-local-master-hub#readme",
