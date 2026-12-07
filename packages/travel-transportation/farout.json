@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "FarOut",
+  "packageName": "@toolsdk-remote/farout",
+  "description": "Read-only, unauthenticated tools from FarOut (farout.now): find intense, bookable experiences and multi-day guided expeditions worldwide by month, budget and flight time, with operator-cited prices, dates and booking pages, and compare trek operators side by side.",
+  "url": "https://github.com/founden-bot/farout-mcp",
+  "readme": "https://github.com/founden-bot/farout-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "FarOut",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://farout.now/mcp"
+    }
+  ]
+}
