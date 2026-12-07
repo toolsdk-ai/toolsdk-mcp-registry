@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Versabot",
+  "packageName": "@toolsdk-remote/versabot",
+  "description": "Marketing workspace for small businesses and agencies. Check leads and revenue by source, read funnel reports, draft and schedule social posts, build landing pages and start A/B tests. Sign-in is OAuth; Versabot is a paid service with a 7-day trial.",
+  "url": "https://github.com/tcmartin/versabot-agents",
+  "readme": "https://www.versabot.co/mcp-server",
+  "runtime": "node",
+  "author": "DataStreams Solutions",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.versabot.co/api/growth/v2/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "agent", "reports", "approvals"]
+      }
+    }
+  ]
+}
