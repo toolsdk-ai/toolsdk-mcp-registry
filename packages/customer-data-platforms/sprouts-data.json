@@ -3,7 +3,7 @@
   "name": "SproutsData",
   "packageName": "@toolsdk-remote/sprouts-data",
   "description": "SproutsData has the business data your AI agents are missing and can now access through a new approach to agentic query. Our index and marketplace holds companies, the people in them and their career history as linked records, with patents, research papers, funding rounds, job openings and news alongside. A growing marketplace adds partner datasets such as public records, company registries and jobs, on the same key and balance. Ask in plain English and get records checked against every condition. Connect the hosted MCP server or call the REST API.",
-  "readme": "https://dashboard.sproutsdata.ai/docs/mcp",
+  "readme": "https://dashboard.sproutsdata.ai/docs/mcp?utm_source=toolsdk&utm_medium=directory&utm_campaign=p0_listings&utm_content=m-034",
   "url": "https://sproutsdata.ai/?utm_source=toolsdk&utm_medium=directory&utm_campaign=p0_listings&utm_content=m-034",
   "runtime": "node",
   "author": "Sprouts Inc. (SproutsData)",
