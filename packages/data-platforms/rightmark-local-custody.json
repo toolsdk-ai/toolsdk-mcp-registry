@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "name": "Rightmark Local Custody",
+  "packageName": "@rightmark/local-custody-mcp",
+  "description": "Local stdio companion MCP server for Rightmark that inspects local codebases and file trees, generates anonymized metadata summaries, and verifies Repo Check SHA-256 digests without uploading raw files.",
+  "url": "https://github.com/belkins-labs/rightmark-mcp",
+  "readme": "https://rightmark.ai/connect-ai/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://rightmark.ai/apple-icon.png",
+  "author": "Rightmark",
+  "env": {}
+}
