@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Mergestorm (stdio)",
+  "packageName": "mergestorm-mcp",
+  "description": "Local stdio Mergestorm MCP server for GitHub pull requests: Vortex code review, Cyclone fixes for review findings, failing CI and merge conflicts, stacked PRs and a merge queue.",
+  "url": "https://github.com/marginsystems/mergestorm-mcp",
+  "readme": "https://github.com/marginsystems/mergestorm-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://mergestorm.ai/images/android-chrome-512x512.png",
+  "author": "Mergestorm",
+  "env": {
+    "MERGESTORM_API_KEY": {
+      "description": "Mergestorm API key. Not needed when `mg login` has saved a key on the machine.",
+      "required": false,
+      "secret": true
+    },
+    "MERGESTORM_SANDBOX_ROOT": {
+      "description": "Absolute path of the checkout that local review tools may read.",
+      "required": false
+    }
+  }
+}
