@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Career Board Feed | HTF Agentic",
+  "packageName": "@toolsdk-remote/htf-career-board-feed",
+  "description": "Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage. Sign in with your own Apify account. Actor execution may be charged.",
+  "url": "https://apify.com/apifmcpfactory/career-board-feed",
+  "readme": "https://howthtechnologyfactory.pro/products/career-board-feed.html",
+  "author": "Howth Technology Factory",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
