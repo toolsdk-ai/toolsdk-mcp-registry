@@ -1,0 +1,41 @@
+{
+  "type": "mcp-server",
+  "name": "Bowerbird",
+  "packageName": "bowerbird",
+  "description": "Local-first game asset manager MCP server (16 tools) to search, register, tag, trace lineage, export, and render 2D/3D/audio game assets for AI coding agents.",
+  "url": "https://github.com/LumioGames/Bowerbird",
+  "readme": "https://github.com/LumioGames/Bowerbird/blob/main/README.en.md",
+  "runtime": "node",
+  "binArgs": ["mcp"],
+  "license": "PolyForm-Shield-1.0.0",
+  "author": "LumioGames",
+  "env": {
+    "BOWERBIRD_URL": {
+      "description": "Optional Bowerbird server URL to connect to instead of auto-detecting a local server or opening the library directly.",
+      "required": false,
+      "secret": false
+    },
+    "BOWERBIRD_AGENT": {
+      "description": "Optional default agent name recorded as actor agent:<name> on write operations when --name is not passed.",
+      "required": false,
+      "secret": false
+    },
+    "BOWERBIRD_HOME": {
+      "description": "Optional local Bowerbird data directory for configuration, indexes, logs, and plugins.",
+      "required": false,
+      "secret": false,
+      "default": "~/.bowerbird"
+    },
+    "BOWERBIRD_BROWSER": {
+      "description": "Optional path to a local Chrome, Edge, or Chromium executable used by bb_render.",
+      "required": false,
+      "secret": false
+    },
+    "BOWERBIRD_RENDER_TIMEOUT": {
+      "description": "Optional timeout in seconds for bb_render image capture.",
+      "required": false,
+      "secret": false,
+      "default": "120"
+    }
+  }
+}
