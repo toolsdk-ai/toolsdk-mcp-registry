@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "GaugeDB",
+  "packageName": "@toolsdk-remote/gaugedb",
+  "description": "Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history. Seven read-only tools. Free, no account or API key.",
+  "url": "https://gaugedb.com",
+  "readme": "https://gaugedb.com/chatgpt",
+  "runtime": "node",
+  "author": "GaugeDB",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gaugedb.com/integrations/public-games/mcp"
+    }
+  ]
+}
