@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Hirebase",
+  "packageName": "@toolsdk-remote/hirebase-mcp",
+  "description": "Official hosted MCP server for Hirebase, a job market data API. Search 7M+ live job postings collected from 1.2M+ employers' own career pages and 80+ applicant tracking systems, read a posting in full, look up and match companies, and get aggregate insights (salary percentiles, pay by level, top hiring companies, top skills, remote share) for any filter. Read-only. Sign in with OAuth or send a Hirebase API key; free plan available.",
+  "url": "https://github.com/HireBase-1/hirebase-agent-plugin",
+  "readme": "https://www.hirebase.org/docs/mcp-server",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.hirebase.org/hirebase-logo.svg",
+  "author": "Hirebase",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.hirebase.org/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
