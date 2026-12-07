@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "iAfri x402 MCP",
+  "packageName": "@toolsdk-remote/iafri-x402-mcp",
+  "description": "30 pay-per-call Base USDC x402 v2 tools over Streamable HTTP MCP (OFAC, swap quotes, x402/CSV/JSON preflight, weather, FX, Base wallet, Hyperliquid, web search, geo, email, domain, GitHub, RSS, SSL, cron, HTML tables, RDAP, Markdown, SemVer, ICS). No API keys.",
+  "url": "https://github.com/hpower2/iafri-x402-mcp",
+  "readme": "https://github.com/hpower2/iafri-x402-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "hpower2",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402.iafri.com/mcp"
+    }
+  ]
+}
