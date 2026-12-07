@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "TranscriptLab",
+  "packageName": "@toolsdk-remote/transcriptlab",
+  "description": "Pull timestamped YouTube captions, transcribe public audio and video links, search saved transcripts, export TXT/JSON/SRT/VTT/Markdown, and run batch jobs.",
+  "url": "https://github.com/hussamsi2040/transcriptlab-claude-plugin",
+  "readme": "https://transcriptlab.dev/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://transcriptlab.dev/logo.png",
+  "author": "TranscriptLab",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.transcriptlab.dev/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
