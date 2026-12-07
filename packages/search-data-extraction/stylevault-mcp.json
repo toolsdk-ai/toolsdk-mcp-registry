@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "StyleVault",
+  "packageName": "@toolsdk-remote/stylevault-mcp",
+  "description": "Finds human hair wigs on AliExpress with starting prices in the delivery country's currency, and searches and returns StyleVault's wig and hair loss guides in English, German, French, Spanish, Portuguese and Dutch. Read-only, no authentication.",
+  "url": "https://github.com/skazi1976/stylevault-plugin",
+  "readme": "https://stylevaultdeals.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stylevaultdeals.com/mcp"
+    }
+  ]
+}
