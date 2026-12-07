@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "rytify",
+  "packageName": "@toolsdk-remote/rytify",
+  "description": "Verified facts for AI agents on companies, countries, cities and universities, each with a verbatim source quote, date and trust level. Read tools need no key; submit_knowledge sends suggestions to a review queue.",
+  "url": "https://github.com/RYTIFY-ai/rytify-examples",
+  "readme": "https://rytify.com/agents",
+  "runtime": "node",
+  "author": "rytify",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rytify.com/mcp"
+    }
+  ]
+}
