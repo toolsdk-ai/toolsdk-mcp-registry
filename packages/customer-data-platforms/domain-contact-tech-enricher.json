@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Domain Contact & Tech Stack Enricher",
+  "packageName": "@toolsdk-remote/domain-contact-tech-enricher",
+  "description": "Pure-HTTP domain enrichment and DNS email hygiene: extract emails, phones, social profiles, MX/SPF/DMARC deliverability scores, and 70+ website tech-stack signatures.",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/#domain-contact-tech-enricher",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Shopify Store Intel",
+  "packageName": "@toolsdk-remote/shopify-store-intel",
+  "description": "Pure-HTTP Shopify storefront verification, 120+ installed app and pixel detection, catalog pricing/inventory analytics, and paginated product export via MCP.",
+  "url": "https://github.com/CraftCamp1/apify-mcp-servers",
+  "readme": "https://craftcamp1.github.io/apify-mcp-servers/#shopify-store-intel",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CraftCamp1",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
