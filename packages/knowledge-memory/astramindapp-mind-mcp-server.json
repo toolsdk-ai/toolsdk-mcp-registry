@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "MIND",
+  "packageName": "@astramindapp/mcp-server",
+  "description": "MIND knowledge-graph memory for agents. 48 tools: CRM, Life, MoneyMIND, Budget, Sheets, Email, Sign. Persistent memory that carries across sessions, tools and agents. The same server is also hosted at https://www.m-i-n-d.ai/mcp (OAuth).",
+  "url": "https://github.com/theastraway/MIND_mcp",
+  "readme": "https://github.com/theastraway/MIND_mcp#readme",
+  "runtime": "node",
+  "license": "FSL-1.1-ALv2",
+  "logo": "https://www.m-i-n-d.ai/favicon.png",
+  "env": {
+    "MIND_API_KEY": {
+      "description": "MIND Developer API key (prefix mind_), from m-i-n-d.ai Settings > Developer > API Keys.",
+      "required": true,
+      "secret": true
+    },
+    "MIND_BASE_URL": {
+      "description": "MIND API base URL. Defaults to https://www.m-i-n-d.ai.",
+      "required": false
+    }
+  }
+}
