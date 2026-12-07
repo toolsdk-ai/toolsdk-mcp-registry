@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Stormproof",
+  "packageName": "@toolsdk-remote/stormproof",
+  "description": "Hosted Stormproof MCP server: search a directory of open-source MCP servers where a person reviews every listing, read a server's checks (tools with read-only and destructive hints, install commands, the reviewed commit), and submit your own MCP server for review.",
+  "url": "https://github.com/marginsystems/stormproof-mcp",
+  "readme": "https://github.com/marginsystems/stormproof-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://stormproofmcp.com/apple-touch-icon.png",
+  "author": "Stormproof",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stormproofmcp.com/mcp"
+    }
+  ]
+}
