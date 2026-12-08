@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Iron-Router Compile-Out-Spend Clearing",
+  "packageName": "@toolsdk-remote/iron-router-clearing",
+  "description": "Drop-in OpenAI-compatible LLM cost router (60-95% API spend reduction across 455 live models and 458 GPU offers), live latency/rate-limit probes, and Ed25519 + DigiCert RFC-3161 verifiable savings clearing via Card/Apple Pay or Base Mainnet USDC x402.",
+  "url": "https://github.com/pjrpjr/iron-atoms",
+  "readme": "https://pjrpjr.github.io/iron-atoms/",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "pjrpjr",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bazaar.fastmesh.dev/x402/cards/iron_router_compile_out_spend_clearing_v1/mcp"
+    }
+  ]
+}
