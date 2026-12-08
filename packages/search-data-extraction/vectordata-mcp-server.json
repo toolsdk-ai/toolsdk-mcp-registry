@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "VectorData Studio B2B, SEO/GEO, Finance & RAG Tools",
+  "packageName": "@toolsdk-remote/vectordata-studio",
+  "description": "Zero-browser Pay-Per-Event Apify Actors exposed over Apify MCP (B2B email deliverability, Shopify/WordPress churn, SEC EDGAR, arXiv, Wikipedia RAG, Markdown/PDF extraction, ATS jobs, and GitHub leads). Sign in with an Apify account (OAuth); failed runs incur $0 charge.",
+  "url": "https://github.com/hidayat-io/vectordata-mcp-server",
+  "readme": "https://github.com/hidayat-io/vectordata-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "VectorData Studio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=vectordata-studio/b2b-email-deliverability-auditor,vectordata-studio/website-to-llm-markdown-crawler,vectordata-studio/pdf-text-markdown-extractor,vectordata-studio/shopify-app-churn-radar,vectordata-studio/ecom-ai-shopping-auditor,vectordata-studio/website-seo-geo-metadata-auditor,vectordata-studio/website-tech-stack-contact-enricher,vectordata-studio/sec-edgar-filings-scraper,vectordata-studio/arxiv-research-paper-scraper,vectordata-studio/wikipedia-rag-knowledge-scraper",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
