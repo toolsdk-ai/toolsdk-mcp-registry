@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "EDmedPrices.com",
+  "packageName": "@toolsdk-remote/edmedprices",
+  "description": "Free, read-only, unauthenticated MCP server for US cash prices of erectile dysfunction medications (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil, vardenafil, avanafil) across 36 US online clinics and cash pharmacies, compared per dose with source read dates and FDA label notes.",
+  "url": "https://github.com/founden-bot/edmedprices-mcp",
+  "readme": "https://edmedprices.com/assistants",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "EDmedPrices.com",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edmedprices.com/api/mcp"
+    }
+  ]
+}
