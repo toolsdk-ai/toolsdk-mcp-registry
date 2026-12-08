@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Seal GxP",
+  "packageName": "@toolsdk-remote/seal-gxp",
+  "description": "Read-only FDA, EU EudraGMDP, UK MHRA, and GxP regulatory intelligence MCP server (36 tools) covering Form 483 observations, live FY2026 QMSR ISO 13485 citations, Warning Letters, Complete Response Letters, EU/UK GMP Non-Compliance Reports, Orange/Purple Book, 510(k), PMA, recalls, drug shortages, and 503B facilities. No authentication required.",
+  "url": "https://github.com/opvia/seal-gxp-mcp",
+  "readme": "https://seal.run/agents",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Seal",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://seal.run/api/mcp"
+    }
+  ]
+}
