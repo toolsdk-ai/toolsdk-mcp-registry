@@ -14,10 +14,7 @@
       "url": "https://api.sovereignsalesswarm.de/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "tenders:read",
-          "profile:read"
-        ]
+        "scopes": ["tenders:read", "profile:read"]
       }
     }
   ]
