@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "NicheRadar",
+  "packageName": "@toolsdk-remote/nicheradar",
+  "description": "Hosted read-only B2B/SaaS blue-ocean opportunity radar and ICP brief intelligence server. Lists ranked high-margin B2B niches, runs demand and gross-margin scans, and returns structured ICP briefs with competitor gaps and outbound hooks. Three read-only tools via Streamable HTTP; free public access with no account or API key required.",
+  "url": "https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api",
+  "readme": "https://nicheradar.lumorb.com/llms.txt",
+  "runtime": "node",
+  "author": "Lumorb (NicheRadar)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nicheradar.lumorb.com/mcp"
+    }
+  ]
+}
