@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Neuro Home",
+  "packageName": "@toolsdk-remote/neuro-home-mcp",
+  "description": "Book a home repair or handyman visit from your AI assistant: describe or photograph the problem, see the matching service, pick an arrival window, then track, move or cancel the visit. Available in eight US cities.",
+  "url": "https://neurohome.us/ai/",
+  "readme": "https://neurohome.us/ai/",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://neurohome.us/icon-512.png",
+  "author": "Neuro Home",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.neurohome.us/neuro-home/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
