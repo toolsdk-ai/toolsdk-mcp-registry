@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "SendForMe",
+  "packageName": "@toolsdk-remote/sendforme",
+  "description": "SendForMe lets your AI agent mail real paper letters: it writes the letter or takes your PDF, and SendForMe prints it, mails it by USPS First-Class or Certified Mail, and tracks it. Hosted MCP server at https://sendforme.co/mcp. Paid per letter from prepaid credit: $2.49 First-Class, $10.99 Certified, printing and postage included. No subscription or monthly fee.",
+  "url": "https://github.com/sendforme-co/sendforme",
+  "readme": "https://sendforme.co/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Great Work LLC",
+  "logo": "https://sendforme.co/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sendforme.co/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
