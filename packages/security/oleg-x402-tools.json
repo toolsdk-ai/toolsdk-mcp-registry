@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "OLEG Verification & Security Audit",
+  "packageName": "@toolsdk-remote/oleg-x402-tools",
+  "description": "Remote Streamable HTTP MCP server providing 11 pay-per-call DNS/TLS, HTTP security headers, AI-readiness, OpenAPI, RDAP, email anti-spoofing, and npm/PyPI/GitHub supply-chain audits via x402 Base USDC ($0.05-$0.10), plus 10 free sample preview tools.",
+  "url": "https://github.com/foredstudio/oleg-x402-tools",
+  "readme": "https://github.com/foredstudio/oleg-x402-tools#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "foredstudio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402.fored.id/mcp"
+    }
+  ]
+}
