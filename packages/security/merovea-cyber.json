@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "@merovea/agent-mcp",
+  "description": "Read-only MCP server for Merovea Cyber assessments, findings, SARIF and reports.",
+  "url": "https://github.com/warsang/merovea-agent",
+  "runtime": "node",
+  "license": "unknown",
+  "env": {},
+  "name": "Merovea Cyber"
+}
