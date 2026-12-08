@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Outbound System Unlimited B2B Data",
+  "packageName": "@toolsdk-remote/outbound-system",
+  "description": "Hosted remote B2B contact database MCP server for Outbound System Unlimited B2B Data. Search and enrich 424.5M+ active company-linked B2B contacts, 27.7M+ companies, 75.5M+ 90-day verified work emails, and 50.8M mobile and direct phone numbers across 20 live tools including zero-lead audience sizing, filter-funnel diagnostics, email provider and Proofpoint/Mimecast gateway filtering, customer-domain lookalikes, multi-threaded buying committees, monthly change feeds, and live ATS hiring signals. Sign-in via OAuth 2.1 (5,000-lead free trial, no credit card required; flat month-to-month plans from $199/mo).",
+  "url": "https://github.com/Outbound-System/b2b-data-mcp",
+  "readme": "https://github.com/Outbound-System/b2b-data-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/Outbound-System/b2b-data-mcp/main/assets/logo-400.png",
+  "author": "Outbound System",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.data.outboundsystem.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
