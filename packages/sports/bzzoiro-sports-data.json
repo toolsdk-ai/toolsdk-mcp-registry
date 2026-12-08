@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Bzzoiro Sports Data",
+  "packageName": "@toolsdk-remote/bzzoiro-sports-data",
+  "description": "Football data for assistants: live scores, fixtures, lineups, incidents, shot maps with xG, player and team stats, standings, season projections, predictions and pre-match and in-play bookmaker odds. 36 read-only tools. Free account; sign-in is OAuth or an API key.",
+  "url": "https://github.com/bzzoiro/bzzoiro-sports-mcp",
+  "readme": "https://sports.bzzoiro.com/docs/mcp/",
+  "runtime": "node",
+  "author": "Bzzoiro Sports Data",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sports.bzzoiro.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read"]
+      }
+    }
+  ]
+}
