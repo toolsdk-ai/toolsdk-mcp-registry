@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "R&D Topic Radar",
+  "packageName": "@toolsdk-remote/rd-topic-radar-mcp",
+  "description": "Aggregates, deduplicates, and scores technical preprints, open-source releases, and citation velocity across official arXiv, GitHub Releases, and OpenAlex APIs.",
+  "url": "https://github.com/allengoldon/rd-topic-radar-mcp",
+  "readme": "https://apify.com/devpulse_labs/rd-topic-radar-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/rd-topic-radar-mcp"
+    }
+  ]
+}
