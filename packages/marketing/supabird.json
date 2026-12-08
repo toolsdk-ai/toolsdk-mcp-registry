@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "SupaBird",
+  "packageName": "@toolsdk-remote/supabird",
+  "description": "SupaBird is your social media growth agent. Find viral content, write posts in your own style, generate post ideas, analyze top creators, review daily performance, search for posts worth replying to, and schedule, publish and cross-post to your connected social accounts. Sign-in is OAuth with a SupaBird account (free trial); usage is paid from the account's credit wallet.",
+  "url": "https://github.com/Farid18baku/supabird-mcp",
+  "readme": "https://github.com/Farid18baku/supabird-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/Farid18baku/supabird-mcp/main/assets/supabird-icon-512.png",
+  "author": "SupaBird",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.supabird.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
