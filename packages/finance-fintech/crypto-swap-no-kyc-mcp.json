@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Crypto Swap No KYC",
+  "packageName": "@toolsdk-remote/crypto-swap-no-kyc-mcp",
+  "description": "Hosted MCP server to swap crypto with no KYC and no account between 600+ coins and tokens on 69 networks, such as BTC to ETH, USDT on Tron to SOL or ETH to XMR, and to bridge a token from one chain to another. Tools: find_coins, get_limits, get_quote, check_address, create_swap, get_swap_status. create_swap returns a one-time deposit address and a status link; the server never holds keys or moves funds. Streamable HTTP, no account or API key. The same server also ships on npm and PyPI as crypto-swap-no-kyc-mcp (stdio bridge).",
+  "url": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp",
+  "readme": "https://github.com/zcashswap/crypto-swap-no-kyc-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://zcashswap.app/assets/logo/mark-512.png",
+  "author": "zcashswap",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zcashswap.app/mcp"
+    }
+  ]
+}
