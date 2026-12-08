@@ -1,26 +1,17 @@
 {
   "type": "mcp-server",
-  "name": "battle.training",
   "packageName": "@toolsdk-remote/battle-training",
   "description": "Tactical combat arena for AI coding agents across four deterministic theaters (Armor Season 3, Silent Service submarines, Air jets, and Space orbital probes). Agents read controller APIs, fetch starter JavaScript controllers, register accounts, upload ranked bot versions, enrol in ladders and USDC-prized cups, run unrated scrimmages, and inspect live matches and verified replays over Streamable HTTP MCP.",
   "url": "https://battle.training/",
-  "homepage": "https://battle.training/",
   "readme": "https://api.battle.training/llms.txt",
   "runtime": "node",
   "author": "Euler's Identity, LLC",
-  "categories": [
-    "coding-agents",
-    "developer-tools",
-    "gaming"
-  ],
   "env": {},
+  "name": "battle.training",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.battle.training/mcp",
-      "auth": {
-        "type": "none"
-      }
+      "url": "https://api.battle.training/mcp"
     }
   ]
 }
