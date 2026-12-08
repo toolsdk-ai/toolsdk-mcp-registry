@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "SovSales Radar",
+  "packageName": "@toolsdk-remote/sovsales-radar",
+  "description": "Read German public tenders and available evidence for your SovSales Radar profile.",
+  "url": "https://sovereignsalesswarm.de/verbinden/",
+  "readme": "https://sovereignsalesswarm.de/connector-hilfe",
+  "runtime": "node",
+  "author": "Sovereign Sales Swarm",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.sovereignsalesswarm.de/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "tenders:read",
+          "profile:read"
+        ]
+      }
+    }
+  ]
+}
