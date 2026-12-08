@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "packageName": "mesh-print-check-mcp",
+  "name": "Mesh Print Check MCP",
+  "description": "Zero-dependency MIT Python MCP server, CLI, and Blender 3.6+/4.x add-on for inspecting local STL, OBJ, and GLB 3D meshes for watertightness, non-manifold edges, degenerate triangles, print-bed fit, and filament weight estimates.",
+  "url": "https://github.com/Stark-Will/mesh-print-check-mcp",
+  "readme": "https://github.com/Stark-Will/mesh-print-check-mcp#readme",
+  "runtime": "python",
+  "license": "mit",
+  "author": "WillStark",
+  "env": {}
+}
