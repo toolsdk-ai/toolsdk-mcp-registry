@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Boran Compliance MCP",
+  "packageName": "@toolsdk-remote/boran-compliance-mcp",
+  "description": "Zero-auth read-only EU/UK cross-border e-commerce compliance MCP server exposing 13 tools, 4 datasets, and 3 audit prompts: live EU VIES VAT lookup, EU Customs EOS & UK HMRC EORI batch checks, France ADEME SYDEREP EPR search, Germany LUCID/EAR format validation, UK CDS/PVA readiness, 16-country VAT calculator, Feb 18 2027 EU Battery Passport classifier, EU GPSR label spec builder, marketplace rejection diagnostics, and Nice trademark classes.",
+  "url": "https://github.com/szboran-consulting/boran-compliance-mcp",
+  "readme": "https://www.szboran.cn/en/tools/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Boran Consulting",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.szboran.cn/mcp"
+    }
+  ]
+}
