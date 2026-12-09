@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "NeurLead AI CRM",
+  "packageName": "@toolsdk-remote/neurlead-crm-mcp",
+  "description": "Run a home-service business CRM from your AI assistant: see who is waiting for a reply, draft replies and estimates from your own price list, check the schedule, technicians and unpaid invoices. The workspace owner chooses what the AI may read or change.",
+  "url": "https://neurlead.com/connect",
+  "readme": "https://neurlead.com/connect/docs",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://neurlead.com/icon-512.png",
+  "author": "NeurLead",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.neurlead.com/connect/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
