@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Shopix AI",
+  "packageName": "@toolsdk-remote/shopix-ai",
+  "description": "AI ecommerce product photography and visual workflow server. Generate pure-white hero shots, lifestyle scenes, detail-page visuals, style-replicated images, and product videos for Amazon, Shopify, TikTok Shop, Taobao, JD, and Coupang. Anonymous initialize and tools/list discovery; OAuth 2.1 or API key required for tools/call.",
+  "url": "https://github.com/oscar-47/shopix-ai-mcp",
+  "readme": "https://shopix-ai.company/en/integrations/agent-tools",
+  "runtime": "node",
+  "author": "Shopix AI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shopix-ai.company/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["email"]
+      }
+    }
+  ]
+}
