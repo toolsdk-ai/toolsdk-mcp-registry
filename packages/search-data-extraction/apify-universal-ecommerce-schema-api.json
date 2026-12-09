@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Universal E-Commerce Schema & Product API",
+  "packageName": "@toolsdk-remote/apify-universal-ecommerce-schema-api",
+  "description": "Zero-browser Node.js/TypeScript MCP server (73.1 MB peak RAM) normalizing JSON-LD (Product, ProductGroup, Offer, AggregateOffer, AggregateRating, @graph), OpenGraph product tags, Microdata, and store sitemaps across WooCommerce, BigCommerce, Shopify, and custom stores into one uniform JSON schema.",
+  "url": "https://github.com/tikzyre8-cmyk/universal-ecommerce-schema-api",
+  "readme": "https://github.com/tikzyre8-cmyk/universal-ecommerce-schema-api#readme",
+  "runtime": "node",
+  "author": "Apex Automation Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=deliberate_gratitude_shj/universal-ecommerce-schema-api",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
