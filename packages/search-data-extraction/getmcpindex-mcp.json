@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "getmcpindex-mcp",
+  "packageName": "getmcpindex-mcp",
+  "description": "Read-only search of 35,000+ active MCP servers from getmcpindex.com with install commands for Claude Code, Cursor, Codex and Gemini CLI.",
+  "url": "https://github.com/tekvisions/getmcpindex-mcp",
+  "readme": "https://github.com/tekvisions/getmcpindex-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
