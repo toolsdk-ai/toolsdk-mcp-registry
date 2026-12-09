@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Mint Modeler",
+  "packageName": "@toolsdk-remote/mint-modeler",
+  "description": "Generate, inspect, revise, and download static textured 3D GLB models from text prompts or reference images, plus search 8,500+ free CC0 1.0 3D models across 38 categories. Tool discovery is public; account operations use OAuth 2.1 and custom generation uses Mint Credits (official MCP Registry id gg.mint.mcp/mcp).",
+  "url": "https://github.com/mintdotgg/mint-agent-skills",
+  "readme": "https://mcp.mint.gg/docs",
+  "runtime": "node",
+  "author": "Mint",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mint.gg/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
