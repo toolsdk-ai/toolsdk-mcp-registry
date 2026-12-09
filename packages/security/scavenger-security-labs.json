@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Scavenger Security Labs",
+  "packageName": "@toolsdk-remote/scavenger-security-labs",
+  "description": "Pay-per-call on-chain security audit MCP server for EVM and Solana. Exposes evm_hook_check (live EVM bytecode disassembly, EIP-1967/1167 proxy, EIP-3009 settlement-hook, and transfer-tax inspection across Base, Ethereum, BSC, and Arbitrum; $0.02 USDC) and solana_rug_check (live Solana SPL mint/freeze authority, top-10 holder concentration, and DexScreener liquidity risk audit; $0.05 USDC). Discovery (initialize and tools/list) requires no auth; paid calls settle via x402 v2 Base USDC.",
+  "url": "https://api.leanupjs.org",
+  "readme": "https://api.leanupjs.org/docs",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Scavenger Security Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.leanupjs.org/mcp"
+    }
+  ]
+}
