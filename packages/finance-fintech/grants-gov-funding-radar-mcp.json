@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "US Grants.gov & USASpending Funding Radar",
+  "packageName": "@toolsdk-remote/grants-gov-funding-radar-mcp",
+  "description": "Monitors US federal R&D grants, SBIR/STTR solicitations, and USASpending benchmarks via official Grants.gov v1 and USASpending.gov APIs.",
+  "url": "https://github.com/allengoldon/grants-gov-funding-radar-mcp",
+  "readme": "https://apify.com/devpulse_labs/grants-gov-funding-radar-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/grants-gov-funding-radar-mcp"
+    }
+  ]
+}
