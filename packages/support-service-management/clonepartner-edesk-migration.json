@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "eDesk Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-edesk-migration",
+  "description": "Move tickets into eDesk from Zendesk, Freshdesk, Intercom and 13 more. Free sample first.",
+  "url": "https://edesk.clonepartner.com",
+  "readme": "https://edesk.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edesk.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

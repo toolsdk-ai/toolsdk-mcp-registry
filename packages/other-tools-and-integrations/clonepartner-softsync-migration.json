@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "SoftSync Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-softsync-migration",
+  "description": "Move records into SoftSync from HubSpot. Free sample first.",
+  "url": "https://softsync.clonepartner.com",
+  "readme": "https://softsync.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://softsync.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

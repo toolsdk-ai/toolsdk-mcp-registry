@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Richpanel Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-richpanel-migration",
+  "description": "Move tickets into Richpanel from Zendesk, Freshdesk, Intercom and 13 more. Free sample first.",
+  "url": "https://richpanel.clonepartner.com",
+  "readme": "https://richpanel.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://richpanel.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

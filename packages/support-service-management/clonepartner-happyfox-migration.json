@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "HappyFox Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-happyfox-migration",
+  "description": "Move tickets into HappyFox from Zendesk, Freshdesk, Intercom and 14 more. Free sample first.",
+  "url": "https://happyfox-migration.clonepartner.com",
+  "readme": "https://happyfox-migration.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://happyfox-migration.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

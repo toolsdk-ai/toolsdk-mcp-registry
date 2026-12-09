@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Zendesk Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-zendesk-migration",
+  "description": "Move tickets into Zendesk from Freshdesk, Intercom, Help Scout and 13 more. Free sample first.",
+  "url": "https://zendesk.clonepartner.com",
+  "readme": "https://zendesk.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zendesk.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

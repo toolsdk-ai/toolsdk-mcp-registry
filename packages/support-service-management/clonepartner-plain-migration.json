@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Plain Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-plain-migration",
+  "description": "Move tickets into Plain from Zendesk, Freshdesk, Intercom and 14 more. Free sample first.",
+  "url": "https://plain.clonepartner.com",
+  "readme": "https://plain.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://plain.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

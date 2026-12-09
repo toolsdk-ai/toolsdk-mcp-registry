@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Gorgias Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-gorgias-migration",
+  "description": "Move tickets into Gorgias from Zendesk, Freshdesk, Intercom and 13 more. Free sample first.",
+  "url": "https://gorgias-migration.clonepartner.com",
+  "readme": "https://gorgias-migration.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gorgias-migration.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
