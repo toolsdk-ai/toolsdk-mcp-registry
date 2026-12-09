@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "supacrm",
+  "packageName": "@toolsdk-remote/supacrm",
+  "description": "Open-source CRM an AI assistant reads and writes with two tools, ask and log: one row per person, everything said with them and the reminders set. It never sends a message. Sign in with OAuth; self-hosting with Node and Postgres is documented in the repository.",
+  "url": "https://github.com/alexandre-sarfati/supacrm",
+  "readme": "https://supacrm.ai/docs",
+  "runtime": "node",
+  "license": "AGPL-3.0",
+  "author": "alexandre-sarfati",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.supacrm.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
