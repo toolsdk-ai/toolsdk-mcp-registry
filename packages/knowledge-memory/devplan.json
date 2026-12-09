@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Devplan (devplan.com)",
+  "packageName": "@toolsdk-remote/com-devplan-devplan",
+  "description": "Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source. Gives Claude, ChatGPT, Grok or any MCP client the context behind your product, with links to the tickets, calls and PRs behind each answer. Hosted remote MCP server with OAuth sign-in; needs a Devplan account.",
+  "url": "https://devplan.com",
+  "readme": "https://docs.devplan.com/mcp-integration/",
+  "runtime": "node",
+  "author": "Devplan",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.devplan.com/api/v1/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
