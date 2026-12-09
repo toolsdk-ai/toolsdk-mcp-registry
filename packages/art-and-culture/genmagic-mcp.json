@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "GenMagic",
+  "packageName": "genmagic-mcp",
+  "description": "Pay-as-you-go multi-model AI media generation (450+ models including Veo 3.1, Wan 3.0, HappyWan, Seedance 2.5, Hailuo 3, Runway Gen-4.5, Nano Banana, FLUX, speech, and music) over Streamable HTTP or npx stdio from one non-expiring credit balance.",
+  "url": "https://github.com/yumaheymans/genmagic-mcp",
+  "readme": "https://genmagic.co/llms-full.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "GenMagic",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://genmagic.co/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
