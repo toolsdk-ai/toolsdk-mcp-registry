@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "SwipeHarbor: 9-Network Ad Spy & VSL Intelligence",
+  "packageName": "@toolsdk-remote/com-swipeharbor-mcp",
+  "description": "Search live native and video ads across 9 networks (NewsBreak, Taboola, Outbrain, MGID, RevContent, SmartNews, Dianomi, YouTube, and Rumble) with HTTP-verified redirect chains, landing page teardowns, and timed spoken Rumble VSL transcripts via 10 MCP tools, 6 prompts, and 3 resources. Hosted Streamable HTTP with OAuth 2.0/2.1 or Pro Bearer token.",
+  "url": "https://swipeharbor.com/mcp",
+  "readme": "https://swipeharbor.com/mcp",
+  "logo": "https://swipeharbor.com/ship.svg",
+  "runtime": "node",
+  "author": "SwipeHarbor",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://swipeharbor.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["openid", "email", "offline_access", "swipeharbor:mcp"]
+      }
+    }
+  ]
+}
