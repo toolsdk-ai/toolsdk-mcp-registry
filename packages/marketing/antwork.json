@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Antwork",
+  "packageName": "@toolsdk-remote/antwork",
+  "description": "Draft, schedule and publish social media posts to Instagram, TikTok, LinkedIn, YouTube, X, Facebook, Threads, Pinterest, Bluesky, Mastodon, Discord, Telegram, Slack and Google Business Profile, in each account's own voice read from its recent posts. Also reads post performance, replies to comments and runs scheduled routines. Hosted MCP with OAuth sign-in; free plan for 2 social accounts.",
+  "url": "https://github.com/polynode-co/antwork-skills",
+  "readme": "https://antwork.io/docs/mcp",
+  "logo": "https://antwork.io/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "Antwork",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.antwork.io/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
