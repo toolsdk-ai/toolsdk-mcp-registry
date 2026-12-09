@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FMF Since",
+  "packageName": "@toolsdk-remote/fmf-since",
+  "description": "What changed since your last check, for the packages, runtimes and web features your code depends on. One free tool (whats_new_free: 3 items, headlines, no key). Example repo with an agent rule line and install lines: https://github.com/GeminiGeorge22/since-agent-rule",
+  "url": "https://github.com/GeminiGeorge22/since-agent-rule",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "FMF Tools",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://since.fmf-x402.workers.dev/mcp"
+    }
+  ]
+}
