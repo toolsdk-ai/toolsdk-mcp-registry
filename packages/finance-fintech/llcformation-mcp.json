@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "LLCformation.cc",
+  "packageName": "@toolsdk-remote/llcformation-mcp",
+  "description": "Official US LLC and C-Corp statutory filing fees, annual reports, franchise taxes, 5-year formation service comparisons across 21 providers, and non-US founder EIN and Form 5472 data across all 50 states plus DC. Five read-only tools. Free, no account or API key.",
+  "url": "https://github.com/founden-bot/us-llc-fees-2027",
+  "readme": "https://llcformation.cc/llms.txt",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "LLCformation.cc",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://llcformation.cc/api/mcp"
+    }
+  ]
+}
