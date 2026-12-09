@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "PixelArtVFX",
+  "packageName": "@toolsdk-remote/pixelartvfx",
+  "description": "Read-only indie game development MCP server for searching free CC0 cohesive 2D/3D game sprites, pixel VFX recipes, game-feel juice tuning, and playable Godot/Phaser starter templates. Free Streamable HTTP endpoint with no authentication required.",
+  "url": "https://github.com/knowhyai/pixjuice",
+  "readme": "https://pixelartvfx.com/mcp/",
+  "runtime": "node",
+  "license": "CC0-1.0",
+  "author": "PixelArtVFX",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pixelartvfx.com/api/mcp"
+    }
+  ]
+}
