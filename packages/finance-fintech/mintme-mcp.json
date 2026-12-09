@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "MintMe",
+  "packageName": "@toolsdk-remote/com-mintme-mcp",
+  "description": "Official MintMe server: read-only crypto exchange data (markets, tickers, order books, trades, assets), token search and token info, plus free token creation links. No API key.",
+  "url": "https://github.com/mintme-com/mcp",
+  "readme": "https://github.com/mintme-com/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/mintme-com/mcp/main/logo.png",
+  "author": "MintMe",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mintme.com/mcp"
+    }
+  ]
+}
