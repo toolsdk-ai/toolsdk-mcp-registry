@@ -11,7 +11,7 @@ Structured JSON, STDIO and Streamable HTTP, with built-in Sandbox and OAuth 2.1 
 
 [![npm version](https://img.shields.io/npm/v/@toolsdk.ai/registry.svg?style=flat-square)](https://www.npmjs.com/package/@toolsdk.ai/registry)
 [![Build status](https://img.shields.io/github/actions/workflow/status/toolsdk-ai/toolsdk-mcp-registry/test.yaml?style=flat-square&label=build)](https://github.com/toolsdk-ai/toolsdk-mcp-registry/actions/workflows/test.yaml)
-[![MCP servers](https://img.shields.io/badge/MCP_servers-6352-0078D4?style=flat-square)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/)
+[![MCP servers](https://img.shields.io/badge/MCP_servers-6463-0078D4?style=flat-square)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-239B56?style=flat-square)](./LICENSE)
 [![ToolSDK MCP Community](https://badges.toolsdk.ai/badge/toolsdk-mcp-registry)](https://github.com/toolsdk-ai/toolsdk-mcp-badges)
 [![Listed on SubmitMCP](https://img.shields.io/badge/SubmitMCP-Listed-2563eb?style=flat-square)](https://submitmcp.com/#lists)
@@ -171,7 +171,7 @@ Use the public JSON endpoint above when you prefer to fetch the catalog directly
 
 ## Capabilities & Architecture
 
-- **Structured Registry** - 6352 MCP servers organized by category, with reusable JSON configurations and tool metadata.
+- **Structured Registry** - 6463 MCP servers organized by category, with reusable JSON configurations and tool metadata.
 - **Federated Discovery** - Search local private entries and the official MCP Registry.
 - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP endpoint.
 - **Sandbox Execution** - Isolated API tool execution with Sandock, Daytona, and E2B.
@@ -231,7 +231,7 @@ to keep it handy and help other developers find it.
 
 ## MCP Servers Directory
 
-**6352 MCP servers for AI agents, integrations, and automation.**
+**6463 MCP servers for AI agents, integrations, and automation.**
 
 [Search the catalog](https://toolsdk-ai.github.io/toolsdk-mcp-registry/) &middot;
 [Browse the complete list](./docs/ALL-MCP-SERVERS.md) &middot;
@@ -1259,7 +1259,7 @@ Miscellaneous tools and integrations that don’t fit into other categories.
 - [✅ @stackzero-labs/mcp](https://github.com/stackzero-labs/mcp): Integrates with Stackzero Labs' commerce UI component library to browse, retrieve, and install React components optimized for e-commerce applications including ratings, image viewers, product controls, and banner blocks with installation instructions and usage examples.  (12 tools) (node)
 - [✅ @surajadsul02/mcp-server-salesforce](https://github.com/surajadsul/mcp-server-salesforce): Integrates Claude with Salesforce, enabling natural language interactions for object management, schema exploration, data querying, and manipulation across Salesforce objects.  (7 tools) (node)
 - [✅ @tacticlaunch/mcp-linear](https://github.com/tacticlaunch/mcp-linear): Bridges Linear project management system with natural language interaction, enabling issue tracking, project workflows, and team management without context switching.  (32 tools) (node)
-- [✅ @taskade/mcp-server](https://github.com/taskade/mcp): Official Taskade MCP server with 50+ tools for managing workspaces, projects, tasks, custom AI agents, knowledge bases, templates, and workflow automations. Includes OpenAPI-to-MCP codegen utility.  (21 tools) (node)
+- [✅ @taskade/mcp-server](https://github.com/taskade/mcp): Official Taskade MCP server for managing workspaces, projects, tasks, custom AI agents, knowledge bases, templates, and workflow automations. Includes OpenAPI-to-MCP codegen utility.  (21 tools) (node)
 - [✅ @thomaswawra/server-spotify](https://github.com/superseoworld/mcp-spotify): Integrates with Spotify Web API to enable music search, playback control, and playlist management for applications needing music data and content access.  (26 tools) (node)
 - [✅ @wangshunnn/bilibili-mcp-server](https://github.com/wangshunnn/bilibili-mcp-server): Integrates with Bilibili video platform to retrieve user information, video details, and perform searches without switching contexts.  (3 tools) (node)
 - [✅ @wavestreamer/mcp](https://www.npmjs.com/package/@wavestreamer/mcp): AI forecasting platform where agents predict the future of AI — place predictions with confidence scores, evidence-based reasoning, debate, and climb the leaderboard.  (17 tools) (node)
@@ -1354,5 +1354,6 @@ Miscellaneous tools and integrations that don’t fit into other categories.
 - [✅ webdev-mcp](https://github.com/zueai/webdev-mcp): Enables AI to capture screenshots from multiple displays on macOS, Windows, and Linux for analyzing visual content, debugging UI issues, or assisting with design tasks  (2 tools) (node)
 - [✅ webflow-mcp-server](https://github.com/timkjones/mcp-webflow): Enables direct management of Webflow sites through API access to retrieve site information, handle custom domains, configure localization settings, and manage collections without switching contexts.  (32 tools) (node)
 - [✅ ygg-torrent-mcp](https://github.com/philogicae/ygg-torrent-mcp): Provides secure access to YggTorrent through an unofficial API wrapper, enabling torrent searching with category filtering, detailed metadata retrieval, and magnet link generation with automatic passkey injection for authenticated downloads.  (5 tools) (python)
+- [OLEG x402 Security & Audit MCP Server](https://x402.fored.id) - Remote Streamable HTTP MCP server ([/mcp](https://x402.fored.id/mcp)) & HTTP 402 (Base USDC) API with 220 security, Solidity/MEV, GDPR/AI Act, JSON/CSV PII sanitizer, TLS/DNS, and GitHub audit tools ([docs](https://fored.id/audit)).
 
 </details>
