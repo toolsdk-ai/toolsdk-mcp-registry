@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Taro's Tarot Card Data",
+  "packageName": "@toolsdk-remote/taros-tarot-card-data",
+  "description": "Free, no-key remote MCP server for all 78 tarot cards: card lookup, filtering by arcana/suit/element/yes-no, random 1-10 card draws, and UTC daily card with public-domain 1909 Rider-Waite-Smith card images (CC BY 4.0).",
+  "url": "https://github.com/TaroSchenker/tarot-card-data",
+  "readme": "https://tarostarot.com/tarot-card-data",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "Taro's Tarot",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tarostarot.com/api/tarot-card-data/mcp"
+    }
+  ]
+}
