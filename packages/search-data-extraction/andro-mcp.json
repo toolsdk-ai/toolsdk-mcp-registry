@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Andro.io MCP",
+  "packageName": "@toolsdk-remote/andro-mcp",
+  "description": "Read-only search and analysis of the Google Play Android app catalog: apps, category top charts and developer rankings.",
+  "url": "https://github.com/androio/andro-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.andro.io/mcp"
+    }
+  ]
+}
