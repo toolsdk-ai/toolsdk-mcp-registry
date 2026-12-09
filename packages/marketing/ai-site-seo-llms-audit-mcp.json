@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AI Site Readiness & SEO Auditor",
+  "packageName": "@toolsdk-remote/ai-site-seo-llms-audit-mcp",
+  "description": "Audits public domains for /llms.txt readiness, robots.txt AI crawler policies, JSON-LD, XML sitemaps, TLS certificates, HTTP security headers, and tech stack signals with a 0-100 score.",
+  "url": "https://github.com/allengoldon/ai-site-seo-llms-audit-mcp",
+  "readme": "https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp"
+    }
+  ]
+}
