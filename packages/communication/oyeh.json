@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Oyeh",
+  "packageName": "@toolsdk-remote/oyeh",
+  "description": "Explain it once. Move chosen working context, locked constraints, and files across your own AI apps (Claude, ChatGPT, Cursor, Gemini CLI, Google Antigravity, Perplexity, Grok) or accepted friends, without scraping chats or pooling history. Hosted Streamable HTTP MCP with OAuth 2.1 sign-in; held only until pickup or 3-day expiry.",
+  "url": "https://github.com/amkentech/oyeh",
+  "readme": "https://www.oyeh.app/guides/add-a-custom-connector",
+  "logo": "https://www.oyeh.app/logo.png",
+  "runtime": "node",
+  "author": "AmKen Technologies Incorporated",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oyeh.app/lite",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "agentchan"
+        ]
+      }
+    }
+  ]
+}
