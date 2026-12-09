@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Bowerbird",
+  "packageName": "bowerbird",
+  "description": "Local-first web game art asset manager and 16-tool stdio MCP server by Lumio Games. Treats your existing disk folder as the asset library with browser 3D preview (GLB, glTF, FBX), turnaround comparison, provenance and lineage tracking, review-status separation, and bb_render headless 3D inspection while intentionally omitting destructive delete tools. Source-available under PolyForm Shield 1.0.0 + LumioGames Additional Grant (free for commercial games and plugins; plugin SDK packages are MIT).",
+  "url": "https://github.com/LumioGames/Bowerbird",
+  "readme": "https://github.com/LumioGames/Bowerbird#readme",
+  "runtime": "node",
+  "license": "PolyForm-Shield-1.0.0",
+  "logo": "https://lumio.games/assets/www/lumio/brand/lumio-mark.svg",
+  "author": "Lumio Games",
+  "binArgs": ["mcp"],
+  "env": {
+    "BOWERBIRD_URL": {
+      "description": "Optional URL of an already running local or LAN Bowerbird server (e.g. http://127.0.0.1:7420). Leave empty to open the local library folder directly.",
+      "required": false
+    }
+  }
+}
