@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Homelo",
+  "packageName": "@toolsdk-remote/homelo",
+  "description": "Search rooms, flat shares and apartments across Europe and manage listings, viewings and applications (remote, OAuth). Published in the official MCP Registry as app.homelo/homelo.",
+  "url": "https://github.com/aaad-studio/homelo-mcp",
+  "readme": "https://homelo.app/en/ai-agents",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/aaad-studio/homelo-mcp/main/logo.png",
+  "author": "Homelo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://homelo.app/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
