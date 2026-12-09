@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "API Changelog & Breaking Monitor",
+  "packageName": "@toolsdk-remote/api-changelog-breaking-monitor",
+  "description": "Semantically diffs OpenAPI/Swagger specs and monitors public GitHub Releases, RSS/Atom feeds, and HTML changelogs for breaking API changes with deterministic severity scoring.",
+  "url": "https://github.com/allengoldon/api-changelog-breaking-monitor",
+  "readme": "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor"
+    }
+  ]
+}
