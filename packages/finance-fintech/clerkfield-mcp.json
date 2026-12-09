@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Clerkfield",
+  "packageName": "clerkfield-mcp",
+  "description": "U.S. business verification against Secretary of State records in all 50 states and D.C. (Pass, Review or Fail verdict with reasons) and UCC lien search by business (debtor) name in 35 states and D.C., or by lender (secured party) in 5 states. Every result shows its source and data date. Built for lenders and merchant cash advance funders. Free during the beta.",
+  "url": "https://github.com/bramontiventures/clerkfield-mcp",
+  "readme": "https://github.com/bramontiventures/clerkfield-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Bramonti Ventures LLC",
+  "env": {
+    "CLERKFIELD_API_KEY": {
+      "description": "Clerkfield API key (create one free at https://clerkfield.com/app#profile).",
+      "required": true,
+      "secret": true
+    }
+  }
+}
