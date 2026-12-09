@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "ClinicalTrials.gov v2 & OpenFDA Biotech Radar",
+  "packageName": "@toolsdk-remote/clinical-trials-biotech-radar-mcp",
+  "description": "Queries official NIH ClinicalTrials.gov v2 and OpenFDA Drugs@FDA APIs for Zero-PII clinical trial milestones and 0-100 commercial urgency scoring.",
+  "url": "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp",
+  "readme": "https://apify.com/devpulse_labs/clinical-trials-biotech-radar-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp"
+    }
+  ]
+}
