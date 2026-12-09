@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "packageName": "@toolsdk-remote/nyria",
+  "description": "Send trade alerts from Claude, Cursor or any MCP client to a Nyria strategy, and a Nyria bot places each order in your own broker account or on free Nyria Paper. Listing the tools needs no token; calling a tool needs a Nyria strategy token sent as an Authorization Bearer header.",
+  "url": "https://github.com/Nyria-LLC/nyria-mcp",
+  "readme": "https://github.com/Nyria-LLC/nyria-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "name": "Nyria",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.nyria.io/mcp"
+    }
+  ]
+}
