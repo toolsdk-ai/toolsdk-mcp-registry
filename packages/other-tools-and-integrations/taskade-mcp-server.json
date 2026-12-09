@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "Taskade",
   "packageName": "@taskade/mcp-server",
-  "description": "Official Taskade MCP server with 50+ tools for managing workspaces, projects, tasks, custom AI agents, knowledge bases, templates, and workflow automations. Includes OpenAPI-to-MCP codegen utility.",
+  "description": "Official Taskade MCP server for managing workspaces, projects, tasks, custom AI agents, knowledge bases, templates, and workflow automations. Includes OpenAPI-to-MCP codegen utility.",
   "url": "https://github.com/taskade/mcp",
   "runtime": "node",
   "license": "MIT",
