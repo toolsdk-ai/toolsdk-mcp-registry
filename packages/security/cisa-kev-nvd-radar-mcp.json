@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CISA KEV & NVD CVE Security Priority Radar",
+  "packageName": "@toolsdk-remote/cisa-kev-nvd-radar-mcp",
+  "description": "Triages actively exploited CISA KEV and NIST NVD CVE 2.0 vulnerabilities by vendor, product, CVSS severity, CWE, and ransomware usage with deterministic 0-100 remediation SLA scoring.",
+  "url": "https://github.com/allengoldon/cisa-kev-nvd-radar-mcp",
+  "readme": "https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/cisa-kev-nvd-radar-mcp"
+    }
+  ]
+}
