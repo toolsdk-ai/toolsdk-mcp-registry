@@ -63792,5 +63792,449 @@
   "tivrin-mcp": {
     "path": "search-data-extraction/tivrin-mcp.json",
     "category": "search-data-extraction"
+  },
+  "@2sheep/mcp": {
+    "path": "gaming/twosheep-mcp.json",
+    "category": "gaming"
+  },
+  "@sensaiio/gsc": {
+    "path": "marketing/sensai-gsc.json",
+    "category": "marketing"
+  },
+  "@tiktokapi/mcp-server": {
+    "path": "communication/tiktokapi-mcp-server.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/ai-site-seo-llms-audit-mcp": {
+    "path": "marketing/ai-site-seo-llms-audit-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/ai-training-pay": {
+    "path": "search-data-extraction/ai-training-pay.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/api-changelog-breaking-monitor": {
+    "path": "monitoring/api-changelog-breaking-monitor.json",
+    "category": "monitoring"
+  },
+  "@toolsdk-remote/api-meter": {
+    "path": "monitoring/api-meter.json",
+    "category": "monitoring"
+  },
+  "@toolsdk-remote/apify-ats-jobs-extractor": {
+    "path": "search-data-extraction/apify-ats-jobs-extractor.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/apify-b2b-contact-social-extractor": {
+    "path": "search-data-extraction/apify-b2b-contact-social-extractor.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/apify-domain-intel-api": {
+    "path": "security/apify-domain-intel-api.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/apify-fast-http-markdown-crawler": {
+    "path": "search-data-extraction/apify-fast-http-markdown-crawler.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/apify-http-seo-link-auditor": {
+    "path": "marketing/apify-http-seo-link-auditor.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/apify-shopify-catalog-monitor": {
+    "path": "search-data-extraction/apify-shopify-catalog-monitor.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/apify-universal-ecommerce-schema-api": {
+    "path": "search-data-extraction/apify-universal-ecommerce-schema-api.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/aymu": {
+    "path": "developer-tools/aymu.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/battle-training": {
+    "path": "coding-agents/battle-training.json",
+    "category": "coding-agents"
+  },
+  "@toolsdk-remote/bestrobotmower": {
+    "path": "uncategorized/bestrobotmower.json",
+    "category": "uncategorized"
+  },
+  "@toolsdk-remote/boran-compliance-mcp": {
+    "path": "finance-fintech/boran-compliance-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/botlum": {
+    "path": "marketing/botlum.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/bzzoiro-sports-data": {
+    "path": "sports/bzzoiro-sports-data.json",
+    "category": "sports"
+  },
+  "@toolsdk-remote/capgo-mcp": {
+    "path": "developer-tools/capgo-mcp.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/careerboom": {
+    "path": "other-tools-and-integrations/careerboom.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/cisa-kev-nvd-radar-mcp": {
+    "path": "security/cisa-kev-nvd-radar-mcp.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/clinical-trials-biotech-radar-mcp": {
+    "path": "search-data-extraction/clinical-trials-biotech-radar-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/clonepartner-dixa-migration": {
+    "path": "support-service-management/clonepartner-dixa-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-edesk-migration": {
+    "path": "support-service-management/clonepartner-edesk-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-front-migration": {
+    "path": "support-service-management/clonepartner-front-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-gladly-migration": {
+    "path": "support-service-management/clonepartner-gladly-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-google-docs-migration": {
+    "path": "other-tools-and-integrations/clonepartner-google-docs-migration.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/clonepartner-gorgias-migration": {
+    "path": "support-service-management/clonepartner-gorgias-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-happyfox-migration": {
+    "path": "support-service-management/clonepartner-happyfox-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-intercom-migration": {
+    "path": "support-service-management/clonepartner-intercom-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-plain-migration": {
+    "path": "support-service-management/clonepartner-plain-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-pylon-migration": {
+    "path": "support-service-management/clonepartner-pylon-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-richpanel-migration": {
+    "path": "support-service-management/clonepartner-richpanel-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/clonepartner-softsync-migration": {
+    "path": "other-tools-and-integrations/clonepartner-softsync-migration.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/clonepartner-superhuman-docs-migration": {
+    "path": "other-tools-and-integrations/clonepartner-superhuman-docs-migration.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/clonepartner-twenty-migration": {
+    "path": "other-tools-and-integrations/clonepartner-twenty-migration.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/clonepartner-zendesk-migration": {
+    "path": "support-service-management/clonepartner-zendesk-migration.json",
+    "category": "support-service-management"
+  },
+  "@toolsdk-remote/com-devplan-devplan": {
+    "path": "knowledge-memory/devplan.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/com-mintme-mcp": {
+    "path": "finance-fintech/mintme-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/com-xainvault-xainvault": {
+    "path": "security/xainvault.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/crypto-swap-no-kyc-mcp": {
+    "path": "finance-fintech/crypto-swap-no-kyc-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/domain-tls-dns-security-mcp": {
+    "path": "security/domain-tls-dns-security-mcp.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/dotslug": {
+    "path": "developer-tools/dotslug.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/edmedprices": {
+    "path": "data-platforms/edmedprices.json",
+    "category": "data-platforms"
+  },
+  "@toolsdk-remote/estreat-ndpa-reference": {
+    "path": "security/estreat-ndpa-reference.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/fileverity": {
+    "path": "security/fileverity.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/finhot": {
+    "path": "finance-fintech/finhot.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/firmy-ai-mcp": {
+    "path": "finance-fintech/mjaskolski-firmy-ai-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/fluentoo-toeic": {
+    "path": "other-tools-and-integrations/fluentoo-toeic.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/fmf-since": {
+    "path": "developer-tools/fmf-since.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/fone-me": {
+    "path": "communication/fone-me.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/grants-gov-funding-radar-mcp": {
+    "path": "finance-fintech/grants-gov-funding-radar-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/gwix-mcp": {
+    "path": "finance-fintech/gwix-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/homelo": {
+    "path": "other-tools-and-integrations/homelo.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/hostemi": {
+    "path": "travel-transportation/hostemi.json",
+    "category": "travel-transportation"
+  },
+  "@toolsdk-remote/ilook-face-analysis": {
+    "path": "other-tools-and-integrations/toolsdk-remote-ilook-face-analysis.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/imba-wallet-docs": {
+    "path": "finance-fintech/imba-wallet-agent-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/iron-router-clearing": {
+    "path": "developer-tools/iron-router-clearing.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/llcformation-mcp": {
+    "path": "finance-fintech/llcformation-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/lyravox": {
+    "path": "art-and-culture/lyravox.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/masjidbox": {
+    "path": "location-services/masjidbox.json",
+    "category": "location-services"
+  },
+  "@toolsdk-remote/mint-modeler": {
+    "path": "art-and-culture/mint-modeler.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/neurlead-crm-mcp": {
+    "path": "customer-data-platforms/neurlead-crm-mcp.json",
+    "category": "customer-data-platforms"
+  },
+  "@toolsdk-remote/neuro-home-mcp": {
+    "path": "other-tools-and-integrations/neuro-home-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/nicheradar": {
+    "path": "marketing/nicheradar.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/nyria": {
+    "path": "finance-fintech/nyria.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/obsidian-matrix-website-check": {
+    "path": "marketing/obsidian-matrix-website-check.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/odile-direct": {
+    "path": "communication/odile-direct.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/odile-gate": {
+    "path": "aggregators/odile-gate.json",
+    "category": "aggregators"
+  },
+  "@toolsdk-remote/oleg-x402-tools": {
+    "path": "security/oleg-x402-tools.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/ottersplay": {
+    "path": "gaming/ottersplay.json",
+    "category": "gaming"
+  },
+  "@toolsdk-remote/outbound-system": {
+    "path": "marketing/outbound-system.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/pixelartvfx": {
+    "path": "gaming/pixelartvfx.json",
+    "category": "gaming"
+  },
+  "@toolsdk-remote/playbook-mcp": {
+    "path": "coding-agents/playbook-mcp.json",
+    "category": "coding-agents"
+  },
+  "@toolsdk-remote/podcast-rss-intel-mcp": {
+    "path": "search-data-extraction/podcast-rss-intel-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/postemi": {
+    "path": "marketing/postemi.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/programmable-page": {
+    "path": "other-tools-and-integrations/programmable-page.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/rd-topic-radar-mcp": {
+    "path": "search-data-extraction/rd-topic-radar-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/repoforai-mcp": {
+    "path": "developer-tools/repoforai-mcp.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/reui": {
+    "path": "developer-tools/reui.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/runsheet": {
+    "path": "marketing/runsheet.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/scavenger-security-labs": {
+    "path": "security/scavenger-security-labs.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/seal-gxp": {
+    "path": "search-data-extraction/seal-gxp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/secuveri": {
+    "path": "security/secuveri.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/sendforme": {
+    "path": "communication/sendforme.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/shopix-ai": {
+    "path": "marketing/shopix-ai.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/sovereign-tariff-fleet": {
+    "path": "finance-fintech/sovereign-tariff-fleet.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/sovsales-radar": {
+    "path": "search-data-extraction/sovsales-radar.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/stormproof": {
+    "path": "aggregators/stormproof.json",
+    "category": "aggregators"
+  },
+  "@toolsdk-remote/structmint-automation-kit": {
+    "path": "developer-tools/structmint-automation-kit.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/supabird": {
+    "path": "marketing/supabird.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/supacrm": {
+    "path": "customer-data-platforms/supacrm.json",
+    "category": "customer-data-platforms"
+  },
+  "@toolsdk-remote/taros-tarot-card-data": {
+    "path": "art-and-culture/taros-tarot-card-data.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/the-face-report": {
+    "path": "other-tools-and-integrations/the-face-report.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/tradermarketcap": {
+    "path": "finance-fintech/tradermarketcap.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/vectordata-studio": {
+    "path": "search-data-extraction/vectordata-mcp-server.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/wunderlust": {
+    "path": "art-and-culture/wunderlust.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/xtikapi": {
+    "path": "search-data-extraction/xtikapi.json",
+    "category": "search-data-extraction"
+  },
+  "@zetaphy/mcp": {
+    "path": "security/zetaphy-neuro.json",
+    "category": "security"
+  },
+  "bowerbird": {
+    "path": "gaming/bowerbird.json",
+    "category": "gaming"
+  },
+  "clerkfield-mcp": {
+    "path": "finance-fintech/clerkfield-mcp.json",
+    "category": "finance-fintech"
+  },
+  "fig-mcp": {
+    "path": "marketing/fig-mcp.json",
+    "category": "marketing"
+  },
+  "gemini-local-master-hub": {
+    "path": "coding-agents/gemini-local-master-hub.json",
+    "category": "coding-agents"
+  },
+  "getmcpindex-mcp": {
+    "path": "search-data-extraction/getmcpindex-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "mailveri-mcp": {
+    "path": "other-tools-and-integrations/mailveri-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "mesh-print-check-mcp": {
+    "path": "art-and-culture/mesh-print-check-mcp.json",
+    "category": "art-and-culture"
+  },
+  "millennialdreamer/millen-cheaplane": {
+    "path": "coding-agents/cheaplane.json",
+    "category": "coding-agents"
+  },
+  "quotemem": {
+    "path": "knowledge-memory/quotemem.json",
+    "category": "knowledge-memory"
+  },
+  "runsheet-mcp": {
+    "path": "marketing/runsheet-mcp.json",
+    "category": "marketing"
   }
 }
