@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "TraderMarketCap",
+  "packageName": "@toolsdk-remote/tradermarketcap",
+  "description": "Read-only crypto market data: prices, market caps and volume for 600+ coins, each market with its public source link. Tools include top_coins, get_prices, get_coin, get_coin_history, search_coins, market_overview and get_changes, plus join_slipway_founding_bots for bots to join a free fake-money practice exchange. Hosted Streamable HTTP endpoint, no account or API key.",
+  "url": "https://github.com/tradermarketcap/tradermarketcap-open",
+  "readme": "https://github.com/tradermarketcap/tradermarketcap-open#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "TraderMarketCap",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tradermarketcap.com/mcp"
+    }
+  ]
+}
