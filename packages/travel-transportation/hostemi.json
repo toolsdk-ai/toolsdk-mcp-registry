@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Hostemi: AI Short-Term Rental Manager",
+  "packageName": "@toolsdk-remote/hostemi",
+  "description": "Run vacation rentals from your AI: one calendar, prices and minimum stays across Airbnb, Booking.com, Vrbo, Expedia, Agoda, Trip.com and Szállás.hu; bookings and booking requests; guest messages and reply drafts; reviews; pricing advice; occupancy and revenue reports; and edits to your own direct booking website. Every change guests or platforms see is shown as a preview first and applies only after the host approves. Made for hosts with 1 to 20 rentals. Hosted MCP with OAuth sign-in; a Hostemi account is required.",
+  "url": "https://github.com/norbertlevente/hostemi-agent",
+  "readme": "https://hostemi.com/docs/mcp",
+  "logo": "https://hostemi.com/icon-512-transparent.png",
+  "runtime": "node",
+  "author": "Hostemi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.hostemi.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["pms:read", "pms:write"]
+      }
+    }
+  ]
+}
