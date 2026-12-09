@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "QuoteMem",
+  "packageName": "quotemem",
+  "description": "Local long-term memory for AI agents: each memory keeps the exact quote it came from, with versioned updates, history and provenance lookup, and a two-step forget. Needs the local QuoteMem service (npx quotemem setup).",
+  "url": "https://github.com/QuoteMem/QuoteMem",
+  "readme": "https://github.com/QuoteMem/QuoteMem#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "bin": "integrations/dsh/server.mjs",
+  "env": {
+    "QUOTEMEM_URL": {
+      "description": "Address of the QuoteMem memory service (default http://127.0.0.1:28765).",
+      "required": false
+    },
+    "QUOTEMEM_TOKEN_FILE": {
+      "description": "A file that holds only the service's token; unset for a local service.",
+      "required": false
+    },
+    "QUOTEMEM_USER_ID": {
+      "description": "Whose memory the tools read and write. Default: OS user name.",
+      "required": false
+    }
+  }
+}
