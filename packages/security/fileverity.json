@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Fileverity",
+  "packageName": "@toolsdk-remote/fileverity",
+  "description": "AI detection for text, images and voice, forensic document verification (PDFs, bank statements, payslips, invoices, diplomas and resumes) with RFC 3161 timestamped reports, and grammar and plagiarism checks.",
+  "url": "https://github.com/Fileverity/fileverity-mcp",
+  "readme": "https://fileverity.com/en/docs/mcp",
+  "runtime": "node",
+  "author": "Fileverity",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fileverity.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "read",
+          "check",
+          "offline_access"
+        ]
+      }
+    }
+  ]
+}
