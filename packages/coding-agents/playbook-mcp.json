@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Playbook MCP",
+  "packageName": "@toolsdk-remote/playbook-mcp",
+  "description": "Official hosted server for Playbook MCP: field-tested playbooks on launching, growing and shipping software that a coding agent can list, search and read chapter by chapter. Tools: list_playbooks, search, get_playbook, get_section, get_skill. Without a key the server lists every volume and serves the 4 free volumes; other volumes are paid and need a license key sent as an Authorization Bearer header, which this entry does not configure.",
+  "url": "https://github.com/HalberdLLC/playbook-plugin",
+  "readme": "https://playbookmcp.com/llms.txt",
+  "runtime": "node",
+  "logo": "https://playbookmcp.com/brand/app-icon-512.png",
+  "author": "Halberd LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://playbookmcp.com/mcp"
+    }
+  ]
+}
