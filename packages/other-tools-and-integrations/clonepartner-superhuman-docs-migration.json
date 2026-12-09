@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Superhuman Docs Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-superhuman-docs-migration",
+  "description": "Move pages into Superhuman Docs from Notion or Slab. Free sample first.",
+  "url": "https://superhuman.clonepartner.com",
+  "readme": "https://superhuman.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://superhuman.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp"
+        ]
+      }
+    }
+  ]
+}

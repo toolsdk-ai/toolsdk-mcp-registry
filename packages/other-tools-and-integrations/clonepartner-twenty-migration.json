@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Twenty Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-twenty-migration",
+  "description": "Move records into Twenty from Close, HubSpot or Pipedrive. Free sample first.",
+  "url": "https://twenty.clonepartner.com",
+  "readme": "https://twenty.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://twenty.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp"
+        ]
+      }
+    }
+  ]
+}

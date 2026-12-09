@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Google Docs Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-google-docs-migration",
+  "description": "Move pages into Google Docs from Confluence or Quip. Free sample first.",
+  "url": "https://google.clonepartner.com",
+  "readme": "https://google.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://google.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp"
+        ]
+      }
+    }
+  ]
+}

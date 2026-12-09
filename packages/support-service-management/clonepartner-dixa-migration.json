@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Dixa Migration (ClonePartner Express)",
+  "packageName": "@toolsdk-remote/clonepartner-dixa-migration",
+  "description": "Move tickets into Dixa from Zendesk, Freshdesk, Intercom and 13 more. Free sample first.",
+  "url": "https://dixa.clonepartner.com",
+  "readme": "https://dixa.clonepartner.com/faq",
+  "runtime": "node",
+  "logo": "https://clonepartner.com/favicon.png",
+  "author": "ClonePartner",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dixa.clonepartner.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp"
+        ]
+      }
+    }
+  ]
+}
