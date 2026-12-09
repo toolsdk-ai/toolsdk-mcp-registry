@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Runsheet",
+  "packageName": "@toolsdk-remote/runsheet",
+  "description": "Hosted MCP server for Runsheet, the YouTube autopilot for creators: read a channel's schedule, published library, stats and watched channels; set or move publish times, retitle videos, file them to playlists and save translated titles; and draft titles, descriptions, tags, chapters and scripts from the channel's own numbers. Sign in with OAuth 2.1 on Runsheet's own consent screen, for one channel and the permissions you tick. Free plan available.",
+  "url": "https://github.com/KalpeshMahida0212/runsheet-mcp",
+  "readme": "https://runsheet.buildifyapp.in/mcp",
+  "runtime": "node",
+  "author": "Kalpesh Mahida",
+  "logo": "https://runsheet.buildifyapp.in/press/runsheet-logo-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://runsheet.buildifyapp.in/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
