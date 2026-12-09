@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "GitShine",
+  "packageName": "@toolsdk-remote/gitshine",
+  "description": "Hosted read-only MCP server for public GitHub data: all-time stats for any username, a year's Wrapped, two profiles compared, and the Markdown for README cards and widgets (profile, repository, star history, contributors, organization). No account or API key.",
+  "url": "https://gitshine.com",
+  "readme": "https://gitshine.com/docs/mcp-server",
+  "runtime": "node",
+  "author": "GitShine",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gitshine.com/mcp"
+    }
+  ]
+}
