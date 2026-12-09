@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "GetAppNiche MCP",
+  "packageName": "@getappniche/mcp",
+  "description": "App Store and Google Play market data for AI agents: monthly revenue and downloads for 3.6M+ apps, app discovery by niche, ASO keyword difficulty, historical metrics and review feeds. Stdio bridge to the hosted GetAppNiche MCP endpoint; needs a GetAppNiche API key (paid Pro plan).",
+  "url": "https://github.com/getappniche-com/mcp",
+  "readme": "https://getappniche.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "GetAppNiche",
+  "env": {
+    "GETAPPNICHE_API_KEY": {
+      "description": "GetAppNiche API key from app.getappniche.com → Settings → API Keys.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
