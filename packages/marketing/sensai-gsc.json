@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SensAI GSC",
+  "packageName": "@sensaiio/gsc",
+  "description": "Free, MIT-licensed MCP server and CLI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs.",
+  "url": "https://github.com/sensai-academy/sensai-gsc",
+  "readme": "https://sensai.io/gsc/",
+  "runtime": "node",
+  "author": "SensAI",
+  "license": "MIT",
+  "env": {
+    "GSC_PROPERTY": {
+      "description": "Default Search Console property, for example sc-domain:example.com. Optional when the account has exactly one readable property.",
+      "required": false,
+      "secret": false
+    }
+  }
+}
