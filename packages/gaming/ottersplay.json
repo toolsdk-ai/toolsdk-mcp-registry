@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "OttersPlay",
+  "packageName": "@toolsdk-remote/ottersplay",
+  "description": "Search 115+ mobile-ready casual browser games and daily word, map, and trivia guessing puzzles by genre, controls, and device support. Hosted read-only Streamable HTTP MCP server with no authentication required.",
+  "url": "https://ottersplay.com",
+  "readme": "https://ottersplay.com/mcp-server/",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://ottersplay.com/apple-touch-icon.png",
+  "author": "OttersPlay",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ottersplay.com/mcp/"
+    }
+  ]
+}
