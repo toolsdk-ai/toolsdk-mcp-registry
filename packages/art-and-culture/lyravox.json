@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Lyravox",
+  "packageName": "@toolsdk-remote/lyravox",
+  "description": "Official hosted MCP server for Lyravox text-to-speech: list languages and voices, turn a script into a natural MP3 voiceover with 120+ voices in 23 languages and inline emotion and pause tags, fetch a finished generation, and check remaining characters and API balance. OAuth 2.1 with PKCE and dynamic client registration, or an lvx_ API key.",
+  "url": "https://lyravox.app",
+  "readme": "https://lyravox.app/developers#mcp",
+  "runtime": "node",
+  "author": "Lyravox",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lyravox.app/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
