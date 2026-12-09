@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Obsidian Matrix Website Check",
+  "packageName": "@toolsdk-remote/obsidian-matrix-website-check",
+  "description": "Free, read-only check of a contractor website's public homepage: 9 checks including HTTPS, structured data, phone, address and license number. No sign-in or API key. Also lists Obsidian Matrix LLC's plans.",
+  "url": "https://github.com/ObsidianMatrixLLC/obsidian-matrix-website-check",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "Obsidian Matrix LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://audit.obsidianmatrixllc.com/mcp/free"
+    }
+  ]
+}
