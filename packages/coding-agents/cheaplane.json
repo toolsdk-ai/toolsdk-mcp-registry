@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Cheaplane",
+  "packageName": "millennialdreamer/millen-cheaplane",
+  "description": "Lets Claude Code and other MCP clients hand mechanical work (boilerplate, refactors, formatting, translation, long-document summaries) to a cheap model behind any OpenAI-compatible endpoint, such as LiteLLM, OpenRouter or Ollama. Picks a model per task and keeps a savings ledger. You bring your own endpoint and key.",
+  "url": "https://github.com/millennialdreamer/millen-cheaplane",
+  "runtime": "python",
+  "license": "mit",
+  "env": {
+    "DELEGATE_BASE_URL": {
+      "description": "OpenAI-compatible endpoint for the cheap model (default http://localhost:4000)",
+      "required": false
+    },
+    "DELEGATE_API_KEY": {
+      "description": "Key for that endpoint, if it needs one",
+      "required": false
+    }
+  }
+}
