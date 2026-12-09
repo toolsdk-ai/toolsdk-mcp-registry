@@ -15,9 +15,7 @@
       "url": "https://oyeh.app/lite",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "agentchan"
-        ]
+        "scopes": ["agentchan"]
       }
     }
   ]
