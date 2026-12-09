@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Sovereign Tariff Fleet",
+  "packageName": "@toolsdk-remote/sovereign-tariff-fleet",
+  "description": "Open-source Z3 SMT/Optimize customs tariff verifier (USITC 2026HTSRev24 Ch.99), 19 U.S.C. 1313(j)(2) duty-drawback matcher backed by US Census IntlTrade and SEC EDGAR XBRL, SAM.gov/EU TED TAA procurement RFI spec-capture, post-Loper Bright CBP CROSS/CIT docket catalysts, and US FTZ (19 U.S.C. 81a) inverted-tariff solver (11 tools, no auth).",
+  "url": "https://github.com/pjrpjr/sovereign-tariff-fleet",
+  "readme": "https://github.com/pjrpjr/sovereign-tariff-fleet#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "Sovereign Tariff Fleet",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tariff.fastmesh.dev/mcp"
+    }
+  ]
+}
