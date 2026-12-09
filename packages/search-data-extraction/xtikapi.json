@@ -16,9 +16,7 @@
       "url": "https://xtikapi.com/v1/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp"
-        ]
+        "scopes": ["mcp"]
       }
     }
   ]
