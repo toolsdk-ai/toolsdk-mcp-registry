@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Botlum",
+  "packageName": "@toolsdk-remote/botlum",
+  "description": "AI visibility (GEO / AEO) analytics: which brands ChatGPT, Gemini, Google AI Overviews, Google AI Mode and other AI engines recommend for the questions a brand tracks, with each answer, the sources it cites, competitors side by side, daily trends, source gaps and Botlum's public AI visibility rankings. 12 read-only tools. Sign in with OAuth to a Botlum workspace (7-day free trial).",
+  "url": "https://github.com/botlum/botlum-mcp",
+  "readme": "https://botlum.com/docs/api/connect-assistant/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Botlum",
+  "logo": "https://botlum.com/icon-192.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dash.botlum.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
