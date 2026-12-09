@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "Wunderlust",
+  "packageName": "@toolsdk-remote/wunderlust",
+  "description": "Search hand-picked sites, UI components, motion and 3D tools and AI tools, with the idea worth exploring and its caveats. Free, no key.",
+  "url": "https://github.com/wunderlustxyz/wunderlust",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [{ "type": "streamable-http", "url": "https://wunderlust.xyz/api/mcp" }]
+}
