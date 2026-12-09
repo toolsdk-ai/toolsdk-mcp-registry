@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Domain TLS, DNS & Security Headers Radar",
+  "packageName": "@toolsdk-remote/domain-tls-dns-security-mcp",
+  "description": "Batch audits public domains across TLS/SSL certificates, DNS-over-HTTPS security records (SPF, DMARC, DKIM, BIMI, CAA, DNSSEC), and HTTP security headers with a 0-100 posture score.",
+  "url": "https://github.com/allengoldon/domain-tls-dns-security-mcp",
+  "readme": "https://apify.com/devpulse_labs/domain-tls-dns-security-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/domain-tls-dns-security-mcp"
+    }
+  ]
+}
