@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Podcast RSS & Apple iTunes Intelligence Radar",
+  "packageName": "@toolsdk-remote/podcast-rss-intel-mcp",
+  "description": "Discovers podcasts via Apple iTunes Search API and parses public RSS 2.0 / Atom feeds for update cadence scoring, episode summaries, and guest mentions.",
+  "url": "https://github.com/allengoldon/podcast-rss-intel-mcp",
+  "readme": "https://apify.com/devpulse_labs/podcast-rss-intel-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "DevPulse Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=devpulse_labs/podcast-rss-intel-mcp"
+    }
+  ]
+}
