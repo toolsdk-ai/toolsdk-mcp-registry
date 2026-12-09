@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "AI SEO Lab Notes AI crawler check",
+  "packageName": "@toolsdk-remote/aiseolabnotes-check",
+  "description": "Checks whether ChatGPT, Claude and Perplexity can read a public web page. One tool, check_site, reads the site's robots.txt, the page, llms.txt and the sitemap once each and reports what AI crawlers and assistants would meet there, and what to change. No sign-in, no key.",
+  "url": "https://aiseolabnotes.com/check/mcp/",
+  "readme": "https://aiseolabnotes.com/check/mcp/",
+  "author": "AI SEO Lab Notes",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aiseolabnotes.com/mcp"
+    }
+  ]
+}
