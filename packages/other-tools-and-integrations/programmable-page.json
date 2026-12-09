@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Programmable Page",
+  "packageName": "@toolsdk-remote/programmable-page",
+  "description": "Make, publish and send invoices, quotes, booking pages, menus and RSVPs, and manage the customers, bookings, payments and replies behind them.",
+  "readme": "https://programmable.page/docs/api",
+  "runtime": "node",
+  "author": "Programmable",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://programmable.page/mcp",
+      "auth": { "type": "oauth2", "scopes": ["read", "write"] }
+    }
+  ]
+}
