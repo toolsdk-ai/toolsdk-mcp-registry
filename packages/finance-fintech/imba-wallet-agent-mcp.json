@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "IMBA Wallet MCP",
+  "packageName": "@toolsdk-remote/imba-wallet-docs",
+  "description": "Public read-only documentation MCP for IMBA Wallet agent integrations. No API key required; this listing covers documentation only.",
+  "url": "https://github.com/IMBAwallet/agent-mcp",
+  "readme": "https://api-docs.imbawallet.com/agent/guides/mcp",
+  "runtime": "node",
+  "author": "Asha Wallet LLC (IMBA Wallet)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://imbawallet.com/mcp/docs"
+    }
+  ]
+}
