@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Masjidbox",
+  "packageName": "@toolsdk-remote/masjidbox",
+  "description": "Prayer times, jumu'ah times, details and donation campaigns for masjids (mosques) worldwide. Find a masjid by name or near a place, then read its daily prayer and iqamah times, its jumu'ah sessions, its profile or the campaign it runs. Read-only, no account needed.",
+  "url": "https://github.com/masjidbox/mcp",
+  "readme": "https://hub.masjidbox.com/docs/mcp",
+  "runtime": "node",
+  "logo": "https://raw.githubusercontent.com/masjidbox/mcp/main/masjidbox.png",
+  "author": "Masjidbox",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.masjidbox.com/public"
+    }
+  ]
+}
