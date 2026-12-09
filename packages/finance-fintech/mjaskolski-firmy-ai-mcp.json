@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "firmy.ai MCP",
+  "packageName": "@toolsdk-remote/firmy-ai-mcp",
+  "runtime": "node",
+  "description": "Free read-only remote MCP server for Polish business due diligence: verify 2.4M+ KRS companies, CEIDG sole proprietorships, VAT white list, VIES, KRZ insolvency, KNF warnings, EU/MSWiA sanctions, public tenders, and financial statements. No account, no API key.",
+  "url": "https://github.com/mjaskolski/firmy-ai-mcp",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://firmy.ai/mcp"
+    }
+  ]
+}
