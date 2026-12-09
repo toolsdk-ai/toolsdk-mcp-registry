@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Shopify Public Catalog & Price Monitor",
+  "packageName": "@toolsdk-remote/apify-shopify-catalog-monitor",
+  "description": "Pure-Node.js MCP server (54.1 MB peak RAM) extracting Shopify product catalogs, variant prices, compare-at discounts, stock availability, currency, tags, and images via /products.json, /collections.json, and sitemap XML fallback.",
+  "url": "https://github.com/tikzyre8-cmyk/shopify-catalog-monitor",
+  "readme": "https://github.com/tikzyre8-cmyk/shopify-catalog-monitor#readme",
+  "runtime": "node",
+  "author": "Apex Automation Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=deliberate_gratitude_shj/shopify-catalog-monitor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
