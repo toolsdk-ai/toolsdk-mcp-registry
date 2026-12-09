@@ -14,11 +14,7 @@
       "url": "https://mcp.fileverity.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "read",
-          "check",
-          "offline_access"
-        ]
+        "scopes": ["read", "check", "offline_access"]
       }
     }
   ]
