@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Estreat NDPA 2023 and GAID 2025 Reference",
+  "packageName": "@toolsdk-remote/estreat-ndpa-reference",
+  "description": "Zero-dependency, strictly read-only Model Context Protocol (MCP) server for Nigeria Data Protection Act (NDPA 2023) 72-hour WAT breach clock calculations, NDPC GAID 2025 Schedule 2 Compliance Audit Return (CAR) checklists, and Part IV data subject rights lookups.",
+  "url": "https://github.com/NijTeck/estreat-ndpa-mcp",
+  "readme": "https://github.com/NijTeck/estreat-ndpa-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "Estreat Solutions Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.estreat.ng/mcp"
+    }
+  ]
+}
