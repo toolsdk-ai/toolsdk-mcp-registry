@@ -15,9 +15,7 @@
       "url": "https://plain.clonepartner.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp"
-        ]
+        "scopes": ["mcp"]
       }
     }
   ]

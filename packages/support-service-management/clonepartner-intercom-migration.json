@@ -15,9 +15,7 @@
       "url": "https://intercom.clonepartner.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp"
-        ]
+        "scopes": ["mcp"]
       }
     }
   ]
