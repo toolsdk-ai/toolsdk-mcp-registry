@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Xainvault",
+  "packageName": "@toolsdk-remote/com-xainvault-xainvault",
+  "description": "Official Xainvault hosted MCP server for governing AI skills. Every skill package is scanned on upload. On Team and Enterprise plans, a version must pass company policy and a named human approval before other members can install it in Claude, ChatGPT, Cursor or VS Code. Authors can test their own unreviewed drafts, clearly marked. Sign in via OAuth.",
+  "url": "https://github.com/xainvault/xainvault-mcp",
+  "readme": "https://xainvault.com/docs/connect-agents",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Xainvault",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://xainvault.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["openid", "email", "profile"]
+      }
+    }
+  ]
+}
