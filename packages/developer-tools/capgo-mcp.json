@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Capgo",
+  "packageName": "@toolsdk-remote/capgo-mcp",
+  "description": "Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click. Hosted MCP for live updates, channels, rollouts, devices, native builds and stats.",
+  "url": "https://github.com/Cap-go/capgo.app",
+  "readme": "https://capgo.app/docs/ai/mcp/",
+  "runtime": "node",
+  "license": "AGPL-3.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.capgo.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["capgo"]
+      }
+    }
+  ]
+}
