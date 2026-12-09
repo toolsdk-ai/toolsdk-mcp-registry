@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "ZETAPHY Neuro",
+  "packageName": "@zetaphy/mcp",
+  "description": "Is this token safe? Neuro's token reports and ZETAPHY's on-chain threat flags for AI agents (Ethereum, BNB Chain, Base, Arbitrum). Read-only, no key.",
+  "url": "https://github.com/pospos191-alt/zetaphy/tree/main/zetaphy-mcp",
+  "readme": "https://github.com/pospos191-alt/zetaphy/blob/main/zetaphy-mcp/README.md",
+  "runtime": "node",
+  "license": "BUSL-1.1",
+  "env": {
+    "ZETAPHY_RPC": {
+      "description": "ZETAPHY mainnet RPC (default https://rpc.sawasdeecoin.com)",
+      "required": false
+    },
+    "NEURO_ORIGIN": {
+      "description": "Neuro reports origin (default https://neuro.sawasdeecoin.com)",
+      "required": false
+    }
+  }
+}
