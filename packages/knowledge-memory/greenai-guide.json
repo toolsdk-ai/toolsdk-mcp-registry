@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "greenai.guide",
+  "packageName": "@toolsdk-remote/greenai-guide",
+  "description": "Read-only access to greenai.guide: plain-English green AI guides, how-to answers and free directories of courses, PhDs, research and funding, for cutting AI's energy, carbon and water footprint. No authentication.",
+  "url": "https://greenai.guide/for-ai-agents/",
+  "runtime": "node",
+  "author": "Digital Tactics Ltd",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://greenai.guide/mcp"
+    }
+  ]
+}
