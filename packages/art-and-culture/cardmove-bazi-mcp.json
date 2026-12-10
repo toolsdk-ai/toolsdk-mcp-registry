@@ -1,7 +1,7 @@
 {
   "type": "mcp-server",
   "name": "CardMove BaZi, Qi Men Dun Jia, I Ching & Chinese Almanac MCP",
-  "packageName": "cardmove-bazi-mcp",
+  "packageName": "@toolsdk-remote/cardmove-bazi-mcp",
   "description": "Deterministic True Solar Time BaZi (Four Pillars), Hourly Qi Men Dun Jia Nine Palaces, 64 King Wen I Ching Hexagrams, Chinese Lunar Almanac, and 22 exact-second CERN Zenodo astronomical vectors (DOI 10.5281/zenodo.25019485). Zero API key required.",
   "url": "https://github.com/lkj1998/cardmove-bazi-mcp",
   "readme": "https://nextmove.im/docs/en/features/open-api",
