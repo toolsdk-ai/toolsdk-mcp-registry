@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "Flowmingo",
   "packageName": "@toolsdk-remote/flowmingo-mcp",
-  "description": "Official hosted MCP server for Flowmingo, a free AI hiring platform. From adaptive AI interviews to technical tests and real-world role-plays, see what candidates can actually do. Reads your jobs, interview sets, candidate pipeline and scored AI interview results (per-criterion scores and AI summary), searches and compares candidates, and takes guarded actions (invite, move stage, reject, note, rate, shortlist, tag) that preview the change and ask you to confirm first. Data is scoped to your organisation. OAuth sign-in with a Flowmingo API key; a free plan is available.",
+  "description": "Official hosted MCP server for Flowmingo, a powerful AI hiring platform with a Free Forever Plan. Built for BPOs, recruitment agencies, staffing firms, and high-volume hiring teams, Flowmingo powers the entire recruitment lifecycle, from talent sourcing and applicant tracking to AI-powered assessments and hiring automation. Reads your jobs, interview sets, candidate pipeline and scored AI interview results (per-criterion scores and AI summary), searches and compares candidates, and takes guarded actions (invite, move stage, reject, note, rate, shortlist, tag) that preview the change and ask you to confirm first. Data is scoped to your organisation. OAuth sign-in with a Flowmingo API key; a free plan is available.",
   "readme": "https://flowmingo.ai/integration/mcp",
   "runtime": "node",
   "logo": "https://flowmingo.ai/icon1.png",
