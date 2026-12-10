@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Mula MCP Server",
+  "packageName": "@toolsdk-remote/mula-mcp",
+  "description": "Publisher AdOps & yield MCP server for digital publishers: GAM 360 draft-only IO staging with human approval and rollback, Prebid OpenRTB 2.6 ortb2 signal audits, ads.txt diagnostics, and CTV VAST pod preflight. Hosted Streamable HTTP with keyless demo sandbox (?preset=demo) and OAuth 2.1 / Bearer auth for production.",
+  "url": "https://github.com/makemula-ai/mula-mcp",
+  "readme": "https://mcp.makemula.ai/docs.md",
+  "logo": "https://makemula.ai/mula-icon-512.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mula",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.makemula.ai/mcp?preset=demo&compact=1&ch=mcp_directory&src=directory_listing&camp=w49_registry_syndication"
+    }
+  ]
+}
