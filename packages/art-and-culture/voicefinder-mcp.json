@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Voicefinder",
+  "packageName": "@toolsdk-remote/voicefinder-mcp",
+  "description": "Official Voicefinder text to speech server: search 800+ realistic voices in 55+ languages, write single-voice or dialogue scripts with emotion tags, quote and generate audio, add sound effects and music, and mix to MP3 or WAV.",
+  "url": "https://github.com/voicefinder-io/voicefinder-mcp",
+  "readme": "https://github.com/voicefinder-io/voicefinder-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.voicefinder.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["studio"]
+      }
+    }
+  ]
+}
