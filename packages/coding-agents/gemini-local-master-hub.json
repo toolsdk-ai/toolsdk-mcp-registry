@@ -3,7 +3,7 @@
   "name": "Gemini Local Master Hub",
   "packageName": "gemini-local-master-hub",
   "binArgs": ["--stdio"],
-  "description": "Cross-platform (Windows/macOS/Linux) all-in-one local MCP hub with 48 tools: Tailscale Funnel & Cloudflare Tunnel, SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (:28791), pluggable multi-agent dispatcher (dispatch_agent), fuzzy edits + write receipts, dual browser automation, and WinRT OCR.",
+  "description": "Cross-platform (Windows/macOS/Linux) local MCP & OpenAPI 3.1 hub (v2.0.1, 53 tools across 9 toggleable groups) built for Gemini Web/Desktop/Mobile and compatible with Meta Muse, Today, Manus Cue, Claude, ChatGPT & Open WebUI: Tailscale Funnel / Cloudflare / ngrok, OAuth 2.1 + PIN, declarative run_pipeline, persistent UTF-8 terminal_session, auto-rollback edits + Checkpoints, loopback P95 Studio UI (:28791), multi-agent dispatch, external stdio mcp_hub, dual browser control with tab isolation, and offline OCR.",
   "url": "https://github.com/441777523/gemini-local-master-hub",
   "readme": "https://github.com/441777523/gemini-local-master-hub#readme",
   "runtime": "node",
