@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "SearchCon",
+  "packageName": "@toolsdk-remote/searchcon",
+  "description": "Hosted, read-only Google Search Console, Google Analytics 4, Bing Webmaster Tools and page speed data. 21 tools: search performance, period comparisons, keyword opportunities, AI Overviews and AI Mode performance, URL inspection, sitemaps, GA4 reports, Bing crawl data and Core Web Vitals. Sign in with Google. Paid, with a 3-day free trial.",
+  "url": "https://github.com/ninecatlife/searchcon-mcp",
+  "readme": "https://github.com/ninecatlife/searchcon-mcp#readme",
+  "runtime": "python",
+  "logo": "https://searchcon.co/static/images/logo-512.png",
+  "author": "SearchCon",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://searchcon.co/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
