@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "cocomem",
+  "packageName": "cocomem",
+  "binArgs": ["mcp"],
+  "description": "Search the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor. Indexes the logs those agents already write to disk into one local SQLite database: FTS5 full-text search plus read-only SQL over sessions, events, turns, file touches, commands and links. No model, no embeddings, no cloud; secrets in known formats are redacted. Run `cocomem init` once to build the index and start the background daemon, then launch the MCP server with `uvx cocomem mcp`. Python 3.11 or newer, macOS and Linux.",
+  "url": "https://github.com/cocoindex-io/cocomem",
+  "readme": "https://github.com/cocoindex-io/cocomem#readme",
+  "author": "CocoIndex",
+  "license": "Apache-2.0",
+  "logo": "https://cocoindex.io/blobs/github/cocomem/cocomem-logo.svg",
+  "runtime": "python",
+  "env": {}
+}
