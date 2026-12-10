@@ -1,0 +1,20 @@
+{
+  "author": "Floo",
+  "description": "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP. Hosted service with 40 tools; connect using OAuth.",
+  "env": {},
+  "name": "Floo",
+  "packageName": "@toolsdk-remote/floo",
+  "readme": "https://getfloo.com/docs/guides/mcp",
+  "remotes": [
+    {
+      "auth": {
+        "type": "oauth2"
+      },
+      "type": "streamable-http",
+      "url": "https://api.getfloo.com/mcp"
+    }
+  ],
+  "runtime": "node",
+  "type": "mcp-server",
+  "url": "https://getfloo.com"
+}
