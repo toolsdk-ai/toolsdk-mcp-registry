@@ -15,13 +15,7 @@
       "url": "https://api.lotscrm.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp:read",
-          "mcp:write",
-          "mcp:send",
-          "mcp:delete",
-          "offline_access"
-        ]
+        "scopes": ["mcp:read", "mcp:write", "mcp:send", "mcp:delete", "offline_access"]
       }
     }
   ]
