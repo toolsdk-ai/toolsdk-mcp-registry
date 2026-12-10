@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Spreadcast: Social Media Scheduler",
+  "packageName": "@toolsdk-remote/spreadcast",
+  "description": "Design, write, schedule and publish social media posts to Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Telegram and Discord from one calendar, and read how they did. Posts are saved as drafts unless the account allows publishing. Hosted MCP with OAuth sign in; a Spreadcast account is required.",
+  "url": "https://spreadcast.app",
+  "readme": "https://spreadcast.app/docs/connect-ai-assistant",
+  "logo": "https://spreadcast.app/logo-mark-512.png",
+  "runtime": "node",
+  "author": "Spreadcast",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spreadcast.app/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["posts:write", "posts:publish"]
+      }
+    }
+  ]
+}
