@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Black Flag Alert",
+  "packageName": "@toolsdk-remote/black-flag-alert",
+  "description": "UK company credit-risk intelligence (R-Score, 5 years of Companies House accounts, CCJs, winding-up petitions, and director checks across 5.1M England & Wales firms).",
+  "url": "https://github.com/lorquaid/black-flag-alert-mcp",
+  "readme": "https://blackflagalert.com/developers",
+  "logo": "https://blackflagalert.com/logo.png",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "Plainview Ventures Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://blackflagalert.com/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read"
+        ]
+      }
+    }
+  ]
+}
