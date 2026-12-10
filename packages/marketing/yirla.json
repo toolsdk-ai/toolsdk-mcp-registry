@@ -15,10 +15,7 @@
       "url": "https://mcp.yirla.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "yirla:read",
-          "yirla:write"
-        ]
+        "scopes": ["yirla:read", "yirla:write"]
       }
     }
   ]
