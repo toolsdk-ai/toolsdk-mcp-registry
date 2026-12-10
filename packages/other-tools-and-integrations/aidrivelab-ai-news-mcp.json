@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "packageName": "@toolsdk-remote/aidrivelab-ai-news-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ainews.pcfox.cn/api/mcp"
+    }
+  ],
+  "description": "AIDriveLab AI News — 7x24 实时 AI 行业情报聚合，8 个 myhot_* 工具（中英双语），零鉴权、零配置、零依赖，Streamable HTTP 直连。",
+  "url": "https://github.com/aidrivelab/ai-news-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "name": "AIDriveLab AI News MCP"
+}
