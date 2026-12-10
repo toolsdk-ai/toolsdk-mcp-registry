@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "Blazium Games",
+  "packageName": "@toolsdk-remote/blazium-games",
+  "description": "Hosted Blazium Games developer MCP server: publish and run games from an AI agent with store pages, builds, crash reports, analytics, keys and payouts. Tool listing is public; account tools sign in with OAuth 2.1 or a key from blazium.games/settings/mcp.",
+  "url": "https://github.com/blazium-games/games_docs",
+  "readme": "https://docs.blazium.games/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "blazium-games",
+  "logo": "https://raw.githubusercontent.com/Bioblaze/blazium-listing-assets/main/logo-400.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.blazium.games/developer",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read",
+          "mcp:write"
+        ]
+      }
+    }
+  ]
+}
