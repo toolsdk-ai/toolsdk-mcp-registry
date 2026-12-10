@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "US SaaS Sales Tax Nexus & 2027 CA SB 122 Apportionment MCP",
+  "packageName": "@toolsdk-remote/jintao-us-saas-sales-tax-nexus",
+  "description": "Screen economic nexus thresholds, B2B SaaS taxability, multi-state seat apportionment (including 2027 California SB 122, Texas 80% base, Chicago 11% PPLT, and NOMAD 0% states), and SaaS subscription stack CSV tax exposure across all 51 US jurisdictions. Hosted Streamable HTTP MCP on Apify Standby.",
+  "url": "https://github.com/jintao818/us-saas-sales-tax-2027-ca-sb122-kit",
+  "readme": "https://github.com/jintao818/us-saas-sales-tax-2027-ca-sb122-kit#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Jintao Zhang",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jintao--us-saas-sales-tax-nexus-mcp.apify.actor/mcp"
+    }
+  ]
+}

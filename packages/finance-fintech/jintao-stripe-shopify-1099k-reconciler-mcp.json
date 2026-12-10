@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Stripe & Shopify 2026 Form 1099-K Reconciler MCP",
+  "packageName": "@toolsdk-remote/jintao-stripe-shopify-1099k-reconciler",
+  "description": "Reconcile Stripe Balance Transactions and Shopify Payout CSVs against IRS Form 1099-K Box 1a gross volume vs. net bank deposits, screen 2026 Federal and US state thresholds, audit hidden intl/FX and $15 dispute fees, and export CWE-1236-safe QuickBooks, Xero, and Wave CSVs. Hosted Streamable HTTP MCP on Apify Standby.",
+  "url": "https://github.com/jintao818/stripe-shopify-1099k-2026-kit",
+  "readme": "https://github.com/jintao818/stripe-shopify-1099k-2026-kit#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Jintao Zhang",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jintao--stripe-shopify-1099k-reconciler-mcp.apify.actor/mcp"
+    }
+  ]
+}
