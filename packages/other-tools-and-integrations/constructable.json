@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Constructable",
+  "packageName": "@toolsdk-remote/constructable",
+  "description": "Construction management software for commercial general contractors, with drawings, RFIs, submittals, daily logs, budgets, change orders and billing. The hosted server searches the GraphQL schema and reads the signed-in user's projects with that user's permissions, and makes changes when the user's role allows writes. Requires a Constructable account, connected through OAuth sign-in.",
+  "readme": "https://constructable.ai/api-docs/mcp",
+  "logo": "https://constructable.ai/app-icon.png",
+  "runtime": "node",
+  "author": "Constructable",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.constructable.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
