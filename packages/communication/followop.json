@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Followop",
+  "packageName": "@toolsdk-remote/followop",
+  "description": "WhatsApp sales automation for businesses in Brazil: CRM boards, follow-up sequences that stop when the lead replies, Meta official API templates, an AI agent that answers leads on WhatsApp, group reminders and Hotmart, Kiwify, Eduzz and Stripe events. Sign-in is OAuth; Followop is a paid service with a free trial.",
+  "url": "https://github.com/LucasRobs/followop-mcp",
+  "readme": "https://www.followop.com.br/en/for-agents",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Followop",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pay.followop.com.br/followop/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["followop"]
+      }
+    }
+  ]
+}
