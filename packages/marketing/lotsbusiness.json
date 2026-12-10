@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LotsBusiness",
+  "packageName": "@toolsdk-remote/lotsbusiness",
+  "description": "Get your business online and found: website, Google Business Profile, business email and listings. Build and publish a website with AI, post to the Google profile, manage directory listings and website messages, for owners and agencies. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-business",
+  "readme": "https://lots.business/mcp",
+  "logo": "https://lots.business/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lots.business/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write", "mcp:send", "mcp:delete", "offline_access"]
+      }
+    }
+  ]
+}
