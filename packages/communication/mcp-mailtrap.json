@@ -1,19 +1,38 @@
 {
   "type": "mcp-server",
+  "name": "Mailtrap MCP Server",
   "packageName": "mcp-mailtrap",
-  "description": "Enables sending transactional emails through the Mailtrap Email API.",
-  "url": "https://github.com/railsware/mailtrap-mcp",
+  "description": "Official Mailtrap MCP server. Send transactional and bulk email, manage templates, contacts, domains, webhooks and suppressions, and search email logs and sending stats.",
+  "url": "https://github.com/mailtrap/mailtrap-mcp",
+  "readme": "https://github.com/mailtrap/mailtrap-mcp#readme",
   "runtime": "node",
-  "license": "unknown",
+  "license": "MIT",
   "env": {
     "MAILTRAP_API_TOKEN": {
-      "description": "your_mailtrap_api_token",
-      "required": true
+      "description": "Mailtrap API token. Required for all tools.",
+      "required": true,
+      "secret": true
+    },
+    "MAILTRAP_ACCOUNT_ID": {
+      "description": "Mailtrap account ID. Required for templates, sending stats, email logs, domains, suppressions and sandbox listing; optional for the send tools.",
+      "required": false
     },
     "DEFAULT_FROM_EMAIL": {
-      "description": "your_sender@example.com",
-      "required": true
+      "description": "Default sender address when a send tool call has no from parameter.",
+      "required": false
+    },
+    "MAILTRAP_SANDBOX_ID": {
+      "description": "Default sandbox ID when a sandbox tool call has no sandbox_id parameter.",
+      "required": false
+    },
+    "MAILTRAP_ORGANIZATION_ID": {
+      "description": "Mailtrap organization ID. Required for the sub-account tools.",
+      "required": false
+    },
+    "MAILTRAP_ORGANIZATION_API_TOKEN": {
+      "description": "Organization-scoped API token. Required for the sub-account tools.",
+      "required": false,
+      "secret": true
     }
-  },
-  "name": "Mailtrap MCP"
+  }
 }
