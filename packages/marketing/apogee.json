@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Apogee",
+  "packageName": "@toolsdk-remote/apogee",
+  "description": "Apogee is the agentic ad system: your AI agents launch, run and scale your Meta (Facebook/Instagram), TikTok and Snapchat ads in bulk, across every brand and client, and read your Pinterest results. Nothing goes live before the user's explicit yes. Requires an Apogee account on the Pro plan or above.",
+  "url": "https://github.com/ApogeeGIT/apogee-mcp",
+  "readme": "https://www.apogee.ad/developers/mcp/",
+  "runtime": "node",
+  "logo": "https://app.apogee.ad/apogee-icon-512.png",
+  "author": "Apogee",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.apogee.ad/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "launch", "actions"]
+      }
+    }
+  ]
+}
