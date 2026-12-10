@@ -16,9 +16,7 @@
       "url": "https://blackflagalert.com/api/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp:read"
-        ]
+        "scopes": ["mcp:read"]
       }
     }
   ]
