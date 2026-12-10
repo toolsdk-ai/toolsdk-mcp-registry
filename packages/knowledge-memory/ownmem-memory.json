@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "ownmem memory",
+  "packageName": "@toolsdk-remote/ownmem-memory",
+  "description": "One end-to-end encrypted Markdown memory shared across AI clients. Search, read, create and edit memory files; each connection writes only to its own folder, and there is no delete over MCP. Tool calls are relayed to the user's unlocked ownmem browser tab, so the server never holds the vault key. Hosted MCP with OAuth 2.1 (DCR + PKCE); an ownmem account is required. Server source is not public.",
+  "url": "https://github.com/ownmem-ai/memory",
+  "readme": "https://ownmem.ai/docs/agents-mcp",
+  "logo": "https://ownmem.ai/ownmem-app-icon-512.png",
+  "runtime": "node",
+  "author": "ownmem",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ownmem.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
