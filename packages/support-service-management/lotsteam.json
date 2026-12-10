@@ -1,0 +1,28 @@
+{
+  "type": "mcp-server",
+  "name": "LotsTeam",
+  "packageName": "@toolsdk-remote/lotsteam",
+  "description": "Turn user requests and support messages into tasks and tell users what shipped, from any AI agent. User requests, tasks, support cases and changelog updates in one workspace. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-team",
+  "readme": "https://lots.team/mcp",
+  "logo": "https://lots.team/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lots.team/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read",
+          "mcp:write",
+          "mcp:send",
+          "mcp:delete",
+          "offline_access"
+        ]
+      }
+    }
+  ]
+}

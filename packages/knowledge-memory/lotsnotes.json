@@ -1,0 +1,28 @@
+{
+  "type": "mcp-server",
+  "name": "LotsNotes",
+  "packageName": "@toolsdk-remote/lotsnotes",
+  "description": "Business context every AI agent reads: positioning, customers, decisions and rules in shared notes. Workspaces, folders and an AGENTS.md that agents read before they work and update when asked. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-notes",
+  "readme": "https://lotsnotes.com/mcp",
+  "logo": "https://lotsnotes.com/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lotsnotes.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read",
+          "mcp:write",
+          "mcp:send",
+          "mcp:delete",
+          "offline_access"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "mcp-server",
+  "name": "LotsInvoice",
+  "packageName": "@toolsdk-remote/lotsinvoice",
+  "description": "Professional invoicing: exact invoices and estimates, a client portal and reminders, from any agent. Credit notes, customers, recorded payments and invoicing reports. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-invoice",
+  "readme": "https://lotsinvoice.com/mcp",
+  "logo": "https://lotsinvoice.com/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lotsinvoice.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read",
+          "mcp:write",
+          "mcp:send",
+          "mcp:delete",
+          "offline_access"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "mcp-server",
+  "name": "LotsDirectory",
+  "packageName": "@toolsdk-remote/lotsdirectory",
+  "description": "Launch once, get found everywhere: a product page built for search and AI, run from your AI agent. A public product page with images and a badge, weekly launches, directory submissions and answers to visitors' questions. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-directory",
+  "readme": "https://lots.directory/mcp",
+  "logo": "https://lots.directory/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lots.directory/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read",
+          "mcp:write",
+          "mcp:send",
+          "mcp:delete",
+          "offline_access"
+        ]
+      }
+    }
+  ]
+}
