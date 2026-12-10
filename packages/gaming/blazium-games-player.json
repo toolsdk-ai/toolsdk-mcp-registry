@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "Blazium Games Player",
+  "packageName": "@toolsdk-remote/blazium-games-player",
+  "description": "Hosted Blazium Games player MCP server: find, review, buy and install games on Blazium Games, with human approval for purchases. Catalog reads such as the featured shelf work without an account; account tools sign in with OAuth 2.1.",
+  "url": "https://github.com/blazium-games/games_docs",
+  "readme": "https://docs.blazium.games/docs/mcp/player",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "blazium-games",
+  "logo": "https://raw.githubusercontent.com/Bioblaze/blazium-listing-assets/main/logo-400.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.blazium.games/player",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "player:read",
+          "player:write"
+        ]
+      }
+    }
+  ]
+}
