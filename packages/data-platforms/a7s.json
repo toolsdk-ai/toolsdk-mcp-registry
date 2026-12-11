@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "A7s: Web & AI Traffic Analytics",
+  "packageName": "@toolsdk-remote/a7s",
+  "description": "Web & AI traffic analytics built for coding agents: 41 live MCP tools covering human visitors, non-JS AI crawlers (GPTBot, ClaudeBot, PerplexityBot), Google Search Console SEO radars, Cloudflare edge 4xx/5xx paths, and first-touch payment revenue. Hosted Streamable HTTP MCP with OAuth 2.1 (stats:read default, opt-in site:write & daily-capped intelligence:spend); free tier available.",
+  "url": "https://github.com/A7s-AI/a7s",
+  "readme": "https://a7s.ai/docs/mcp",
+  "logo": "https://a7s.ai/android-chrome-512x512.png",
+  "runtime": "node",
+  "author": "A7s (RAPHAEL AI PTE. LTD.)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://a7s.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["stats:read", "site:write", "intelligence:spend"]
+      }
+    }
+  ]
+}
