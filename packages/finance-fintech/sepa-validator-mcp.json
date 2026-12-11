@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "SEPA Validator",
+  "packageName": "sepa-validator-mcp",
+  "description": "Validates SEPA pain.001 and pain.008 payment files and camt.053 / camt.054 bank statements through the free checksepa.com API, and converts camt statements to JSON or CSV.",
+  "url": "https://github.com/wenboteng/sepa-validator",
+  "readme": "https://github.com/wenboteng/sepa-validator#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
