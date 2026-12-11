@@ -1,0 +1,35 @@
+{
+  "type": "mcp-server",
+  "name": "VYG MCP",
+  "packageName": "@toolsdk-remote/vyg-mcp",
+  "description": "Unified customer data warehouse (Profiles), 6-model multi-touch attribution, Meta CAPI, verified email, SMS, durable event-driven workflows, and read-only insights from trained human-agent conversations. Hosted Streamable HTTP MCP server with OAuth 2.1, PKCE, DCR, and CIMD across 34 live scopes (55 tools / 144 actions).",
+  "url": "https://www.vyg.ai/mcp",
+  "readme": "https://docs.vyg.ai/ai",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "VYG",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.vyg.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "brand:read",
+          "cdp:read",
+          "contacts:read",
+          "events:read",
+          "stats:read",
+          "campaigns:read",
+          "campaigns:write",
+          "integrations:read",
+          "integrations:write",
+          "mcp:read",
+          "mcp:tools",
+          "mcp:write"
+        ]
+      }
+    }
+  ]
+}
