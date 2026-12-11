@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "XRechnung Validator",
+  "packageName": "xrechnung-validator-mcp",
+  "description": "Validates German XRechnung (UBL/CII) and ZUGFeRD / Factur-X e-invoices with the official KoSIT validator through the free checkxrechnung.com API, and extracts the embedded XML from ZUGFeRD PDFs.",
+  "url": "https://github.com/wenboteng/xrechnung-validator",
+  "readme": "https://github.com/wenboteng/xrechnung-validator#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
