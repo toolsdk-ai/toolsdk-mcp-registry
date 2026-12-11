@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Cutline",
+  "packageName": "@toolsdk-remote/com-cutlinedrops-cutline",
+  "description": "Zero-auth remote MCP server for live TikTok, Instagram Reels, and YouTube Shorts view verification, batch clip audits, CPM ROI math, and open 0%-creator-fee clipping drops.",
+  "url": "https://github.com/Robocular/cutline-mcp",
+  "readme": "https://github.com/Robocular/cutline-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Cutline",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cutlinedrops.com/api/mcp"
+    }
+  ]
+}
