@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Ojo de Fuego Radar",
+  "packageName": "@toolsdk-remote/ojodefuego-radar",
+  "description": "Read-only MCP server for firefighter (bombero/SPEIS) public job calls in Spain: search open calls, read one call with its official documents, open application deadlines, and posts approved in public employment offers that have not been called yet. Hosted Streamable HTTP endpoint; no account or API key required.",
+  "url": "https://ojodefuego.com/ia",
+  "readme": "https://ojodefuego.com/ia",
+  "logo": "https://ojodefuego.com/apple-touch-icon.png",
+  "runtime": "python",
+  "author": "Ojo de Fuego",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ojodefuego.com/mcp"
+    }
+  ]
+}
