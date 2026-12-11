@@ -1,16 +1,12 @@
 {
-  "$schema": "https://raw.githubusercontent.com/toolsdk-ai/toolsdk-mcp-registry/main/config/schema/package.schema.json",
-  "schemaVersion": 1,
-  "id": "@toolsdk-remote/myjoyu",
+  "type": "mcp-server",
   "name": "myjoyu",
+  "packageName": "@toolsdk-remote/myjoyu",
   "description": "Japanese adult video database: performers, works, price history",
-  "license": "MIT",
-  "author": {
-    "name": "myjoyu",
-    "email": "hamaguti0318@icloud.com",
-    "url": "https://myjoyu.com"
-  },
-  "websiteUrl": "https://myjoyu.com",
+  "readme": "https://github.com/hamaguti0000/myjoyu-mcp",
+  "runtime": "node",
+  "author": "myjoyu",
+  "env": {},
   "remotes": [
     {
       "type": "streamable-http",
