@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "b2bsearch MCP",
+  "packageName": "@b2bsearch/mcp",
+  "description": "B2B contact enrichment and account signals through the b2bsearch Actors on Apify: people search by role, company and location, decision makers by company domain, work email by name and domain, emails by profile URL, new hires and lookalike companies. Runs on the user's own Apify account, paid per result.",
+  "url": "https://github.com/keyvwin/mcp",
+  "readme": "https://github.com/keyvwin/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "keyvwin",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token; the Actor runs are billed to this Apify account.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
