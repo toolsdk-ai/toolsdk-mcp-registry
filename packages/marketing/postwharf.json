@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "PostWharf",
+  "packageName": "@toolsdk-remote/postwharf",
+  "description": "Hosted MCP server for PostWharf: draft, schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram, upload media, and read a delivery receipt per network and each post's reported figures. Sign in with OAuth and pick one workspace; free plan of 20 posts a month with no card.",
+  "url": "https://postwharf.com/mcp",
+  "readme": "https://postwharf.com/mcp",
+  "runtime": "node",
+  "logo": "https://postwharf.com/assets/icon-512.png",
+  "author": "PostWharf",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.postwharf.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["postwharf"]
+      }
+    }
+  ]
+}
