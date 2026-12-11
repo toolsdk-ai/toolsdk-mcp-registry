@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Hookcut MCP",
+  "packageName": "@cancelyoursaas/hookcut-mcp",
+  "description": "Turn long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts. The agent reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer. Python server started through an npm wrapper; needs uv and ffmpeg installed.",
+  "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+  "readme": "https://github.com/CancelYourSaas/hookcut-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CancelYourSaas",
+  "env": {
+    "HOOKCUT_OUTPUT_DIR": {
+      "description": "Directory where rendered clips are saved. Defaults to ~/hookcut.",
+      "required": false
+    },
+    "HOOKCUT_HOME": {
+      "description": "Directory for the cache, brand kits and downloads. Defaults to ~/.hookcut.",
+      "required": false
+    }
+  }
+}
