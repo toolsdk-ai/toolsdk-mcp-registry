@@ -15,11 +15,7 @@
       "url": "https://ledgorithm.com/api/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "openid",
-          "email",
-          "profile"
-        ]
+        "scopes": ["openid", "email", "profile"]
       }
     }
   ]
