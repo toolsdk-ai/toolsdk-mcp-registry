@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "Publishr MCP",
+  "packageName": "@cancelyoursaas/publishr-mcp",
+  "description": "Write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. No LLM API key needed. Python server started through an npm wrapper; needs uv installed.",
+  "url": "https://github.com/CancelYourSaas/publishr-mcp",
+  "readme": "https://github.com/CancelYourSaas/publishr-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CancelYourSaas",
+  "env": {
+    "PUBLISHR_LLM_API_KEY": {
+      "description": "Key for an OpenAI or OpenAI-compatible provider. Needed only for the write_article tool.",
+      "required": false,
+      "secret": true
+    },
+    "PUBLISHR_LLM_BASE_URL": {
+      "description": "Base URL of an OpenAI-compatible provider, if not using OpenAI.",
+      "required": false
+    },
+    "PUBLISHR_LLM_MODEL": {
+      "description": "Model name used by write_article.",
+      "required": false
+    }
+  }
+}

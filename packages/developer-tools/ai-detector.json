@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "AI Detector",
+  "packageName": "@cancelyoursaas/ai-detector",
+  "description": "Flag AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier. Also ships as a CLI and a git-push gate.",
+  "url": "https://github.com/CancelYourSaas/ai-detector",
+  "readme": "https://github.com/CancelYourSaas/ai-detector#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CancelYourSaas",
+  "env": {
+    "AI_DETECTOR_THRESHOLD": {
+      "description": "Risk score at or above which text is flagged as likely AI. Defaults to 49.",
+      "required": false
+    },
+    "AI_DETECTOR_MODEL": {
+      "description": "Set to off to disable the local classifier.",
+      "required": false
+    }
+  }
+}
