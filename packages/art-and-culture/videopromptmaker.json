@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "VideoPromptMaker",
+  "packageName": "@toolsdk-remote/videopromptmaker",
+  "description": "Read-only AI video storyboard and prompt compiler MCP server across 10 creator tracks (Anime Drama, Faceless, Shorts, Stick Figure, Kids Animation, POV First-Person, Talking Pets, Mystery Horror, Product Ad) for Seedance, Kling, Veo 3, Sora 2, and Wan. Free Streamable HTTP endpoint with no authentication required.",
+  "url": "https://github.com/knowhyai/videopromptmaker",
+  "readme": "https://videopromptmaker.com/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "VideoPromptMaker",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://videopromptmaker.com/api/mcp"
+    }
+  ]
+}
