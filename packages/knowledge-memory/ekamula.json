@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Ekamula",
+  "packageName": "@toolsdk-remote/ekamula",
+  "description": "Ekamula is one long-term memory for you and your organization. AI saves what matters as you work and recalls it in later chats, so you stop explaining the same thing twice.",
+  "url": "https://github.com/walkover-mcp/ekamula",
+  "readme": "https://github.com/walkover-mcp/ekamula#readme",
+  "runtime": "node",
+  "env": {},
+  "logo": "https://storage.googleapis.com/stuff.thingsofbrand.com/ekamula.com/images/img5_ekamula.svg",
+  "author": "Walkover",
+  "license": "MIT",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ekamula.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
