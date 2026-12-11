@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "AskingFate",
+  "packageName": "@toolsdk-remote/askingfate",
+  "description": "Remote MCP server with 12 tools and 7 interactive MCP Apps for tarot, Western & Vedic (Lahiri) natal charts on a NASA JPL DE440s ephemeris engine, horoscopes, Chinese BaZi Four Pillars with True Solar Time, monthly astrology calendars, couple synastry, Thai Thaksa lucky colours and numerology in 12 languages. Hosted Streamable HTTP with OAuth 2.1 (PKCE + DCR).",
+  "url": "https://askingfate.com/mcp-integration",
+  "readme": "https://askingfate.com/mcp-integration",
+  "logo": "https://askingfate.com/android-chrome-512x512.png",
+  "runtime": "node",
+  "author": "AskingFate",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.askingfate.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["openid"]
+      }
+    }
+  ]
+}
