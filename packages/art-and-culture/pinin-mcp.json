@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "packageName": "pinin-mcp",
+  "name": "Pinin",
+  "description": "Restores damaged old photographs through the hosted Pinin API: repairs dust, scratches, tears and fading, colorizes black-and-white and sepia scans, and upscales or deblurs soft images. Eight tools; one credit per restored image.",
+  "url": "https://github.com/Pinin-ai/pinin-mcp",
+  "readme": "https://github.com/Pinin-ai/pinin-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "PININ_API_KEY": {
+      "description": "Pinin API key, sent as a Bearer token to https://pinin.ai/api/mcp (Enterprise plan). Create one at https://pinin.ai/developers. The server starts and lists its tools without it; every tools/call needs it.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
