@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "getbeel",
+  "packageName": "@toolsdk-remote/getbeel",
+  "description": "Create, validate and send Italian SDI e-invoices (FatturaPA) from AI agents, with approval before sending.",
+  "url": "https://github.com/Editbyapp/getbeel-mcp",
+  "readme": "https://docs.getbeel.com/en/api/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.getbeel.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
