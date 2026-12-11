@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Buhalteris.ai",
+  "packageName": "@toolsdk-remote/buhalteris-ai",
+  "description": "Free read-only Lithuanian tax, company check, and compliance MCP server (20 tools, 4 prompts): 2026-2027 tax calculators (VAT, salary/employer cost, individual activity, business certificate, B2B late-payment interest), live Lithuanian company counterparty lookup (JAR, VMI/VIES, Atvira Sodra), VMI and EU VIES VAT verification, Bank of Lithuania invoice FX rates, tax deadlines, 60-municipality business certificate rates, 7 deterministic compliance triage tools, and sourced guides. Hosted Streamable HTTP endpoint; no account or API key required.",
+  "url": "https://buhalteris.ai/mcp-serveris/",
+  "readme": "https://buhalteris.ai/mcp-serveris/",
+  "logo": "https://buhalteris.ai/brand/signalas-mark-512.png",
+  "runtime": "node",
+  "author": "Buhalteris.ai",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://buhalteris.ai/mcp"
+    }
+  ]
+}
