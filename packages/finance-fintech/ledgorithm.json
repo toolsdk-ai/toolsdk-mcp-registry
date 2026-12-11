@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Ledgorithm",
+  "packageName": "@toolsdk-remote/ledgorithm",
+  "description": "Hosted MCP server for Ledgorithm, double-entry accounting for US small businesses, owners of several businesses and small landlords. Agents answer questions from the ledger, categorize bank transactions, draft invoices and bills, and work rent and tenant records. By default the agent proposes and a person approves what posts. OAuth 2.1 sign-in; a Ledgorithm account is required (14-day trial, no card).",
+  "url": "https://ledgorithm.com",
+  "readme": "https://ledgorithm.com/resources/docs/mcp",
+  "logo": "https://ledgorithm.com/apple-icon.png",
+  "runtime": "node",
+  "author": "Ledgorithm",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ledgorithm.com/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["openid", "email", "profile"]
+      }
+    }
+  ]
+}
