@@ -3,7 +3,7 @@
   "name": "CircuitRecall",
   "packageName": "@toolsdk-remote/circuitrecall",
   "description": "Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. No authentication.",
-  "url": "https://github.com/solderwright/solderwright-mcp",
+  "url": "https://github.com/circuitrecall/circuitrecall-mcp",
   "readme": "https://circuitrecall.com/connect/",
   "runtime": "node",
   "license": "MIT",
