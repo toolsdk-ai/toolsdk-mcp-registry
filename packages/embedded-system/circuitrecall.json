@@ -1,19 +1,19 @@
 {
   "type": "mcp-server",
-  "name": "Solderwright",
-  "packageName": "@toolsdk-remote/solderwright",
+  "name": "CircuitRecall",
+  "packageName": "@toolsdk-remote/circuitrecall",
   "description": "Describe a circuit to your AI, then review, simulate and export KiCad and fab files. You remain responsible. No authentication.",
   "url": "https://github.com/solderwright/solderwright-mcp",
-  "readme": "https://solderwright.com/connect/",
+  "readme": "https://circuitrecall.com/connect/",
   "runtime": "node",
   "license": "MIT",
-  "logo": "https://solderwright.com/logo-400.png",
-  "author": "Solderwright",
+  "logo": "https://circuitrecall.com/logo-400.png",
+  "author": "CircuitRecall",
   "env": {},
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.solderwright.com/mcp"
+      "url": "https://mcp.circuitrecall.com/mcp"
     }
   ]
 }
