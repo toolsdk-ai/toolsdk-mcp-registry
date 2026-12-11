@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Zebracat",
+  "packageName": "@toolsdk-remote/zebracat",
+  "description": "Plan and make short AI videos from an idea, a script, product photos or a blog post, with AI visuals, voiceover, music and captions; translate, dub, caption or reframe existing videos and post them to connected social accounts. Shows the plan and its price before generating. Official hosted server by Zebracat; sign in with a Zebracat account (OAuth 2.1, no API key). Generating videos uses the account's plan credits.",
+  "url": "https://github.com/zebracatai/skills",
+  "readme": "https://www.zebracat.ai/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.zebracat.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
