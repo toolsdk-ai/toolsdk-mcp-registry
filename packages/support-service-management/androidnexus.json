@@ -13,9 +13,7 @@
       "url": "https://api.androidnexus.ai/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "androidnexus.fleet:read"
-        ]
+        "scopes": ["androidnexus.fleet:read"]
       }
     }
   ]

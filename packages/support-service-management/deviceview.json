@@ -13,9 +13,7 @@
       "url": "https://api.deviceview.ai/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "deviceview.fleet:read"
-        ]
+        "scopes": ["deviceview.fleet:read"]
       }
     }
   ]
