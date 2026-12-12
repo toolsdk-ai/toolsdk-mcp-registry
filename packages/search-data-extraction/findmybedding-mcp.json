@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FindMyBedding",
+  "packageName": "@toolsdk-remote/findmybedding-mcp",
+  "description": "Searches bedding on AliExpress by exact bed size, fabric and colour in any language, with prices in the delivery country's currency and labels for what a listing cannot prove (satin is not silk, a duvet cover set has no duvet inside), converts mattress sizes between countries with the fitted-sheet pocket depth, and returns FindMyBedding's guides. Read-only, no authentication.",
+  "url": "https://github.com/skazi1976/findmybedding",
+  "readme": "https://findmybedding.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://findmybedding.com/mcp"
+    }
+  ]
+}
