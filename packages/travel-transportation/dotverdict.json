@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "DOT Verdict",
+  "packageName": "@toolsdk-remote/dotverdict",
+  "description": "Read-only federal compliance checks for US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, DOL OSHA inspection citations, and USCG vessel records over Streamable HTTP with no API key required.",
+  "url": "https://github.com/StoicEnso/dotverdict-mcp",
+  "readme": "https://dotverdict.com/docs",
+  "runtime": "node",
+  "author": "Luli Labs Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dotverdict.com/mcp"
+    }
+  ]
+}
