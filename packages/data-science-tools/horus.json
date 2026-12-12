@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Horus",
+  "packageName": "@toolsdk-remote/horus",
+  "description": "Build, run and debug nf-core, Boltz-2 and other science workflows from a chat, on AWS, your Slurm cluster or your own machine, with a cost estimate before every launch.",
+  "url": "https://templecompute.com/mcp/",
+  "readme": "https://templecompute.com/mcp/",
+  "runtime": "python",
+  "logo": "https://templecompute.com/horus.png",
+  "author": "Temple Compute",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.os.templecompute.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
