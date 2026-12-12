@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Arcade.fun: Super Game Agent Studio",
+  "packageName": "@toolsdk-remote/arcade-fun",
+  "description": "Remote Streamable HTTP MCP server (arcade.fun/mcp, 32 live tools) for building, validating, remixing, and publishing HTML5/browser games — game starters, templates, handbooks, asset search, build checks, experience deployment, and game pull requests.",
+  "url": "https://github.com/FlicLabs/arcade-fun-mcp",
+  "readme": "https://arcade.fun",
+  "logo": "https://raw.githubusercontent.com/FlicLabs/arcade-fun-mcp/main/assets/icon.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "FlicLabs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arcade.fun/mcp"
+    }
+  ]
+}
