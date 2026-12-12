@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "FormGPT",
+  "packageName": "@toolsdk-remote/formgpt",
+  "description": "Hosted Google Forms server: create complete Google Forms (quizzes with answer keys, surveys, registration forms) from a prompt, add AI-written questions to an existing form, summarize a form and read responses to forms created through FormGPT. Sign in with Google. Free plan; paid Pro.",
+  "url": "https://github.com/ninecatlife/google-forms-mcp",
+  "readme": "https://github.com/ninecatlife/google-forms-mcp#readme",
+  "runtime": "python",
+  "logo": "https://formgpt.co/static/images/logo.png",
+  "author": "FormGPT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://formgpt.co/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
