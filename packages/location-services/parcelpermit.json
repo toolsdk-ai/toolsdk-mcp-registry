@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "ParcelPermit",
+  "packageName": "@toolsdk-remote/parcelpermit",
+  "description": "Read-only US municipal building permit lookups, contractor filing history, and zoning summaries across 20 major US metros over Streamable HTTP with no API key required.",
+  "url": "https://parcelpermit.com",
+  "readme": "https://parcelpermit.com/SKILL.md",
+  "runtime": "node",
+  "author": "Luli Labs Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://parcelpermit.com/mcp"
+    }
+  ]
+}
