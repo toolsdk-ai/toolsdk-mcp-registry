@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "AuroraOval",
+  "packageName": "@toolsdk-remote/auroraoval",
+  "description": "Read-only real-time Northern and Southern Lights viewing scores pairing 1-minute NOAA SOLAR1 and DSCOVR solar-wind Bz/Bt telemetry, Kp forecasts, and OVATION aurora oval data with hourly local cloud cover over Streamable HTTP with no API key required.",
+  "url": "https://github.com/StoicEnso/auroraoval-mcp",
+  "readme": "https://auroraoval.com/docs",
+  "runtime": "node",
+  "author": "Luli Labs Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://auroraoval.com/mcp"
+    }
+  ]
+}
