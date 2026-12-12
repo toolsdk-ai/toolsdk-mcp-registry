@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "TheBeanGeek",
+  "packageName": "@toolsdk-remote/thebeangeek-mcp",
+  "description": "Hosted MCP server for specialty coffee: search coffees and roasteries, get personalised picks, and log reviews and tasting notes.",
+  "readme": "https://www.thebeangeek.com/mcp/technical",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.thebeangeek.com/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "write"]
+      }
+    }
+  ]
+}
