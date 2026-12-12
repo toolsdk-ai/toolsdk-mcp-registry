@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Transita",
+  "packageName": "@transita/mcp-server",
+  "description": "Visa eligibility matching and immigration data for 16 countries: score a profile against visa routes, get full visa details, compare 2-3 visas, country overviews and programme status. Thin client over the public transita.app API, no key needed.",
+  "url": "https://github.com/snenenenenenene/transita-mcp-server",
+  "readme": "https://github.com/snenenenenenene/transita-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Okapi Works",
+  "env": {
+    "TRANSITA_API_URL": {
+      "description": "API base URL. Defaults to https://transita.app",
+      "required": false
+    }
+  }
+}
