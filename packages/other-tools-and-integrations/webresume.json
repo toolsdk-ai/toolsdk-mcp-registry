@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "WebResume",
+  "packageName": "@toolsdk-remote/webresume",
+  "description": "Resume builder and job tracker: write resumes and cover letters, publish an online CV and track job applications.",
+  "readme": "https://webresume.live/connect?ref=toolsdk",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.webresume.live/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
