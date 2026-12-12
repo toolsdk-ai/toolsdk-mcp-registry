@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Stadiq",
+  "packageName": "stadiq-mcp",
+  "description": "Road works, De Lijn transit disruptions, air quality and situational briefings for Flanders and Brussels, plus a GIPOD road-works history archive around Antwerp. Read-only tools; needs a free Stadiq developer API key.",
+  "url": "https://github.com/snenenenenenene/stadiq-mcp-server",
+  "readme": "https://stadiq.app/developers/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://stadiq.app/icon.png",
+  "author": "Okapi Works",
+  "env": {
+    "STADIQ_API_KEY": {
+      "description": "Stadiq API key (sq_live_...). Free developer key at https://stadiq.app/developers",
+      "required": true,
+      "secret": true
+    },
+    "STADIQ_BASE_URL": {
+      "description": "API host. Defaults to https://stadiq.app",
+      "required": false
+    }
+  }
+}
