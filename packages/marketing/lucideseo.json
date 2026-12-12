@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "LucideSEO",
+  "packageName": "@toolsdk-remote/lucideseo",
+  "description": "Find the Google searches and AI questions your buyers ask, get pages written in your voice, and track how often ChatGPT, Claude and Gemini mention you, from your AI agent.",
+  "url": "https://github.com/lucideseo/agent-plugin",
+  "readme": "https://lucideseo.com/docs/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "LucideSEO",
+  "logo": "https://lucideseo.com/brand/lucideseo-icon-square-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.lucideseo.com",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
