@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Zhiming (知命) — Chinese Metaphysics & Classical Texts MCP",
+  "packageName": "@toolsdk-remote/zhiming",
+  "description": "Hosted Streamable HTTP MCP server providing deterministic BaZi (Four Pillars & Luck Cycles), Liu Yao (Jing Fang Najia), Zi Wei Dou Shu, Qi Men Dun Jia charts, Chinese almanac dates, and hybrid retrieval over classical texts with book/chapter citations. Chart tools are free (100/day per key) and every new key includes 3 free classical text search trials.",
+  "url": "https://mcp.zhiming.life",
+  "readme": "https://mcp.zhiming.life/guide",
+  "logo": "https://zhiming.life/favicon.svg",
+  "runtime": "node",
+  "author": "Zhiming",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.zhiming.life/mcp",
+      "auth": {
+        "type": "bearer"
+      }
+    }
+  ]
+}
