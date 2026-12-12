@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "KovaTools Studio Finance & Compliance MCP",
+  "packageName": "@toolsdk-remote/kovatools-mcp-server",
+  "description": "12 deterministic finance, tax, e-invoicing, and regulatory compliance tools (11 keyless, zero data retention) over Streamable HTTP: EU VIES VAT, EN 16931 XML (XRechnung/Factur-X), Japan Reiwa 8 T-number, ECB FX, WCAG 2.2, NNN lease math, CBAM/EUDR, and 14 statutory advisory packs (US IRS 2026, EU AI Act 2026/1744, NIS2/DORA, HIPAA/GDPR DPA).",
+  "url": "https://github.com/hugo12358/kovatools-mcp-server",
+  "readme": "https://github.com/hugo12358/kovatools-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "hugo12358",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kovatoolsstudio.com/api/mcp"
+    }
+  ]
+}
