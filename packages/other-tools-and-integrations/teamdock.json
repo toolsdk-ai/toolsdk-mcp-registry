@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Teamdock",
+  "packageName": "@toolsdk-remote/teamdock",
+  "description": "Hosted MCP server for WooCommerce businesses: check whether a shop name is free, start a hosted WooCommerce shop with its back office (a Stripe checkout the person completes; 14 days free, then €49 a month excl. VAT), and list your Teamdock workspaces and how to add one. Sign in with an e-mail code or Google over OAuth; no API key.",
+  "url": "https://github.com/team-dock/mcp",
+  "readme": "https://github.com/team-dock/mcp#readme",
+  "runtime": "node",
+  "author": "Teamdock",
+  "logo": "https://teamdock.ai/web-app-manifest-512x512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://teamdock.ai/mcp",
+      "auth": { "type": "oauth2", "scopes": ["shops", "offline_access"] }
+    }
+  ]
+}
