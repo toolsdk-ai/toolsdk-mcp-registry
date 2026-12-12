@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Stlify AI — 3D Printing MCP",
+  "packageName": "@toolsdk-remote/stlify",
+  "description": "Turn one photo or text prompt into a watertight, 3D-printable STL, OBJ, or GLB model from Claude or ChatGPT, check build status, and search free STLs. Hosted remote MCP with OAuth 2.1 sign-in and price-first confirmation before spending credits.",
+  "url": "https://github.com/stlify/stlify-mcp",
+  "readme": "https://stlify.ai/3d-printing-mcp",
+  "logo": "https://stlify.ai/icon-512.png",
+  "runtime": "node",
+  "author": "Stlify AI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stlify.ai/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["account:read", "models:read", "models:create"]
+      }
+    }
+  ]
+}
