@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "AndroidNexus",
+  "packageName": "@toolsdk-remote/androidnexus",
+  "description": "Android Enterprise device management by DeviceNexus. Without sign-in: check product fit and device support. After OAuth sign-in: fleet overview, device search and detail, and policy changes the user reviews and confirms.",
+  "url": "https://github.com/devicenexus/androidnexus-ai-plugins",
+  "readme": "https://github.com/devicenexus/androidnexus-ai-plugins#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.androidnexus.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "androidnexus.fleet:read"
+        ]
+      }
+    }
+  ]
+}

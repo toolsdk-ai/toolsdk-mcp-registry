@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "DeviceView",
+  "packageName": "@toolsdk-remote/deviceview",
+  "description": "Remote view, control and unattended access for Linux (including Wayland), Windows, macOS and Android by DeviceNexus. Without sign-in: check device and OS support. After OAuth sign-in: fleet search, device status, live screen view and scripted changes the user confirms.",
+  "url": "https://github.com/devicenexus/deviceview-ai-plugins",
+  "readme": "https://github.com/devicenexus/deviceview-ai-plugins#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.deviceview.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "deviceview.fleet:read"
+        ]
+      }
+    }
+  ]
+}
