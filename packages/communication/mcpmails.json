@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "MCPMails: Physical USPS Mail & Agent Email",
+  "packageName": "@toolsdk-remote/mcpmails",
+  "description": "Send real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, and EDDM street drops) and manage custom-domain agent email fleets over Streamable HTTP MCP with zero-auth quotes/vouchers, Stripe Checkout, or HTTP x402 Base USDC settlement.",
+  "url": "https://github.com/FlicLabs/mcpmails-mcp",
+  "readme": "https://mcpmails.com/docs",
+  "logo": "https://mcpmails.com/favicon.svg",
+  "runtime": "node",
+  "author": "FlicLabs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcpmails.com/mcp"
+    }
+  ]
+}
