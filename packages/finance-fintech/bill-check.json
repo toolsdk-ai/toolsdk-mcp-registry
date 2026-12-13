@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Bill Check",
+  "packageName": "@toolsdk-remote/bill-check",
+  "description": "Free help with US medical bills: checks a bill against the insurance EOB and says what the user may owe or get back, looks up a hospital's financial assistance (charity care) program and income limits, and finds each state's official unclaimed money site. Hosted, no key, read only, nothing stored.",
+  "url": "https://github.com/rowhousesoftware/bill-check",
+  "readme": "https://github.com/rowhousesoftware/bill-check#readme",
+  "logo": "https://raw.githubusercontent.com/rowhousesoftware/bill-check/main/icon.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Rowhouse Software",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://billcheckhelp.com/mcp"
+    }
+  ]
+}
