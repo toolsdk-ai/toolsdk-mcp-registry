@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "myjoyu",
+  "packageName": "@toolsdk-remote/myjoyu",
+  "description": "Japanese adult video database (18+): performers, works, price history. Free remote MCP, no authentication; returns only our own aggregate statistics, no third-party titles, images or profiles.",
+  "readme": "https://github.com/hamaguti0000/myjoyu-mcp",
+  "runtime": "node",
+  "author": "myjoyu",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://myjoyu.com/mcp"
+    }
+  ]
+}
