@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Ink & Torch",
+  "packageName": "@toolsdk-remote/ink-and-torch",
+  "description": "Draws tabletop battle maps (dungeons, caves, taverns, forests and more) from a seed, with a numbered room key and a Universal VTT file with walls and doors for Foundry or Owlbear Rodeo. Maps are drawn by code, not an AI image model. Hosted, no key; four map types are free.",
+  "url": "https://github.com/rowhousesoftware/ink-and-torch",
+  "readme": "https://github.com/rowhousesoftware/ink-and-torch#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Rowhouse Software",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maps.rowhousesoftware.com/mcp"
+    }
+  ]
+}
