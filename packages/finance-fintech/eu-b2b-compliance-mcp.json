@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "EU/FR 2026 B2B Compliance & Factur-X EN 16931 MCP",
+  "packageName": "@toolsdk-remote/tech-bltech-eu-b2b-compliance-mcp",
+  "description": "Stateless zero-LLM European & French B2B compliance Remote MCP server with signed SHA-256 receipts: SIREN/SIRET, 31-country EU VAT, live EU Commission VIES Art. 138 consultation_number, live INSEE SIRENE, SEPA IBAN/BIC, Factur-X/UBL EN 16931 XML, and batch validation. Free Tier-0 sandbox (30 req/min, zero signup).",
+  "url": "https://github.com/usernamap/eu-b2b-compliance-mcp",
+  "readme": "https://github.com/usernamap/eu-b2b-compliance-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://compliance.bltech.tech/favicon.svg",
+  "author": "BLTECH (Lucas Blanchard — EI)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://compliance.bltech.tech/mcp"
+    }
+  ]
+}
