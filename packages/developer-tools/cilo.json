@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Cilo",
+  "packageName": "@toolsdk-remote/cilo",
+  "description": "Keyless hosted MCP server for Cilo, a free, MIT-licensed shadcn registry of 1,163 React blocks and components on Base UI. Lets a coding agent find items by what they do, read their source and get the shadcn CLI command that adds them. No key or account needed.",
+  "url": "https://github.com/htmlstreamofficial/cilo",
+  "readme": "https://cilo.sh/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Preline Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cilo.sh"
+    }
+  ]
+}
