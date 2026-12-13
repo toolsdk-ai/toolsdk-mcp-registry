@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "StrataFeed402",
+  "packageName": "@toolsdk-remote/stratafeed402",
+  "description": "Deterministic prediction-market execution telemetry and orderbook slippage forensics for Polymarket and Kalshi (monotonicity breaks, NegRisk outcome-sum deviations, VWAP impact curves, depth drain, and settlement-trap AST scans). Exposes a free public sample tool (get_public_sample_anomaly) without authentication, plus paid forensic tools via x402 USDC or Bearer credits.",
+  "url": "https://github.com/AhaWissenschaft/stratafeed402",
+  "readme": "https://github.com/AhaWissenschaft/stratafeed402#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "AhaWissenschaft",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stratafeed402.onrender.com/mcp"
+    }
+  ]
+}
