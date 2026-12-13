@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "JustRaised",
+  "packageName": "@toolsdk-remote/justraised",
+  "description": "Hosted Streamable HTTP MCP server for JustRaised. Query 4,500+ freshly funded startups, 1,310+ unannounced SEC EDGAR Form D quiet raises, 24 primary-source buying triggers, Client-VC warm-proof ICP matching, zero-credit department contact discovery, and fresh VC dry powder fund filings across 12 tools (1,000 free requests/month via OAuth 2.1).",
+  "url": "https://github.com/854Labs/justraised",
+  "readme": "https://justraisedfunding.com/developers",
+  "runtime": "node",
+  "logo": "https://justraisedfunding.com/apple-icon.png",
+  "author": "854 Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://justraisedfunding.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read"]
+      }
+    }
+  ]
+}
