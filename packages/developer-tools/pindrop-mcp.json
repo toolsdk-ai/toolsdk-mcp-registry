@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "PinDrop",
+  "packageName": "@toolsdk-remote/pindrop-mcp",
+  "description": "Visual website feedback MCP server for coding agents. Clients drop numbered pins (route, DOM selector, viewport, screenshot) on live or staging sites without signup, and Claude Code, Cursor, or Codex list, inspect, comment on, and resolve pins directly from the editor.",
+  "url": "https://github.com/Quirk2237/pindrop-mcp",
+  "readme": "https://www.pindrop.page/guide",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.pindrop.page/favicon.svg",
+  "author": "PinDrop",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pindrop.page",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
