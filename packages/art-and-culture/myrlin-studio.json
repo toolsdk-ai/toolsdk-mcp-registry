@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Myrlin Studio",
+  "packageName": "@toolsdk-remote/myrlin-studio",
+  "description": "Official hosted MCP server for Myrlin Studio (Myrlin Core 2.8). Build, edit, animate, and export 3D models for Minecraft, Hytale, and 3D printing with quote-first credit confirmation across 10 tools. Tool listing is public; execution uses OAuth 2.1 DCR or a Bearer API key.",
+  "readme": "https://forge.myrlin.io/docs/mcp",
+  "runtime": "node",
+  "author": "Myrlin Labs",
+  "logo": "https://forge.myrlin.io/home-studio/hat-mark.svg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.myrlin.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "forge"
+        ]
+      }
+    }
+  ]
+}
