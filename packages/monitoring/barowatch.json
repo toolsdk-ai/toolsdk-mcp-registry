@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "BaroWatch",
+  "packageName": "@toolsdk-remote/barowatch",
+  "description": "Read-only 96-hour barometric pressure-drop velocity radar for migraine weather risk windows, local US AQI and Canadian AQHI, fishing pressure bite forecasts, and calendar alert URLs over Streamable HTTP with no API key required.",
+  "url": "https://github.com/StoicEnso/barowatch-mcp",
+  "readme": "https://barowatch.com/docs",
+  "runtime": "node",
+  "author": "Luli Labs Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://barowatch.com/mcp"
+    }
+  ]
+}
