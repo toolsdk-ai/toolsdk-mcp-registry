@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Straitly MCP",
+  "packageName": "straitly-mcp",
+  "description": "Official MCP server for Straitly, one OpenAI-compatible API for 100+ models. Searches the live model catalog, shows maker list prices next to Straitly prices, compares 2 to 5 models, and runs chat completions. Catalog, price and compare tools work without a key; completions need STRAITLY_API_KEY.",
+  "url": "https://github.com/Straitly-ai/straitly-mcp",
+  "readme": "https://github.com/Straitly-ai/straitly-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "STRAITLY_API_KEY": {
+      "description": "Straitly API key, used only by the chat_completion tool.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
