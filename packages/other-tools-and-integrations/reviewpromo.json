@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "ReviewPromo: Referral Codes",
+  "packageName": "@toolsdk-remote/reviewpromo",
+  "description": "Free, read-only referral codes and links for brands such as ClassPass, Eight Sleep, Rakuten, Lovesac, Quince and Matic, with a plain answer on who the reward actually pays and the terms behind it. Tools: find_promo_code, list_offers, get_offer_details. No authentication.",
+  "readme": "https://www.reviewpromo.com/mcp/",
+  "runtime": "node",
+  "author": "ReviewPromo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.reviewpromo.com/mcp"
+    }
+  ]
+}
