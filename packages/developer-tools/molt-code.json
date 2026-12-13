@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Molt Code",
+  "packageName": "@toolsdk-remote/molt-code",
+  "description": "Official hosted server for Molt Code. Gives Claude, ChatGPT, Codex and Claude Code your projects on your own Mac and Linux computers running the Molt app, without setting up a tunnel: list projects, read, search and edit files, show git status, diffs and logs, commit, and run shell commands that each wait for approval on that computer. Sign in with OAuth, then pick one workspace, which of your computers the client may reach and an access level (read, edit or run).",
+  "readme": "https://moltcode.com/docs/connect-claude-chatgpt/",
+  "runtime": "node",
+  "author": "Molt Code",
+  "logo": "https://moltcode.com/apple-touch-icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://platform.moltcode.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["molt:read", "molt:edit", "molt:run"]
+      }
+    }
+  ]
+}
