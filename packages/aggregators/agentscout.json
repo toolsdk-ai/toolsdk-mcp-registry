@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AgentScout",
+  "packageName": "@toolsdk-remote/agentscout",
+  "description": "Free, read-only search over 6,300+ AI agent tools and 3,200+ MCP servers. No sign-up.",
+  "readme": "https://github.com/Clampdown-web/agentscout-mcp#readme",
+  "url": "https://github.com/Clampdown-web/agentscout-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "AgentScout",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.agentscouthq.com/mcp"
+    }
+  ]
+}
