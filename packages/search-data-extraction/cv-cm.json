@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "cv.cm",
+  "packageName": "@toolsdk-remote/cv-cm",
+  "description": "Official cv.cm server: search cv.cm's free browser tools, personality tests, tutorials and reference pages, read its sourced rankings and public datasets, and send a request for a missing tool. No API key.",
+  "readme": "https://cv.cm/en/api/",
+  "runtime": "node",
+  "logo": "https://cv.cm/favicon-512.png",
+  "author": "cv.cm",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cv.cm/mcp"
+    }
+  ]
+}
