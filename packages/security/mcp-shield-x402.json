@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "MCP Shield x402",
+  "packageName": "@toolsdk-remote/mcp-shield-x402",
+  "description": "Pre-connect security scanner for remote Streamable HTTP MCP servers: detects tool-poisoning directives, zero-width Unicode smuggling, SSRF exposure, and missing safety annotations across 12 deterministic checks. Hosted MCP with free quick scan and x402 Base USDC deep audit.",
+  "url": "https://github.com/gewenbo01-debug/mcp-shield-x402",
+  "readme": "https://mcp-shield.psyverse.fun/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://mcp-shield.psyverse.fun/icon.svg",
+  "author": "Gewenbo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-shield.psyverse.fun/mcp"
+    }
+  ]
+}

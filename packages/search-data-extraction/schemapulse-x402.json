@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "SchemaPulse x402",
+  "packageName": "@toolsdk-remote/schemapulse-x402",
+  "description": "SSRF-safe deterministic web-to-JSON extractor, HTML table parser, JSON-LD/@graph normalizer, and Node/Python scraper codegen that cuts raw HTML LLM token bloat up to 97%. Hosted Streamable HTTP MCP with free inspection tools and x402 Base USDC API routes.",
+  "url": "https://github.com/gewenbo01-debug/schemapulse-x402",
+  "readme": "https://schemapulse.psyverse.fun/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://schemapulse.psyverse.fun/icon.svg",
+  "author": "Gewenbo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://schemapulse.psyverse.fun/mcp"
+    }
+  ]
+}

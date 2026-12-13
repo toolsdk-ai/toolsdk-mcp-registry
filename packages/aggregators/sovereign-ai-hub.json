@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Sovereign AI Builder Hub",
+  "packageName": "@toolsdk-remote/sovereign-ai-hub",
+  "description": "30-tool AI builder diagnostic hub (fee leakage calculator, 1-click Cursor/Claude MCP config generator, ROI estimator) plus x402 Base USDC endpoints and zero-dependency Node/Python source kits. Streamable HTTP MCP with readOnlyHint annotations; no API key required for free inspection.",
+  "url": "https://github.com/gewenbo01-debug/sovereign-ai-hub",
+  "readme": "https://sovereign-ai.psyverse.fun/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://sovereign-ai.psyverse.fun/icon.svg",
+  "author": "Gewenbo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sovereign-ai.psyverse.fun/mcp"
+    }
+  ]
+}

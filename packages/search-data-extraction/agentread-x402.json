@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "AgentRead x402",
+  "packageName": "@toolsdk-remote/agentread-x402",
+  "description": "SSRF-safe URL-to-Markdown extraction and full-site DNS/SPF/DMARC/TLS/llms.txt/tech-stack audits for AI agents. Hosted Streamable HTTP MCP with free DNS and AI-readiness probes plus x402 Base USDC pay-per-call routes.",
+  "url": "https://github.com/gewenbo01-debug/agentread-x402",
+  "readme": "https://agentread.psyverse.fun/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://agentread.psyverse.fun/icon.svg",
+  "author": "Gewenbo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentread.psyverse.fun/mcp"
+    }
+  ]
+}
