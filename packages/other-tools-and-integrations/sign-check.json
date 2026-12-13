@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SignCheck",
+  "packageName": "@toolsdk-remote/io-github-evios-sign-check",
+  "description": "12-point agreement risk checker and modular SaaS, NDA, freelance, and SOW contract builder. Exposes 4 tools (check_agreement_risks, draft_modular_agreement, list_reviews, list_drafts). Open discovery (initialize and tools/list); scoped Bearer API key (https://signcheck.evios.app/auth.md) for metered tools.",
+  "url": "https://github.com/evios/evios-mcp-servers/tree/main/servers/sign-check",
+  "readme": "https://signcheck.evios.app/SKILL.md",
+  "logo": "https://signcheck.evios.app/icons/icon-512.png",
+  "runtime": "node",
+  "author": "Evios Apps",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://signcheck.evios.app/mcp"
+    }
+  ]
+}

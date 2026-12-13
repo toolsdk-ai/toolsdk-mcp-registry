@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "PDFtoJSON",
+  "packageName": "@toolsdk-remote/io-github-evios-pdf-to-json",
+  "description": "Schema-validated bank statement and invoice PDF extraction to verified JSON and CSV. Exposes 3 tools (extract_document_json, list_extractions, list_schemas). Open discovery (initialize and tools/list); scoped Bearer API key (https://pdftojson.evios.app/auth.md) for metered tools.",
+  "url": "https://github.com/evios/evios-mcp-servers/tree/main/servers/pdf-to-json",
+  "readme": "https://pdftojson.evios.app/SKILL.md",
+  "logo": "https://pdftojson.evios.app/icons/icon-512.png",
+  "runtime": "node",
+  "author": "Evios Apps",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pdftojson.evios.app/mcp"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CiteCheck",
+  "packageName": "@toolsdk-remote/io-github-evios-cite-check",
+  "description": "Deterministic citation verifier across OpenAlex, Crossref, arXiv, and PubMed + BibTeX fix. Exposes 2 tools (verify_citations, export_fixed_bibtex). Open discovery (initialize and tools/list); scoped Bearer API key (https://citecheck.evios.app/auth.md) for metered tools.",
+  "url": "https://github.com/evios/evios-mcp-servers/tree/main/servers/cite-check",
+  "readme": "https://citecheck.evios.app/SKILL.md",
+  "logo": "https://citecheck.evios.app/icons/icon-512.png",
+  "runtime": "node",
+  "author": "Evios Apps",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://citecheck.evios.app/mcp"
+    }
+  ]
+}
