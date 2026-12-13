@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "myhot",
+  "packageName": "@toolsdk-remote/myhot",
+  "description": "AIDriveLab's hosted AI news MCP: free, zero-auth, zero-config, MIT license. 8 read-only tools (myhot_get_latest, myhot_search, myhot_get_hot_topics, myhot_get_story, myhot_get_daily, myhot_get_weekly, myhot_get_monthly, myhot_get_pictures) streaming current AI industry news via Streamable HTTP.",
+  "url": "https://github.com/aidrivelab/ai-news-mcp",
+  "license": "mit",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ainews.pcfox.cn/api/mcp"
+    }
+  ]
+}
