@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "TestedPromos: Verified Promo Codes",
+  "packageName": "@toolsdk-remote/testedpromos",
+  "description": "Free, read-only promo codes and referral links for brands such as Quince, ClassPass, Eight Sleep, Rakuten and Lovesac. Each fact (code, new-customer offer, minimum spend, stacking, payout timing) is checked daily against the brand's own site and returned with its source URL. Tools: find_promo_code, list_offers, get_offer_details. No authentication.",
+  "readme": "https://testedpromos.com/mcp/",
+  "logo": "https://testedpromos.com/icon-512.png",
+  "runtime": "node",
+  "author": "TestedPromos",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://testedpromos.com/mcp"
+    }
+  ]
+}
