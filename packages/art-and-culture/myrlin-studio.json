@@ -14,9 +14,7 @@
       "url": "https://api.myrlin.io/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "forge"
-        ]
+        "scopes": ["forge"]
       }
     }
   ]
