@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LotsStore",
+  "packageName": "@toolsdk-remote/lotsstore",
+  "description": "Your online store: products, stock, orders, customers and payments into your own account. Discounts, refunds, domains and sales reports. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-store",
+  "readme": "https://lotsstore.app/mcp",
+  "logo": "https://lotsstore.app/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lotsstore.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write", "mcp:send", "mcp:delete", "offline_access"]
+      }
+    }
+  ]
+}

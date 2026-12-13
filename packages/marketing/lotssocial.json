@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LotsSocial",
+  "packageName": "@toolsdk-remote/lotssocial",
+  "description": "Schedule, publish and track social posts on 11 networks from any AI agent, with a full dashboard. Connect accounts, check each post against the network's rules before it goes out, manage media and read analytics. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-social",
+  "readme": "https://lots.social/mcp",
+  "logo": "https://lots.social/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lots.social/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write", "mcp:send", "mcp:delete", "offline_access"]
+      }
+    }
+  ]
+}

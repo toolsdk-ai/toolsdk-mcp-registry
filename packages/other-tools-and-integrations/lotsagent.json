@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LotsAgent",
+  "packageName": "@toolsdk-remote/lotsagent",
+  "description": "Put a real AI agent to work today, built from your knowledge, your skills and your tools. Create, test and publish agents and manage their knowledge, skills, workspaces and team. Hosted MCP with OAuth sign-in; a LotsAgent account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-agent",
+  "readme": "https://lotsagent.com/mcp",
+  "logo": "https://lotsagent.com/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lotsagent.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write", "mcp:send", "mcp:delete", "offline_access"]
+      }
+    }
+  ]
+}

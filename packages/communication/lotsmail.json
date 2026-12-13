@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LotsMail",
+  "packageName": "@toolsdk-remote/lotsmail",
+  "description": "Business email on your own domain that your AI agent can read, search and draft in. Mailboxes, team access, search, drafts for review and sending with the owner's approval. Hosted MCP with OAuth sign-in; a Lots account is required.",
+  "url": "https://github.com/lotstech/plugins/tree/main/plugins/lots-mail",
+  "readme": "https://lotsmail.to/mcp",
+  "logo": "https://lotsmail.to/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "LotsTech",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lotsmail.to/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write", "mcp:send", "mcp:delete", "offline_access"]
+      }
+    }
+  ]
+}
