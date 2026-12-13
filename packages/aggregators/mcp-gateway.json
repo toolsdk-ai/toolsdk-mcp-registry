@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "MCPGateway",
+  "packageName": "@toolsdk-remote/io-github-evios-mcp-gateway",
+  "description": "Multi-server MCP edge proxy with Read-Only Guardrails, PII redaction, and audit logs. Exposes 2 tools (inspect_mcp_server, list_gateways). Open discovery (initialize and tools/list); scoped Bearer API key (https://mcpgateway.evios.app/auth.md) for metered tools.",
+  "url": "https://github.com/evios/evios-mcp-servers/tree/main/servers/mcp-gateway",
+  "readme": "https://mcpgateway.evios.app/SKILL.md",
+  "logo": "https://mcpgateway.evios.app/icons/icon-512.png",
+  "runtime": "node",
+  "author": "Evios Apps",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcpgateway.evios.app/mcp"
+    }
+  ]
+}

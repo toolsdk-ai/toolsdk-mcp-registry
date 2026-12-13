@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AgentInbox",
+  "packageName": "@toolsdk-remote/io-github-evios-agent-inbox",
+  "description": "Disposable email inboxes and webhook catchers with server-side /wait OTP extraction. Exposes 6 tools (create_inbox, list_inboxes, wait_for_email, wait_for_webhook, get_latest_otp, list_webhook_events). Open discovery (initialize and tools/list); scoped Bearer API key (https://agentinbox.evios.app/auth.md) for metered tools.",
+  "url": "https://github.com/evios/evios-mcp-servers/tree/main/servers/agent-inbox",
+  "readme": "https://agentinbox.evios.app/SKILL.md",
+  "logo": "https://agentinbox.evios.app/icons/icon-512.png",
+  "runtime": "node",
+  "author": "Evios Apps",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentinbox.evios.app/mcp"
+    }
+  ]
+}
