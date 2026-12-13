@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Music Tutor",
+  "packageName": "@toolsdk-remote/music-tutor",
+  "description": "Free hosted remote MCP server for interactive Verovio sheet music notation, piano and guitar audio playback, chord and scale diagrams, classical harmony examples, graded sight-reading, part-writing checks, and ear-training quizzes. No account or API key required.",
+  "url": "https://musictutor.app",
+  "readme": "https://musictutor.app/docs",
+  "runtime": "node",
+  "author": "Music Tutor",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://musictutor.app/mcp"
+    }
+  ]
+}
