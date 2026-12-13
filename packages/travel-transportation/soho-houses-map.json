@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Soho Houses Map",
+  "packageName": "@toolsdk-remote/soho-houses-map",
+  "description": "Searches all 58 Soho House clubs worldwide: locations, bedroom access rules, membership prices, the closest hotels to each House and multi-city trip plans. Free and read-only, no authentication.",
+  "url": "https://github.com/founden-bot/soho-houses-locations",
+  "readme": "https://github.com/founden-bot/soho-houses-locations#readme",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sohomap.cc/api/mcp"
+    }
+  ]
+}
