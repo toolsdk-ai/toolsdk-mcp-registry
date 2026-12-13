@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Rush",
+  "packageName": "@toolsdk-remote/rush",
+  "description": "Official hosted MCP server for Rush. An agent hands Rush a task, which runs in its own cloud sandbox and returns a pull request, a report or files, with a record of every step.",
+  "url": "https://github.com/phnx-labs/rush-mcp",
+  "readme": "https://getrush.ai/docs/concepts/mcp-server/",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.phoenix.so/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
