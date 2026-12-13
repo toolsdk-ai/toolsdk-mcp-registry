@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "BabyShowerDress Storefront MCP",
+  "packageName": "@toolsdk-remote/babyshowerdress-storefront-mcp",
+  "description": "Public zero-auth Streamable HTTP Shopify UCP MCP server for searching 210+ maternity and baby shower dresses, verifying real-time prices and sizes (S-XL), querying store shipping and refund policies, and managing carts.",
+  "url": "https://babyshowerdress.com/.well-known/mcp/server-card.json",
+  "readme": "https://babyshowerdress.com/llms.txt",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "BabyShowerDress",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://babyshowerdress.com/api/ucp/mcp"
+    }
+  ]
+}
