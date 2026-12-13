@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Tetri",
+  "packageName": "@toolsdk-remote/tetri",
+  "description": "Personal and household finance across currencies via 20 MCP tools: check balances and net worth in one base currency, search or log transactions, review category budgets and recurring schedules, run 24-month cash-flow forecasts, and inspect tax profiles. Hosted remote MCP with OAuth 2.1 sign-in; requires a Tetri Pro account (14-day free trial, no card needed).",
+  "url": "https://github.com/tetri-app/agent-plugin",
+  "readme": "https://tetri.app/docs/guides/api-mcp",
+  "logo": "https://tetri.app/logo-512.png",
+  "runtime": "node",
+  "author": "Tetri",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.tetri.app/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
