@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "The SEO Agent",
+  "packageName": "@toolsdk-remote/the-seo-agent",
+  "description": "Remote OAuth 2.1 SEO and AEO MCP server with 23 read and write tools (0 delete tools) for Google Search Console quick wins, technical SEO and AI visibility audits, real-volume keyword research, brand-aligned article briefs, workspace drafts, and confirmed CMS publishing to WordPress, Webflow, Shopify, Ghost, Wix, or custom webhooks. Requires a paid The SEO Agent account (starts at US$1 for a 3-day trial, then US$99/month per site).",
+  "url": "https://github.com/jeremy665/theseoagent-mcp",
+  "readme": "https://www.theseoagent.ai/connect/mcp",
+  "logo": "https://pub-7b7e113230d048bdbf14e823d5e6437b.r2.dev/connector-store-assets/b3357fe0-1d05-42f8-8203-0c00bf1d7129.png",
+  "runtime": "node",
+  "author": "The SEO Agent",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.theseoagent.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["seo:read", "seo:write"]
+      }
+    }
+  ]
+}
