@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "PodLink",
+  "packageName": "@toolsdk-remote/podlink",
+  "description": "Read-only access to your own podcast's data in PodLink: show overview and downloads, top listening apps, recent episodes with per-episode downloads, transcripts and timestamped moments, account status and setup gaps. 15 tools. OAuth 2.1; requires a free PodLink account with your RSS feed connected.",
+  "readme": "https://podlink.ai/features/mcp/setup",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.podlink.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
