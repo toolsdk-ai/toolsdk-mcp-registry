@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Quarry — Fiction Writing & Worldbuilding",
+  "packageName": "@toolsdk-remote/quarry",
+  "description": "Review saved manuscripts and research, create and link worldbuilding entries, and build branching interactive stories in Quarry. Sign in with Story Shack OAuth. Writes require Quarry Premium.",
+  "readme": "https://thestoryshack.com/writer-mcp/",
+  "url": "https://thestoryshack.com/writer-mcp/",
+  "runtime": "node",
+  "author": "The Story Shack",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.quarry.thestoryshack.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["email"]
+      }
+    }
+  ]
+}
