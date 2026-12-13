@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Property How Much",
+  "packageName": "@toolsdk-remote/property-how-much",
+  "description": "Sale prices of Singapore private condos and executive condos, from URA records. Five read-only tools: search condos, stations and places; get one condo's or place's prices; compare two condos or places; analyze resale profit and loss and rankings; and history of one unit's sales (Premium plan). Hosted MCP with OAuth sign-in and no API key; a free account gets 12 answers with data, then a paid plan.",
+  "url": "https://github.com/how-much-issit/property-how-much-mcp",
+  "readme": "https://www.propertyhowmuch.sg/mcp",
+  "logo": "https://www.propertyhowmuch.sg/icon-512.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Property How Much",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.propertyhowmuch.sg/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
