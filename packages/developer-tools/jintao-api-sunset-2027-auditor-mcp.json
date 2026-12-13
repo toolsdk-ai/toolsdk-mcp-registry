@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "2027 AI API & SaaS Sunset Auditor MCP",
+  "packageName": "@toolsdk-remote/jintao-api-sunset-2027-auditor",
+  "description": "Audit n8n workflows, codebases, and model lists against 201 verified 2027 API deprecation and billing cutoff rules across 27 providers (OpenAI gpt-4o/tts-1/whisper-1, Meta Graph API v21.0, Anthropic, Google Workspace MCP, Stripe, Shopify). Hosted Streamable HTTP MCP on Apify Standby.",
+  "url": "https://github.com/jintao818/n8n-2027-api-sunset-auditor",
+  "readme": "https://github.com/jintao818/n8n-2027-api-sunset-auditor#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Jintao Zhang",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jintao--api-sunset-2027-auditor-mcp.apify.actor/mcp"
+    }
+  ]
+}

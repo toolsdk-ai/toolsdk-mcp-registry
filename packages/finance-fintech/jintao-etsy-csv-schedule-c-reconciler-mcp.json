@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Etsy CSV & IRS Schedule C Reconciler MCP",
+  "packageName": "@toolsdk-remote/jintao-etsy-csv-schedule-c-reconciler",
+  "description": "Reconcile Etsy Monthly Statement CSVs up to 2,500 rows, deduplicate overlapping exports, isolate pass-through Marketplace Facilitator sales tax, audit 12%/15% Offsite Ads underwater SKUs, and export CWE-1236-safe QuickBooks, Xero, Wave, and IRS Schedule C CSVs. Hosted Streamable HTTP MCP on Apify Standby.",
+  "url": "https://github.com/jintao818/etsy-schedule-c-2026-reconciler-kit",
+  "readme": "https://github.com/jintao818/etsy-schedule-c-2026-reconciler-kit#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Jintao Zhang",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jintao--etsy-csv-schedule-c-reconciler-mcp.apify.actor/mcp"
+    }
+  ]
+}
