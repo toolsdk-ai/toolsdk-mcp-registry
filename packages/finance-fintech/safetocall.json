@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SafeToCall",
+  "packageName": "@toolsdk-remote/safetocall",
+  "description": "Token and contract risk check before an AI agent swaps, approves or deposits on EVM chains (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC): honeypot/sell simulation, owner powers, recent proxy upgrade, queued timelock change. One read-only tool, check_contract_before_send(chain_id, address); never signs or sends. Free hosted endpoint, no account (rate-limited per IP). Never says 'safe'; every answer lists not_checked[].",
+  "url": "https://github.com/AvrahamAdvisory/safetocall-mcp",
+  "readme": "https://github.com/AvrahamAdvisory/safetocall-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "AvrahamAdvisory",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://safetocall.xyz/mcp"
+    }
+  ]
+}
