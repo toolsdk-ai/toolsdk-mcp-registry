@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Remote TinyFish MCP",
+  "packageName": "@toolsdk-remote/tinyfish",
+  "description": "Web search, page fetch and a web agent from TinyFish. search returns ranked results with title, URL and snippet; fetch_content reads up to 10 URLs as Markdown, HTML or JSON, with JavaScript-rendered pages; run_web_automation carries out a goal on a website in a real browser. Also exposes research reports, datasets, page monitors and browser sessions in a TinyFish account.",
+  "readme": "https://docs.tinyfish.ai/mcp-integration",
+  "url": "https://github.com/tinyfish-io/tinyfish-mcp-server",
+  "runtime": "node",
+  "logo": "https://www.tinyfish.ai/favicon-for-app/apple-icon.png",
+  "author": "TinyFish",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agent.tinyfish.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
