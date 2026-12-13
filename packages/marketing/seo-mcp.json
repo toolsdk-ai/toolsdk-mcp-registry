@@ -1,0 +1,47 @@
+{
+  "type": "mcp-server",
+  "name": "SEO MCP",
+  "packageName": "@cancelyoursaas/seo-mcp",
+  "description": "SEO and AI-search ranking server: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity. Runs locally with your own keys.",
+  "url": "https://github.com/CancelYourSaas/seo-mcp",
+  "readme": "https://github.com/CancelYourSaas/seo-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CancelYourSaas",
+  "env": {
+    "GOOGLE_CLIENT_ID": {
+      "description": "Google OAuth client ID (Desktop app) for the Search Console and GA4 tools.",
+      "required": false
+    },
+    "GOOGLE_CLIENT_SECRET": {
+      "description": "Google OAuth client secret for the Search Console and GA4 tools.",
+      "required": false,
+      "secret": true
+    },
+    "GOOGLE_REFRESH_TOKEN": {
+      "description": "Google OAuth refresh token for the Search Console and GA4 tools.",
+      "required": false,
+      "secret": true
+    },
+    "BING_API_KEY": {
+      "description": "Bing Webmaster Tools API key.",
+      "required": false,
+      "secret": true
+    },
+    "INDEXNOW_KEY": {
+      "description": "IndexNow key for URL submission.",
+      "required": false,
+      "secret": true
+    },
+    "GOOGLE_API_KEY": {
+      "description": "Google API key for PageSpeed Insights, used once the shared quota runs out.",
+      "required": false,
+      "secret": true
+    },
+    "ANTHROPIC_API_KEY": {
+      "description": "Anthropic API key. Needed only for ai_visibility_check and written action plans.",
+      "required": false,
+      "secret": true
+    }
+  }
+}

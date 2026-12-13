@@ -1,0 +1,27 @@
+{
+  "type": "mcp-server",
+  "name": "CancelYourSaas X MCP",
+  "packageName": "@cancelyoursaas/x-mcp",
+  "description": "Run your X (Twitter) account from your agent: find top posts and reply chances, draft, schedule and post, with your approval before anything goes out. Works through a small Chrome extension in your own logged-in browser, no paid X API.",
+  "url": "https://github.com/CancelYourSaas/x-mcp",
+  "readme": "https://github.com/CancelYourSaas/x-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CancelYourSaas",
+  "env": {
+    "XGORITHM_EMAIL": {
+      "description": "Login email for the xgorithm dashboard API, used for scheduling, drafts and settings.",
+      "required": false
+    },
+    "XGORITHM_PASSWORD": {
+      "description": "Login password for the xgorithm dashboard API.",
+      "required": false,
+      "secret": true
+    },
+    "XGORITHM_URL": {
+      "description": "URL of the xgorithm dashboard API.",
+      "required": false,
+      "default": "http://127.0.0.1:3920"
+    }
+  }
+}

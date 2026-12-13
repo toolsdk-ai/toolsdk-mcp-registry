@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Slidecut MCP",
+  "packageName": "@cancelyoursaas/slidecut-mcp",
+  "description": "Make TikTok and Instagram photo slideshows: the agent writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slide (optionally an MP4). Python server started through an npm wrapper; needs uv installed.",
+  "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+  "readme": "https://github.com/CancelYourSaas/slidecut-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CancelYourSaas",
+  "env": {
+    "UNSPLASH_ACCESS_KEY": {
+      "description": "Unsplash access key. Needed only for the find_photos tool and unsplash: photo references.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
