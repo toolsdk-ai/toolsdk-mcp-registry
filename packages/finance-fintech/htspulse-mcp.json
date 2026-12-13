@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "HTSPulse",
+  "packageName": "@toolsdk-remote/htspulse-mcp",
+  "description": "Live 10-digit US Harmonized Tariff Schedule (HTSUS) classification and stacked duty calculation MCP server grounded in official USITC schedules and CBP CROSS binding rulings (Section 301, Section 232, IEEPA, USMCA, MPF). 20 free anonymous calls/day over Streamable HTTP.",
+  "url": "https://htspulse.com",
+  "readme": "https://htspulse.com/llms.txt",
+  "runtime": "node",
+  "license": "proprietary",
+  "logo": "https://htspulse.com/icon-512.png",
+  "author": "HTSPulse",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://htspulse.com/mcp"
+    }
+  ]
+}
