@@ -691,7 +691,11 @@
       "@toolsdk-remote/viasocket",
       "@toolsdk-remote/dash-mcp",
       "@toolsdk-remote/odile-gate",
-      "@toolsdk-remote/stormproof"
+      "@toolsdk-remote/stormproof",
+      "@toolsdk-remote/agentscout",
+      "@toolsdk-remote/io-github-evios-mcp-gateway",
+      "@toolsdk-remote/sovereign-ai-hub",
+      "straitly-mcp"
     ]
   },
   "art-and-culture": {
@@ -891,7 +895,17 @@
       "@toolsdk-remote/mint-modeler",
       "@toolsdk-remote/taros-tarot-card-data",
       "@toolsdk-remote/wunderlust",
-      "mesh-print-check-mcp"
+      "mesh-print-check-mcp",
+      "@toolsdk-remote/askingfate",
+      "@toolsdk-remote/cardmove-bazi-mcp",
+      "@toolsdk-remote/com-martllm-mcp",
+      "@toolsdk-remote/genmagic-mcp",
+      "@toolsdk-remote/listenbox",
+      "@toolsdk-remote/music-tutor",
+      "@toolsdk-remote/stlify",
+      "@toolsdk-remote/videopromptmaker",
+      "muart-api-mcp",
+      "pinin-mcp"
     ]
   },
   "browser-automation": {
@@ -1258,7 +1272,8 @@
       "@toolsdk-remote/embarko",
       "@toolsdk-remote/infrarabbit",
       "@toolsdk-remote/noderings",
-      "@toolsdk-remote/pfs-free-domains-mcp"
+      "@toolsdk-remote/pfs-free-domains-mcp",
+      "@toolsdk-remote/floo"
     ]
   },
   "code-execution": {
@@ -1415,7 +1430,8 @@
       "@toolsdk-remote/battle-training",
       "@toolsdk-remote/playbook-mcp",
       "gemini-local-master-hub",
-      "millennialdreamer/millen-cheaplane"
+      "millennialdreamer/millen-cheaplane",
+      "@toolsdk-remote/rush"
     ]
   },
   "command-line": {
@@ -1838,7 +1854,15 @@
       "@tiktokapi/mcp-server",
       "@toolsdk-remote/fone-me",
       "@toolsdk-remote/odile-direct",
-      "@toolsdk-remote/sendforme"
+      "@toolsdk-remote/sendforme",
+      "@cancelyoursaas/x-mcp",
+      "@toolsdk-remote/copperdispatch",
+      "@toolsdk-remote/followop",
+      "@toolsdk-remote/lotsmail",
+      "@toolsdk-remote/mcpmails",
+      "@toolsdk-remote/oyeh",
+      "@toolsdk-remote/prosode",
+      "agentschat-mcp"
     ]
   },
   "customer-data-platforms": {
@@ -1882,7 +1906,8 @@
       "@toolsdk-remote/com-workspace369-mcp",
       "@toolsdk-remote/domain-contact-tech-enricher",
       "@toolsdk-remote/neurlead-crm-mcp",
-      "@toolsdk-remote/supacrm"
+      "@toolsdk-remote/supacrm",
+      "@toolsdk-remote/lotscrm"
     ]
   },
   "databases": {
@@ -2115,7 +2140,8 @@
       "@toolsdk-remote/hutchdb",
       "@toolsdk-remote/busabase",
       "@mcpolyglot/cli",
-      "@bytebase/bytebase-mcp"
+      "@bytebase/bytebase-mcp",
+      "@toolsdk-remote/myjoyu"
     ]
   },
   "data-platforms": {
@@ -2225,7 +2251,10 @@
       "@rightmark/local-custody-mcp",
       "@toolsdk-remote/eu-bess-grid-mcp",
       "@toolsdk-remote/rightmark",
-      "@toolsdk-remote/edmedprices"
+      "@toolsdk-remote/edmedprices",
+      "@toolsdk-remote/a7s",
+      "@toolsdk-remote/com-callagentbench-mcp",
+      "@toolsdk-remote/io-getpept-clinics"
     ]
   },
   "developer-tools": {
@@ -2712,7 +2741,14 @@
       "@toolsdk-remote/iron-router-clearing",
       "@toolsdk-remote/repoforai-mcp",
       "@toolsdk-remote/reui",
-      "@toolsdk-remote/structmint-automation-kit"
+      "@toolsdk-remote/structmint-automation-kit",
+      "@cancelyoursaas/ai-detector",
+      "@toolsdk-remote/cilo",
+      "@toolsdk-remote/io-github-evios-agent-inbox",
+      "@toolsdk-remote/jintao-api-sunset-2027-auditor",
+      "@toolsdk-remote/molt-code",
+      "@toolsdk-remote/pindrop-mcp",
+      "free-llm-api-hub-mcp"
     ]
   },
   "data-science-tools": {
@@ -2823,7 +2859,9 @@
       "@toolsdk-remote/fittest",
       "@toolsdk-remote/folklore-mcp",
       "@toolsdk-remote/ab-test-sample-size-calculator-mcp",
-      "@toolsdk-remote/rxatlas"
+      "@toolsdk-remote/rxatlas",
+      "@toolsdk-remote/horus",
+      "@toolsdk-remote/io-github-evios-cite-check"
     ]
   },
   "embedded-system": {
@@ -3486,7 +3524,34 @@
       "@toolsdk-remote/nyria",
       "@toolsdk-remote/sovereign-tariff-fleet",
       "@toolsdk-remote/tradermarketcap",
-      "clerkfield-mcp"
+      "clerkfield-mcp",
+      "@toolsdk-remote/awardclaw-points-data",
+      "@toolsdk-remote/bill-check",
+      "@toolsdk-remote/black-flag-alert",
+      "@toolsdk-remote/buhalteris-ai",
+      "@toolsdk-remote/chainpulse-x402",
+      "@toolsdk-remote/getbeel",
+      "@toolsdk-remote/holosol-ftl-composer",
+      "@toolsdk-remote/holosol-superrpc",
+      "@toolsdk-remote/htspulse-mcp",
+      "@toolsdk-remote/io-github-evios-pdf-to-json",
+      "@toolsdk-remote/jintao-etsy-csv-schedule-c-reconciler",
+      "@toolsdk-remote/jintao-stripe-shopify-1099k-reconciler",
+      "@toolsdk-remote/jintao-us-saas-sales-tax-nexus",
+      "@toolsdk-remote/justraised",
+      "@toolsdk-remote/kovatools-mcp-server",
+      "@toolsdk-remote/ledgorithm",
+      "@toolsdk-remote/lotsinvoice",
+      "@toolsdk-remote/lotsstore",
+      "@toolsdk-remote/property-how-much",
+      "@toolsdk-remote/quantus-cloud",
+      "@toolsdk-remote/safetocall",
+      "@toolsdk-remote/stratafeed402",
+      "@toolsdk-remote/tech-bltech-eu-b2b-compliance-mcp",
+      "@toolsdk-remote/tetri",
+      "facturflow-einvoice",
+      "sepa-validator-mcp",
+      "xrechnung-validator-mcp"
     ]
   },
   "gaming": {
@@ -3557,7 +3622,11 @@
       "@2sheep/mcp",
       "@toolsdk-remote/ottersplay",
       "@toolsdk-remote/pixelartvfx",
-      "bowerbird"
+      "bowerbird",
+      "@toolsdk-remote/arcade-fun",
+      "@toolsdk-remote/blazium-games",
+      "@toolsdk-remote/blazium-games-player",
+      "@toolsdk-remote/ink-and-torch"
     ]
   },
   "knowledge-memory": {
@@ -3833,7 +3902,14 @@
       "@toolsdk-remote/rytify",
       "coldmemory",
       "@toolsdk-remote/com-devplan-devplan",
-      "quotemem"
+      "quotemem",
+      "@toolsdk-remote/ekamula",
+      "@toolsdk-remote/greenai-guide",
+      "@toolsdk-remote/lotsnotes",
+      "@toolsdk-remote/ownmem-memory",
+      "@toolsdk-remote/quarry",
+      "@toolsdk-remote/ultra",
+      "cocomem"
     ]
   },
   "location-services": {
@@ -3928,7 +4004,11 @@
       "@toolsdk-remote/htf-food-venue-review",
       "@toolsdk-remote/htf-google-maps-place-review",
       "@toolsdk-remote/propheus-digital-atlas",
-      "@toolsdk-remote/masjidbox"
+      "@toolsdk-remote/masjidbox",
+      "@toolsdk-remote/landaxis",
+      "@toolsdk-remote/parcelpermit",
+      "@toolsdk-remote/stadiq",
+      "stadiq-mcp"
     ]
   },
   "marketing": {
@@ -4266,7 +4346,40 @@
       "@toolsdk-remote/shopix-ai",
       "@toolsdk-remote/supabird",
       "fig-mcp",
-      "runsheet-mcp"
+      "runsheet-mcp",
+      "@cancelyoursaas/publishr-mcp",
+      "@cancelyoursaas/seo-mcp",
+      "@cancelyoursaas/slidecut-mcp",
+      "@getappniche/mcp",
+      "@toolsdk-remote/aiseolabnotes-check",
+      "@toolsdk-remote/antwork",
+      "@toolsdk-remote/apogee",
+      "@toolsdk-remote/babyshowerdress-storefront-mcp",
+      "@toolsdk-remote/com-cutlinedrops-cutline",
+      "@toolsdk-remote/com-swipeharbor-mcp",
+      "@toolsdk-remote/getleads",
+      "@toolsdk-remote/heyalgo",
+      "@toolsdk-remote/intenthound",
+      "@toolsdk-remote/kreatix",
+      "@toolsdk-remote/lotsblog",
+      "@toolsdk-remote/lotsbusiness",
+      "@toolsdk-remote/lotsdirectory",
+      "@toolsdk-remote/lotslink",
+      "@toolsdk-remote/lotssocial",
+      "@toolsdk-remote/mula-mcp",
+      "@toolsdk-remote/podlink",
+      "@toolsdk-remote/postgale-mcp",
+      "@toolsdk-remote/postwharf",
+      "@toolsdk-remote/reccd",
+      "@toolsdk-remote/searchcon",
+      "@toolsdk-remote/spreadcast",
+      "@toolsdk-remote/supercedric",
+      "@toolsdk-remote/the-seo-agent",
+      "@toolsdk-remote/vicevox",
+      "@toolsdk-remote/vyg-mcp",
+      "@toolsdk-remote/yirla",
+      "@toolsdk-remote/zebracat",
+      "socialbatchapi"
     ]
   },
   "monitoring": {
@@ -4364,7 +4477,10 @@
       "restockcheck-mcp",
       "12happy-mcp",
       "@toolsdk-remote/api-changelog-breaking-monitor",
-      "@toolsdk-remote/api-meter"
+      "@toolsdk-remote/api-meter",
+      "@toolsdk-remote/auroraoval",
+      "@toolsdk-remote/barowatch",
+      "ghcr.io/initmax/zabbix-mcp-server"
     ]
   },
   "search-data-extraction": {
@@ -5229,7 +5345,20 @@
       "@toolsdk-remote/sovsales-radar",
       "@toolsdk-remote/vectordata-studio",
       "@toolsdk-remote/xtikapi",
-      "getmcpindex-mcp"
+      "getmcpindex-mcp",
+      "@b2bsearch/mcp",
+      "@toolsdk-remote/agentread-x402",
+      "@toolsdk-remote/andro-mcp",
+      "@toolsdk-remote/cv-cm",
+      "@toolsdk-remote/findmybedding-mcp",
+      "@toolsdk-remote/linkdigest",
+      "@toolsdk-remote/myhot",
+      "@toolsdk-remote/ojodefuego-radar",
+      "@toolsdk-remote/proxy-monster",
+      "@toolsdk-remote/ranks-hawk",
+      "@toolsdk-remote/schemapulse-x402",
+      "@toolsdk-remote/tinyfish",
+      "@toolsdk-remote/xfeedapi"
     ]
   },
   "security": {
@@ -5431,7 +5560,13 @@
       "@toolsdk-remote/oleg-x402-tools",
       "@toolsdk-remote/scavenger-security-labs",
       "@toolsdk-remote/secuveri",
-      "@zetaphy/mcp"
+      "@zetaphy/mcp",
+      "@dexmond/mcp-server",
+      "@toolsdk-remote/io-github-evios-vibe-security",
+      "@toolsdk-remote/mcp-shield-x402",
+      "@toolsdk-remote/x402-audit-api",
+      "clawguard",
+      "vulnerability-exposure-mcp"
     ]
   },
   "sports": {
@@ -5471,7 +5606,8 @@
       "odds-api-mcp-server",
       "@toolsdk-remote/dino-markets",
       "@toolsdk-remote/pinnfeed",
-      "@toolsdk-remote/bzzoiro-sports-data"
+      "@toolsdk-remote/bzzoiro-sports-data",
+      "@toolsdk-remote/calorie-cub"
     ]
   },
   "support-service-management": {
@@ -5562,7 +5698,10 @@
       "@toolsdk-remote/clonepartner-plain-migration",
       "@toolsdk-remote/clonepartner-pylon-migration",
       "@toolsdk-remote/clonepartner-richpanel-migration",
-      "@toolsdk-remote/clonepartner-zendesk-migration"
+      "@toolsdk-remote/clonepartner-zendesk-migration",
+      "@toolsdk-remote/androidnexus",
+      "@toolsdk-remote/deviceview",
+      "@toolsdk-remote/lotsteam"
     ]
   },
   "translation-services": {
@@ -5685,7 +5824,11 @@
       "@toolsdk-remote/carsxe",
       "@toolsdk-remote/windsock",
       "@toolsdk-remote/farout",
-      "@toolsdk-remote/hostemi"
+      "@toolsdk-remote/hostemi",
+      "@toolsdk-remote/dotverdict",
+      "@toolsdk-remote/soho-houses-map",
+      "@toolsdk-remote/transita",
+      "@transita/mcp-server"
     ]
   },
   "version-control": {
@@ -5773,7 +5916,8 @@
       "local-git",
       "github-pr-&-issue-analyzer",
       "@toolsdk-remote/carbon-forge",
-      "showoffer"
+      "showoffer",
+      "@toolsdk-remote/gitshine"
     ]
   },
   "other-tools-and-integrations": {
@@ -6729,7 +6873,20 @@
       "@toolsdk-remote/neuro-home-mcp",
       "@toolsdk-remote/programmable-page",
       "@toolsdk-remote/the-face-report",
-      "mailveri-mcp"
+      "mailveri-mcp",
+      "@cancelyoursaas/hookcut-mcp",
+      "@toolsdk-remote/aidrivelab-ai-news-mcp",
+      "@toolsdk-remote/constructable",
+      "@toolsdk-remote/formgpt",
+      "@toolsdk-remote/io-github-evios-cnc-quote",
+      "@toolsdk-remote/io-github-evios-sign-check",
+      "@toolsdk-remote/kitetasks-google-tasks",
+      "@toolsdk-remote/lotsagent",
+      "@toolsdk-remote/reviewpromo",
+      "@toolsdk-remote/teamdock",
+      "@toolsdk-remote/testedpromos",
+      "@toolsdk-remote/thebeangeek-mcp",
+      "@toolsdk-remote/webresume"
     ]
   }
 }
