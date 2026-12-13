@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Quantus Cloud",
+  "packageName": "@toolsdk-remote/quantus-cloud",
+  "description": "Test stock ideas on real Korean and US market data (backtesting, financials, factors, data coverage checks) and turn order sentences into human-confirmed order cards (executed only after you confirm on Quantus via your connected Korea Investment & Securities or DB Securities official API). Past results do not guarantee future returns; not investment advice.",
+  "url": "https://github.com/STOA-company/quantus-plugins",
+  "readme": "https://www.quantus.kr/mcp",
+  "logo": "https://www.quantus.kr/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "Quantus (STOA-company)",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vibe-api.quantus.kr/mcp/cloud",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
