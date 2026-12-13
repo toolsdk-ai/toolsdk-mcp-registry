@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "SportsDataHQ",
+  "packageName": "@toolsdk-remote/sportsdatahq",
+  "description": "Hosted MCP server for sports data: play-by-play, stats and ratings across nine sports (NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC, cricket).",
+  "url": "https://sportsdatahq.com/mcp",
+  "readme": "https://sportsdatahq.com/mcp",
+  "runtime": "node",
+  "author": "SportsDataHQ",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sportsdatahq.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:tools"]
+      }
+    }
+  ]
+}
