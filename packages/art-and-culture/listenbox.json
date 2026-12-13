@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Listenbox Podcast Hosting",
+  "packageName": "@toolsdk-remote/listenbox",
+  "description": "Manage Listenbox audio and video podcasts through your AI agent: list, create, update, and delete shows, list/reorder/delete episodes, generate episode upload links, start and track RSS feed imports, and manage team members and podcast collaborators. Hosted Streamable HTTP MCP with OAuth 2.1 sign-in; a Listenbox account is required.",
+  "url": "https://github.com/listenbox/client",
+  "readme": "https://listenbox.app/guides/connect-an-mcp-client/",
+  "logo": "https://listenbox.app/favicon.png",
+  "runtime": "node",
+  "author": "Listenbox",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.listenbox.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["listenbox:read", "listenbox:write"]
+      }
+    }
+  ]
+}
