@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "reccd",
+  "packageName": "@toolsdk-remote/reccd",
+  "description": "Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite, then rank and write the fixes through reccd's hosted MCP server. Connect with OAuth 2.1.",
+  "url": "https://getreccd.app",
+  "readme": "https://app.getreccd.app/developers",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.getreccd.app/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
