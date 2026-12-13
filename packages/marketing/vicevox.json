@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "ViceVox",
+  "packageName": "@toolsdk-remote/vicevox",
+  "description": "Social media management for AI agents. Your agent posts, replies to comments and DMs, likes and follows, and remembers each person, from your own accounts, in your voice, on 43 platforms. Needs a paid ViceVox account (7-day trial).",
+  "url": "https://github.com/zhom/vicevox-mcp",
+  "readme": "https://vicevox.com/docs/mcp",
+  "runtime": "node",
+  "logo": "https://vicevox.com/icons/icon-512.png",
+  "author": "ViceVox",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vicevox.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
