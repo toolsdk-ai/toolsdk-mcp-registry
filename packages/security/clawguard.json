@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "clawguard",
+  "description": "Zero-dependency security scanner for AI agent infrastructure: audits harness configs (Claude Code, Codex, Cursor, and others), MCP server definitions, and SKILL.md skills against 26 rules mapped to 2026 incident record. Runs as a CLI, an MCP server, a GitHub Action, or a Docker image.",
+  "url": "https://github.com/ApatheticMioz/clawguard",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "ClawGuard"
+}
