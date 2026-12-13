@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Stadiq (remote)",
+  "packageName": "@toolsdk-remote/stadiq",
+  "description": "Hosted Stadiq MCP endpoint: road works within 2 km of a point, De Lijn disruptions, nearest IRCELINE air-quality reading and a deterministic briefing for Flanders and Brussels. Public tools need no key.",
+  "url": "https://github.com/snenenenenenene/stadiq-mcp-server",
+  "readme": "https://stadiq.app/developers/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://stadiq.app/icon.png",
+  "author": "Okapi Works",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stadiq.app/api/mcp"
+    }
+  ]
+}
