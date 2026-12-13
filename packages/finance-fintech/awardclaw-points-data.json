@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "AwardClaw Points Data",
+  "packageName": "@toolsdk-remote/awardclaw-points-data",
+  "description": "Free, read-only US credit card and points data: current, best-ever and typical welcome offer per card with history back to 2013, best current offers ranked by value with issuer rules like Chase 5/24, live transfer bonuses, every transfer bonus since 2016, and transfer partners with ratios for Chase, Amex, Citi, Capital One, Bilt and Wells Fargo. Tools: get_card_offer_history, get_card_offers, get_current_transfer_bonuses, get_transfer_bonus_history, get_transfer_partners. No authentication.",
+  "url": "https://github.com/williamhsu/awardclaw-points-data-mcp",
+  "readme": "https://github.com/williamhsu/awardclaw-points-data-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/williamhsu/awardclaw-points-data-mcp/main/logo.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "AwardClaw",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.awardclaw.com/api/mcp/free"
+    }
+  ]
+}
