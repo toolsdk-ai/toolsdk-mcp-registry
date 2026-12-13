@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "Free LLM API Hub",
+  "packageName": "free-llm-api-hub-mcp",
+  "description": "Read-only search over a dataset of LLM API providers with a free tier or trial credit: filter by modality, card, phone and commercial use, read an entry with its source page and verification date, check freshness, ask whether a provider is free, and get an OpenAI-client config. Fetches the public dataset from freellmapihub.com; no API key.",
+  "url": "https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp",
+  "readme": "https://github.com/pacocartones/free-llm-api-hub/blob/main/packages/mcp/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "FLAH_DATA": {
+      "description": "Optional path to a local providers.json instead of fetching https://freellmapihub.com/api/v1/providers.json.",
+      "required": false
+    },
+    "FLAH_CLIENTS": {
+      "description": "Optional path to a local openai-clients.json instead of fetching the published file.",
+      "required": false
+    },
+    "FLAH_STATUS": {
+      "description": "Optional path to a local status.json instead of fetching the published file.",
+      "required": false
+    }
+  }
+}
