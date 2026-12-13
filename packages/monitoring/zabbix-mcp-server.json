@@ -1,0 +1,41 @@
+{
+  "type": "mcp-server",
+  "name": "Zabbix MCP Server",
+  "packageName": "ghcr.io/initmax/zabbix-mcp-server",
+  "description": "Self-hosted MCP server for the complete Zabbix API (Zabbix 5.0 to 8.0): hosts, items, triggers, problems, graphs, capacity forecasts and PDF reports. Read-only unless ZABBIX_READ_ONLY is false.",
+  "url": "https://github.com/initMAX/zabbix-mcp-server",
+  "readme": "https://github.com/initMAX/zabbix-mcp-server#readme",
+  "runtime": "docker",
+  "license": "AGPL-3.0",
+  "binArgs": [
+    "run",
+    "--rm",
+    "-i",
+    "-e",
+    "ZABBIX_URL",
+    "-e",
+    "ZABBIX_API_TOKEN",
+    "-e",
+    "ZABBIX_READ_ONLY",
+    "ghcr.io/initmax/zabbix-mcp-server:1.48",
+    "--config",
+    "/etc/zabbix-mcp/config.toml",
+    "--transport",
+    "stdio"
+  ],
+  "env": {
+    "ZABBIX_URL": {
+      "description": "Address of your Zabbix frontend, for example https://zabbix.example.com.",
+      "required": true
+    },
+    "ZABBIX_API_TOKEN": {
+      "description": "API token of the Zabbix user the server works as (Zabbix: Users - API tokens).",
+      "required": true,
+      "secret": true
+    },
+    "ZABBIX_READ_ONLY": {
+      "description": "true (default): the assistant can only read from Zabbix. false: it can also create, change and delete.",
+      "required": false
+    }
+  }
+}
