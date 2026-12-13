@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LinkDigest: Xiaohongshu, Douyin and Bilibili links as text",
+  "packageName": "@toolsdk-remote/linkdigest",
+  "description": "Reads Xiaohongshu (RedNote), Douyin, Bilibili, Kuaishou, Weibo, WeChat articles, Toutiao, TikTok, YouTube, X and Instagram links as text for an agent: a timed transcript, on-screen text, the text in every image, caption, counts and key points each backed by a quote checked against the post. Also searches those platforms by topic and compares a batch of posts. Five tools: digest_url, search_links, compare_links, list_batches, check_balance. Hosted MCP with OAuth sign-in to a LinkDigest account (5 free credits on sign-up, then paid credits). Xiaohongshu links must be the full share link with its xsec_token.",
+  "url": "https://github.com/jcaiagent7143-ui/linkdigest-mcp",
+  "readme": "https://linkdigest.dev/docs?ref=toolsdk",
+  "logo": "https://raw.githubusercontent.com/jcaiagent7143-ui/linkdigest-mcp/main/assets/logo-400.png",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "LinkDigest",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://linkdigest.dev/mcp/oauth",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
