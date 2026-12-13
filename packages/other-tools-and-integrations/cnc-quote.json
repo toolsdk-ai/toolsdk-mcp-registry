@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CNC Quote",
+  "packageName": "@toolsdk-remote/io-github-evios-cnc-quote",
+  "description": "Hosted CNC quoting, cycle-time calculator, and 2D drawing GD&T/DFM extractor for milling and turning job shops. Includes a free public cycle-time and multi-quantity unit price calculator across 12 alloys (estimate_cnc_quote_math, no auth required) plus Bearer API key tools for AI drawing analysis, saved quotes, and shop rate cards.",
+  "url": "https://github.com/evios/evios-mcp-servers/tree/main/servers/cnc-quote",
+  "readme": "https://cnc-quote.evios.app/SKILL.md",
+  "logo": "https://cnc-quote.evios.app/icons/icon-512.png",
+  "runtime": "node",
+  "author": "Evios Apps",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cnc-quote.evios.app/mcp"
+    }
+  ]
+}
