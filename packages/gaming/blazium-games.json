@@ -16,10 +16,7 @@
       "url": "https://mcp.blazium.games/developer",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp:read",
-          "mcp:write"
-        ]
+        "scopes": ["mcp:read", "mcp:write"]
       }
     }
   ]
