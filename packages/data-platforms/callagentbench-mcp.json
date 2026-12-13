@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "CallAgentBench Voice AI Pricing & Compliance",
+  "packageName": "@toolsdk-remote/com-callagentbench-mcp",
+  "description": "Read-only audited monthly cost, overage-trap, and HIPAA/GDPR/APPI compliance oracle across 44 commercial AI voice receptionists and 29 live billing formulas. No API key.",
+  "url": "https://github.com/Re-Min/voice-ai-pricing-benchmark",
+  "readme": "https://github.com/Re-Min/voice-ai-pricing-benchmark#readme",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "logo": "https://callagentbench.com/logo.png",
+  "author": "CallAgentBench",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://callagentbench.com/api/mcp"
+    }
+  ]
+}
