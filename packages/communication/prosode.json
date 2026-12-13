@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Prosode",
+  "packageName": "@toolsdk-remote/prosode",
+  "description": "Train private pre-RLHF writing-style LoRAs on 20-200 real samples and draft or revise emails, Slack replies, and posts in your own voice with NLI fact reranking.",
+  "url": "https://prosode.dev",
+  "readme": "https://github.com/jordan-gibbs/prosode",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://prosode.dev/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
