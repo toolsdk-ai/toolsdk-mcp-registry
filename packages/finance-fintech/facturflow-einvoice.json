@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "FacturFlow EN 16931 E-Invoice MCP",
+  "packageName": "facturflow-einvoice",
+  "description": "Zero-dependency European EN 16931 B2B e-invoicing MCP server (ZUGFeRD 2.3, Factur-X 2026, XRechnung 3.0 UBL 2.1): validate XML and hybrid PDF/A-3 against 23+ deterministic rules, generate compliant PDF/A-3, and batch-convert ZIP archives into merged German DATEV EXTF CSV and 5-sheet Excel workbooks.",
+  "url": "https://github.com/iix-ai/facturflow-einvoice-sdk",
+  "readme": "https://github.com/iix-ai/facturflow-einvoice-sdk/blob/main/mcp/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {
+    "FACTURFLOW_API_KEY": {
+      "description": "Optional direct API key from https://einvoice.ii-x.com (works without a key for single validation and 3-file batch previews).",
+      "required": false
+    },
+    "RAPIDAPI_KEY": {
+      "description": "Optional RapidAPI key for FacturFlow (Basic $0 25 req/mo up to Mega $299 25,000 req/mo).",
+      "required": false
+    }
+  }
+}
