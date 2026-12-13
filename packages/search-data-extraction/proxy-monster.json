@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "proxy.monster",
+  "packageName": "@toolsdk-remote/proxy-monster",
+  "description": "Buy and manage residential, ISP, datacenter and IPv6 proxies with no KYC from any MCP client. proxy.monster sells residential, static ISP, datacenter, rotating datacenter and rotating IPv6 proxies in 195 countries over HTTP(S) and SOCKS5. Agents can check the balance, list products and prices, get quotes, generate proxy lines and connection code, list and manage services and usage, and buy or renew only when the user allows spending. OAuth sign-in with a proxy.monster account.",
+  "url": "https://github.com/proxy-monster/mcp",
+  "readme": "https://proxy.monster/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "proxy.monster",
+  "logo": "https://proxy.monster/brand/logo-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.proxy.monster/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
