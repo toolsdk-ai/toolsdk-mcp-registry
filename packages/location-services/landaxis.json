@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LandAxis",
+  "packageName": "@toolsdk-remote/landaxis",
+  "description": "Lot intelligence for Curitiba, Brazil: look up any lot by street address or fiscal ID (indicação fiscal) and get its zoning, buildable area and potential, neighboring lots, official values, and VGV and land-swap (permuta) estimates. Public lot lookups work without an account; OAuth sign-in unlocks the user's LandAxis projects, favorites and viability scenarios.",
+  "url": "https://www.land-axis.com/conector-ia",
+  "readme": "https://www.land-axis.com/conector-ia",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://www.land-axis.com/favicon.png",
+  "author": "LandAxis",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.land-axis.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
