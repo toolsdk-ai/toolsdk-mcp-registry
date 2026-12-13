@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Kreatix",
+  "packageName": "@toolsdk-remote/kreatix",
+  "description": "Schedule a video or text post on many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts or whole page groups, now or later; move or cancel planned posts and read views and follower stats. Hosted MCP with OAuth sign-in; a Kreatix account is required (paid plans, 7-day trial).",
+  "url": "https://github.com/abrahimceylan/kreatix-mcp",
+  "readme": "https://kreatix.cc/ai-agents/",
+  "logo": "https://kreatix.cc/icons/icon-512.png",
+  "runtime": "node",
+  "author": "Kreatix",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.kreatix.cc/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["kreatix"]
+      }
+    }
+  ]
+}
