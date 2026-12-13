@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "IntentHound",
+  "packageName": "@toolsdk-remote/intenthound",
+  "description": "Official hosted MCP server for IntentHound. Query buying-intent leads from public and private Facebook groups, Reddit, and X, compare monitored sources, draft brand-voice replies, and manage lead statuses across 27 tools.",
+  "readme": "https://getintenthound.com/mcp-guide",
+  "runtime": "node",
+  "author": "IntentHound",
+  "logo": "https://getintenthound.com/landing-assets/apple-touch-icon-hound-v2.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.getintenthound.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["findings:read", "findings:write"]
+      }
+    }
+  ]
+}
