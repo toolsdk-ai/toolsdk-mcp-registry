@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "KiteTasks for Google Tasks",
+  "packageName": "@toolsdk-remote/kitetasks-google-tasks",
+  "description": "Official hosted MCP server for KiteTasks. Plans a day from Google Tasks and Google Calendar (read only), and lists, searches, creates, updates, completes, moves and deletes tasks, and creates and renames task lists. 13 tools. Free; sign in with Google through OAuth, with no Google Cloud project or API key.",
+  "url": "https://github.com/Kitetasks/kitetasks-mcp",
+  "readme": "https://kitetasks.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "KiteTasks",
+  "logo": "https://kitetasks.com/icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kitetasks.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
