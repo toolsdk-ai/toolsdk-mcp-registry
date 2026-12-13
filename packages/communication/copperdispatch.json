@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "CopperDispatch",
+  "packageName": "@toolsdk-remote/copperdispatch",
+  "description": "Read-only remote MCP server exposing CopperDispatch after-hours HVAC, plumbing, and electrical call-handling rules, ServiceTitan, Housecall Pro, and Jobber integration specs, and dispatch ROI estimators over Streamable HTTP with no API key required.",
+  "url": "https://github.com/StoicEnso/copperdispatch-mcp",
+  "readme": "https://copperdispatch.com/docs/mcp",
+  "runtime": "node",
+  "author": "Luli Labs Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://copperdispatch.com/mcp"
+    }
+  ]
+}
