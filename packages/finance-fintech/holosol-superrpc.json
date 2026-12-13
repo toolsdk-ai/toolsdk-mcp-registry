@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Holosol SuperRPC",
+  "packageName": "@toolsdk-remote/holosol-superrpc",
+  "description": "Multi-chain Solana and 13-EVM JSON-RPC MCP server (Official MCP Registry xyz.holosol/superrpc). Unauthenticated discovery, chains, pricing, quote, and fleet stats tools work immediately; paid RPC execution uses per-call x402 USDC micropayments with no accounts or API keys.",
+  "url": "https://github.com/staccDOTsol/holosol-iaas",
+  "readme": "https://holosol.xyz/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://holosol.xyz/mcp"
+    }
+  ]
+}

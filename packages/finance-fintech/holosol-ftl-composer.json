@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Holosol FTL Composer",
+  "packageName": "@toolsdk-remote/holosol-ftl-composer",
+  "description": "Solana DeFi LP and atomic transaction composer MCP server exposing 78 live x402 endpoints (Official MCP Registry xyz.holosol/ftl-composer). Tool discovery and manifests are unauthenticated; execution uses per-call x402 USDC micropayments with no accounts or API keys.",
+  "url": "https://github.com/staccDOTsol/holosol-adapters",
+  "readme": "https://ftl.holosol.xyz/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ftl.holosol.xyz/mcp"
+    }
+  ]
+}
