@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "GetLeads",
+  "packageName": "@toolsdk-remote/getleads",
+  "description": "Official hosted MCP server for AI agents to search 509M+ B2B contacts and 17.8M+ companies, count matches, enrich records, and export results.",
+  "url": "https://www.getleads.io/mcp/",
+  "readme": "https://app.getleads.io/llms.txt",
+  "runtime": "node",
+  "author": "GetLeads",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.getleads.io/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
