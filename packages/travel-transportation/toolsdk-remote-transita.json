@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Transita (remote)",
+  "packageName": "@toolsdk-remote/transita",
+  "description": "Hosted Transita MCP endpoint that finds the visa routes a person qualifies for from their profile, ranked by estimated eligibility with timeline, cost and official sources. No key needed.",
+  "url": "https://github.com/snenenenenenene/transita-mcp-server",
+  "readme": "https://transita.app/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Okapi Works",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://transita.app/api/mcp"
+    }
+  ]
+}
