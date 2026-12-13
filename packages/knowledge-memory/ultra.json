@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Ultra",
+  "packageName": "@toolsdk-remote/ultra",
+  "description": "Team knowledge base, shared skills and work cards for AI assistants. Search and update team knowledge, find and run shared skills, and create or find work cards within the person's workspace permissions.",
+  "url": "https://github.com/ultramcp/ultra-plugins",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.ultramcp.com/logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.ultramcp.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
