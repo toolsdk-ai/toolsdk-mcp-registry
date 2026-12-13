@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "SocialBatchAPI",
+  "packageName": "socialbatchapi",
+  "description": "Read-only batch social media data & transcripts across 16 global and Chinese platforms via Streamable HTTP MCP (https://socialbatchapi.com/mcp) and npx socialbatchapi.",
+  "url": "https://github.com/mcncarl/socialbatchapi",
+  "readme": "https://github.com/mcncarl/socialbatchapi#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "SOCIALBATCH_API_KEY": {
+      "description": "API key (sb_live_...) from https://socialbatchapi.com/console.",
+      "required": false
+    }
+  }
+}
