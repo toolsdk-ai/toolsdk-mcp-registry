@@ -1,0 +1,27 @@
+{
+  "type": "mcp-server",
+  "name": "JustBacked Startup Jobs",
+  "packageName": "@toolsdk-remote/justbacked",
+  "description": "Search and track open roles at venture-backed startups that raised in the last six months, read daily from each company's own hiring system, with the round, lead investors, pay where published and hiring velocity. Tools: search_jobs, get_job, get_company, get_application_form (drafting help, never submits), plus the user's application tracker, company lists and saved searches. Requires a JustBacked membership (OAuth 2.1 sign-in or a jb_live_ API key).",
+  "url": "https://github.com/williamhsu/justbacked-mcp",
+  "readme": "https://github.com/williamhsu/justbacked-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/williamhsu/justbacked-mcp/main/logo.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "JustBacked",
+  "env": {
+    "JUSTBACKED_API_KEY": {
+      "description": "JustBacked member API key (starts with jb_live_). Create one at https://justbacked.com/account#api, or sign in with OAuth instead.",
+      "required": false
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://justbacked.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
