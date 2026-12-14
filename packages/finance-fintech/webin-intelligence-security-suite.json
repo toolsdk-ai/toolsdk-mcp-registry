@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Webin Intelligence & Security Suite",
+  "packageName": "@toolsdk-remote/webin-intelligence-security-suite",
+  "description": "Multi-rail Streamable HTTP MCP server (v2.7.0, 19 tools) for Claude, Cursor, Windsurf, LangGraph, and CrewAI: Polymarket/Kalshi/Manifold prediction arbitrage, DexScreener+GoPlus DeFi token risk, DefiLlama yields, bilingual EN/KO South Korea KRX/KOSCOM stock & disclosure signals, OSV CVEs, and <1ms prompt-injection/PII guardrails. Includes free zero-key previews, Base USDC x402 ($0.001-$0.04/call), $9/mo MCPize Stripe Pro (50 free/mo), and $19/mo API key.",
+  "url": "https://github.com/webinstudio-plugins/webin-mcpize-intel-server",
+  "readme": "https://github.com/webinstudio-plugins/webin-mcp-starter-kits#readme",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "Webin Studio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp"
+    }
+  ]
+}
