@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "ReachStream Email Verifier",
+  "packageName": "@toolsdk-remote/reachstream-email-verifier",
+  "description": "Official hosted ReachStream Email Verifier server with OAuth sign-in: verify up to 10,000 emails per request and re-check catch-all and risky results to settle them as valid or invalid.",
+  "url": "https://github.com/reachstream-hq/email-verifier-mcp",
+  "readme": "https://github.com/reachstream-hq/email-verifier-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ReachStream",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://emailverifier-mcp.reachstream.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
