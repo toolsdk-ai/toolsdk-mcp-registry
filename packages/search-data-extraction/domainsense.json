@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "DomainSense: Domain & TLD Intelligence",
+  "packageName": "@toolsdk-remote/domainsense",
+  "description": "Zero-auth remote Streamable HTTP MCP server (domainsense.org/mcp, 8 tools) for domain intelligence: live IANA RDAP and DNS-over-HTTPS lookups, side-by-side domain comparison, a 1,435+ delegated TLD atlas with per-extension IANA records, and Verisign DNIB domain market statistics.",
+  "url": "https://github.com/FlicLabs/domainsense-mcp",
+  "readme": "https://github.com/FlicLabs/domainsense-mcp#readme",
+  "logo": "https://domainsense.org/favicon.svg",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "FlicLabs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://domainsense.org/mcp"
+    }
+  ]
+}
