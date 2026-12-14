@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "papergarden",
+  "packageName": "@toolsdk-remote/papergarden",
+  "description": "Make a personalized illustrated book in a chat, with the people in it painted from your photos, and order it as a printed hardcover. Hosted server with OAuth sign-in.",
+  "url": "https://github.com/ocluf/papergarden-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://papergarden.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
