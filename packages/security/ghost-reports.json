@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Ghost Reports",
+  "packageName": "@toolsdk-remote/ghost-reports",
+  "description": "Hosted remote MCP server that verifies facts for AI agents: whether an npm or PyPI package exists and looks like a typosquat, known vulnerabilities for a package version, whether a research paper or DOI is real and not retracted, whether a US case, U.S. Code or CFR citation resolves to real text, whether a company exists in SEC EDGAR or GLEIF, and whether a crypto address is on the OFAC sanctions list. Every answer comes with a receipt (source URLs, UTC timestamp, SHA-256 hashes) that can be re-fetched for free by ID. 5 free checks, then pay per call with x402 (USDC on Base) or prepaid card credits.",
+  "url": "https://ghostreports.com/?utm_source=toolsdk-registry",
+  "readme": "https://github.com/ghostreports/ghost-reports#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Ghost Reports",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ghostreports.com/mcp"
+    }
+  ]
+}
