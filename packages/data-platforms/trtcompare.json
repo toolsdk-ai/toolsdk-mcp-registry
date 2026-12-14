@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "TRTcompare.co",
+  "packageName": "@toolsdk-remote/trtcompare",
+  "description": "Free, read-only, unauthenticated MCP server for US online testosterone replacement therapy (TRT) clinic prices: testosterone injections, cream, oral capsules, enclomiphene and hCG across 57 US online clinics, each price read from the clinic's own page with its date, plus 12-month all-in cost (membership and labs), clinic matching by state, and free and total testosterone calculators.",
+  "url": "https://github.com/founden-bot/trt-clinic-prices",
+  "readme": "https://trtcompare.co/assistants",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "TRTcompare.co",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trtcompare.co/api/mcp"
+    }
+  ]
+}
