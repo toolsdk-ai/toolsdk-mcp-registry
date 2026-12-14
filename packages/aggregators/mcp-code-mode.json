@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "@sontoriyama/mcp-code-mode",
+  "description": "Zero-dependency MCP Code Mode bridge (stdio + Streamable HTTP/SSE, Node.js >=20 & Bun) that collapses upstream MCP servers into run_code + read_spill and batches MCP or CLI calls in one turn.",
+  "url": "https://github.com/sontoriyama/mcp-code-mode",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "mcp-code-mode"
+}
