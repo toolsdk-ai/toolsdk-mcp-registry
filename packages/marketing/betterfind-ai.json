@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "betterfind AI",
+  "packageName": "@toolsdk-remote/betterfind-ai",
+  "description": "Shows how often ChatGPT, Gemini, Perplexity and Claude mention your business when people ask for a recommendation, which competitors and sources they name instead, and what to change. Includes a free brand check that works without an account; other tools need sign-in.",
+  "url": "https://github.com/Spirallab-official/betterfind-mcp",
+  "readme": "https://betterfind.ai/connect/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Spiral Lab",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.betterfind.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
