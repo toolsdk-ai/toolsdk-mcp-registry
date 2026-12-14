@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "OpenClips MCP",
+  "packageName": "@toolsdk-remote/openclips",
+  "description": "Hosted MCP server for OpenClips, an AI video, image and ad studio: generate product ads, UGC clips, cinematic spots, Reels, product images and static ads from a product link or photo, using 107 live models. Sign in with OAuth; connecting is free, new accounts get 30 signup credits, and renders spend credits.",
+  "url": "https://openclips.ai/mcp/",
+  "readme": "https://openclips.ai/mcp/",
+  "runtime": "node",
+  "logo": "https://openclips.ai/apple-touch-icon.png",
+  "author": "OpenClips (Coinis)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.openclips.ai",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
