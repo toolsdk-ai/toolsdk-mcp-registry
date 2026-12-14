@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FundingRadar",
+  "packageName": "@toolsdk-remote/moni-funding-radar",
+  "description": "Cross-exchange perpetual futures funding-rate arbitrage scanner MCP server covering 7 live venues (Hyperliquid, Binance, Bybit, Lighter, dYdX v4, Aster, Bitget). Exposes free get_funding_spreads and compare_symbol_funding tools plus optional Pro tool.",
+  "url": "https://github.com/adityawirawan002/funding-radar",
+  "readme": "https://funding.monis.dpdns.org/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://funding.monis.dpdns.org/mcp"
+    }
+  ]
+}
