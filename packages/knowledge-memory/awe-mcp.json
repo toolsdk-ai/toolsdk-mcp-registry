@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "awe",
+  "packageName": "@toolsdk-remote/awe-mcp",
+  "description": "Personal assistant MCP for memory, calendar, mail, files, reminders, and browser errands on your machine, with approval gates for anything that leaves.",
+  "url": "https://github.com/awehq/awe-mcp",
+  "readme": "https://awe.run/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.awe.run/mcp"
+    }
+  ]
+}
