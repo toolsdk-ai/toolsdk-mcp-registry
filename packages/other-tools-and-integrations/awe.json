@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "awe",
+  "packageName": "@toolsdk-remote/awe",
+  "description": "Remote MCP for awe — memory, calendar, mail, files, reminders, browser errands. Streamable HTTP + OAuth.",
+  "url": "https://awe.run/mcp/",
+  "readme": "https://awe.run/mcp/",
+  "runtime": "node",
+  "author": "awe",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.awe.run/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
