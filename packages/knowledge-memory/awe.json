@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "awe",
+  "packageName": "@toolsdk-remote/awe",
+  "description": "Personal assistant MCP: memory, calendar, mail, files, and browser errands on the user's computer. Hosted Streamable HTTP; OAuth required for tool calls (initialize and tools/list are public).",
+  "url": "https://github.com/awehq/awe-mcp",
+  "readme": "https://awe.run/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Awe Labs Inc.",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.awe.run/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
