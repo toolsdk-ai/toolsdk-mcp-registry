@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "TherapyMatched",
+  "packageName": "@toolsdk-remote/therapymatched",
+  "description": "Free, read-only search of about 193,000 US therapists and counselling practices from TherapyMatched, matched to the federal NPI registry. Find therapists by city and state or ZIP, what the person wants help with, who therapy is for, insurance or sliding-scale fees, then open full profiles with methods, fees, telehealth states, licence and booking link; every result links to the profile on therapymatched.com. Tools: search_therapists, get_therapist, list_cities, search, fetch. No authentication.",
+  "url": "https://github.com/williamhsu/therapymatched-mcp",
+  "readme": "https://github.com/williamhsu/therapymatched-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/williamhsu/therapymatched-mcp/main/logo.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "TherapyMatched",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://therapymatched.com/mcp"
+    }
+  ]
+}
