@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "StatikCMS",
+  "packageName": "@toolsdk-remote/statikcms",
+  "description": "Official hosted StatikCMS server. Inspect and edit the drafts of your StatikCMS websites (static HTML sites): read projects, pages, fields and shared content, update fields, upload a website or a new design, and make private previews. Publishing always needs a person's confirmation in StatikCMS. Sign in with OAuth 2.1 and choose one team and the permissions to grant.",
+  "readme": "https://statikcms.com/build-with-ai",
+  "runtime": "node",
+  "author": "StatikCMS",
+  "logo": "https://statikcms.com/statikcms-icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.statikcms.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "drafts", "publish", "projects"]
+      }
+    }
+  ]
+}
