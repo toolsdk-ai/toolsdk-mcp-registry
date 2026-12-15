@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "TestMu Embody",
+  "packageName": "@toolsdk-remote/testmu-embody",
+  "description": "Hosted MCP server that leases macOS, Linux, Android emulator, iOS Simulator and real phone machines to AI agents.",
+  "url": "https://github.com/LambdaTest/embody",
+  "readme": "https://github.com/LambdaTest/embody#readme",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "author": "TestMu AI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://embody-mcp.lambdatest.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
