@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "DARWIN Income MCP",
+  "packageName": "@toolsdk-remote/darwin-income",
+  "description": "x402 pay-per-call intel MCP: 17 tools, USDC on Base, pay per call, no API key. EVM risk digests, known-drainer signature checks, scam text screening and pack-head daily brief behind an HTTP 402 gate.",
+  "url": "https://github.com/ryder777777/darwin-omega-wealth-swarm",
+  "readme": "https://github.com/ryder777777/darwin-omega-wealth-swarm#readme",
+  "runtime": "node",
+  "author": "ryder777777",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp"
+    }
+  ]
+}
