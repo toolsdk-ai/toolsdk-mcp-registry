@@ -40,7 +40,8 @@ Then include `"sandboxProvider": "SANDOCK"` in tool execution requests, or
 `sandboxProvider=SANDOCK` when listing tools. Compose passes `SANDOCK_API_KEY` into the container.
 See the [Developer Guide](./DEVELOPMENT.md#environment-variables) for other providers and configuration.
 The MCP endpoint uses its upstream transport directly; the API's `sandboxProvider` setting applies
-to HTTP API operations.
+to HTTP API operations. Because the MCP endpoint runs servers on the host, it is only available
+when `MCP_SANDBOX_PROVIDER` is `LOCAL` and `TOOL_EXECUTION_ENABLED` is not `false`.
 
 ## Integrate Through the HTTP API
 
