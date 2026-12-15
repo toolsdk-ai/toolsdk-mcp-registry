@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Lodol",
+  "packageName": "@toolsdk-remote/lodol",
+  "description": "Official hosted MCP server for Lodol, a workflow automation platform. Build, run and fix workflows that keep running on a schedule or when something happens in another app, across 3,600+ apps and 55,000+ actions; follow runs step by step, keep values and tables for workflows, turn workflows on and off, and bring workflows over from n8n, Zapier and Make. Needs a Lodol account; the Free plan includes 100 runs a month.",
+  "readme": "https://docs.lodol.com/docs/build-with-ai",
+  "runtime": "node",
+  "author": "Lodol",
+  "logo": "https://www.lodol.com/icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.lodol.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
