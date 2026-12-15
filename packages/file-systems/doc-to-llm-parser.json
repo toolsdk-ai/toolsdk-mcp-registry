@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "doc-to-llm-parser",
+  "name": "Doc-to-LLM Parser MCP",
+  "description": "Fast, memory-safe PDF, DOCX, PPTX, XLSX, CSV, and HTML parser converting documents to clean LLM-ready Markdown, JSON tables, and RAG chunks over batch or hosted Streamable HTTP MCP.",
+  "url": "https://github.com/rz-apiflow-studio/doc-to-llm-parser",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}

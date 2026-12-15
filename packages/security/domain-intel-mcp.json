@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "domain-intel-mcp",
+  "name": "Domain Intel MCP",
+  "description": "Protocol-native bulk DNS, SPF, Top-15 DKIM, DMARC, BIMI, MTA-STS, ESP fingerprinting, IP-pinned SSL/TLS certificate, and IANA RDAP domain security auditor.",
+  "url": "https://github.com/rz-apiflow-studio/domain-intel-mcp",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}
