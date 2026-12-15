@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "packageName": "decision-cascade",
+  "name": "decision-cascade",
+  "description": "Self-hosted decision engine that returns typed Noul/Choice/Score probabilities with calibrated confidence, a cheap-to-strong cascade and conformal certificates.",
+  "url": "https://github.com/slavabars/decision-cascade",
+  "readme": "https://github.com/slavabars/decision-cascade#readme",
+  "runtime": "python",
+  "license": "Apache-2.0",
+  "env": {}
+}
