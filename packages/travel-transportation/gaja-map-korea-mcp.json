@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Gaja Map (가자맵): Korea places and transit",
+  "packageName": "@toolsdk-remote/gaja-map-korea",
+  "description": "South Korea place search, addresses, and public transit directions from open public data licensed for AI use. Works without a key at a daily limit.",
+  "url": "https://github.com/silver-flight-group/gajamap-mcp",
+  "readme": "https://github.com/silver-flight-group/gajamap-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.gajamap.com/mcp"
+    }
+  ]
+}
