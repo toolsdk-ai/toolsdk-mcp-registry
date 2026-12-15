@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "Typeza",
   "packageName": "@toolsdk-remote/typeza",
-  "description": "Runs the Typeza socionics personality test in chat, describes the 16 types and explains how two types get along. The test and type tools work without sign in. Tools for the user's own type, people and invite link use OAuth.",
+  "description": "Runs the Typeza socionics personality test in chat, describes the 16 types and explains how two types get along. The test and type tools work without signing in. Tools for the user's own type, people and invite link use OAuth.",
   "readme": "https://typeza.ai/ai-assistants",
   "runtime": "node",
   "author": "Typeza",
