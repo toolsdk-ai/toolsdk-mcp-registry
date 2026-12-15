@@ -4,7 +4,7 @@
   "name": "computer-use-mini",
   "description": "Fast open-source Rust MCP server and Chrome extension giving AI agents background control of your real signed-in Chrome browser, desktop apps, terminal PTYs, and filesystem without stealing your mouse.",
   "url": "https://github.com/joenayer/computer-use-mini",
-  "runtime": "binary",
   "license": "mit",
-  "env": {}
+  "env": {},
+  "runtime": "go"
 }
