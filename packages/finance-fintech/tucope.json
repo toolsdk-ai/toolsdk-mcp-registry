@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Tucope",
+  "packageName": "@toolsdk-remote/tucope",
+  "description": "Official hosted MCP server for Tucope, a personal and shared money app. Log expenses and income, split bills with friends, track who owes whom, read spending summaries and budgets, manage accounts and import card statements. Every change is confirmed by the user before it is saved.",
+  "readme": "https://www.tucope.com/claude",
+  "runtime": "node",
+  "author": "Round Bytes",
+  "logo": "https://www.tucope.com/images/tucope_icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tucope.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
