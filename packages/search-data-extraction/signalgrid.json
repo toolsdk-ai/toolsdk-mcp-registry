@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "SignalGrid",
+  "packageName": "@toolsdk-remote/signalgrid",
+  "description": "Zero-proxy B2B intelligence remote MCP server (8 tools, 3 resources, 4 prompts, 100/100 on mcptry). Uncover 130+ internal enterprise SaaS & AI vendors via sub-100ms authoritative DNS TXT/SPF/MX/CAA verification, query live non-ghost hiring velocity across 7 official ATS APIs (938+ verified boards), build head-to-head competitive battlecards, extract clean LLM Markdown & AEO audits, and validate bulk email deliverability. Works immediately with zero auth on the free public sandbox (optional X-API-Key header for Pro batch limits).",
+  "url": "https://github.com/ErikBahena/signalgrid-mcp",
+  "readme": "https://github.com/ErikBahena/signalgrid-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/ErikBahena/signalgrid-mcp/main/assets/logo-400x400.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "SignalGrid",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://signalgrid-api.vercel.app/api/mcp"
+    }
+  ]
+}
