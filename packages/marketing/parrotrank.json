@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "ParrotRank",
+  "packageName": "@toolsdk-remote/parrotrank",
+  "description": "Official hosted MCP server for ParrotRank. Query live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, Google PageSpeed Insights v5 Core Web Vitals, Ahrefs Domain Rating, keyword intelligence, competitor gap analysis, and technical AEO audits across 10 tools.",
+  "readme": "https://parrotrank.com/docs",
+  "runtime": "node",
+  "author": "ParrotRank",
+  "logo": "https://parrotrank.com/assets/parrot-icon-84.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.parrotrank.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:tools"]
+      }
+    }
+  ]
+}
