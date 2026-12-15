@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "CrCurrency Crypto",
+  "packageName": "@toolsdk-remote/crcurrency-crypto",
+  "description": "Live crypto prices, market data, conversions, price history, ICOs and funding rounds for thousands of cryptocurrencies. Read-only, no API key.",
+  "url": "https://github.com/crcurrency/crcurrency-mcp",
+  "readme": "https://crcurrency.com/crypto-mcp-server",
+  "runtime": "node",
+  "author": "CrCurrency",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://crcurrency.com/mcp"
+    }
+  ]
+}
