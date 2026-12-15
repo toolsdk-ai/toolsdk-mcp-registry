@@ -1,6 +1,7 @@
 import path from "node:path";
 import { getDirname } from "../../shared/utils/file-util";
 import { createErrorResponse, createResponse } from "../../shared/utils/response-util";
+import { ExecutionPolicyError } from "../executor/execution-policy-error";
 import { ExecutorFactory } from "../executor/executor-factory";
 import type { MCPSandboxProvider } from "../sandbox/sandbox-types";
 import { PackageRepository } from "./package-repository";
@@ -40,6 +41,10 @@ export const packageHandler = {
       const result = await packageSO.executeTool(toolKey, inputData, envs, accessToken);
       return createResponse(result);
     } catch (error) {
+      // Policy refusals are surfaced as HTTP 403 by the API error handler.
+      if (error instanceof ExecutionPolicyError) {
+        throw error;
+      }
       if (error instanceof Error) {
         if (error.message.includes("not found")) {
           return createErrorResponse(`Package '${packageName}' not found`, 404);

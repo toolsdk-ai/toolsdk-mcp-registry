@@ -6,9 +6,7 @@ dotenv.config({ path: path.resolve(process.cwd(), ".env.local") });
 dotenv.config({ path: path.resolve(process.cwd(), ".env") });
 
 export function getSandboxProvider(): MCPSandboxProvider {
-  console.log("process.env.MCP_SANDBOX_PROVIDER", process.env.MCP_SANDBOX_PROVIDER);
   const provider = (process.env.MCP_SANDBOX_PROVIDER || "LOCAL").toUpperCase();
-
   if (
     provider === "LOCAL" ||
     provider === "DAYTONA" ||
@@ -17,11 +15,27 @@ export function getSandboxProvider(): MCPSandboxProvider {
   ) {
     return provider as MCPSandboxProvider;
   }
-
-  console.warn(
-    `[Environment] Unsupported MCP_SANDBOX_PROVIDER value '${provider}', falling back to LOCAL mode`,
+  // Fail closed: a typo must not silently switch a sandboxed deployment to host execution.
+  throw new Error(
+    `[Environment] Unsupported MCP_SANDBOX_PROVIDER value '${provider}'. Expected one of LOCAL, SANDOCK, DAYTONA, E2B.`,
   );
-  return "LOCAL";
+}
+
+/**
+ * Whether this instance may start MCP servers at all (locally or in a sandbox).
+ * Set TOOL_EXECUTION_ENABLED=false to serve catalog data only.
+ */
+export function isToolExecutionEnabled(): boolean {
+  return (process.env.TOOL_EXECUTION_ENABLED ?? "true").toLowerCase() !== "false";
+}
+
+/**
+ * Whether MCP servers may run directly on this host. Only true when execution is
+ * enabled and the configured provider is LOCAL; a sandboxed deployment never
+ * runs package code on the host.
+ */
+export function isHostExecutionAllowed(): boolean {
+  return isToolExecutionEnabled() && getSandboxProvider() === "LOCAL";
 }
 
 export function getDaytonaConfig() {

@@ -536,12 +536,26 @@ If you need to customize, you can configure the following variables:
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `MCP_SANDBOX_PROVIDER` | Default API sandbox provider | `LOCAL` |
+| `TOOL_EXECUTION_ENABLED` | Set to `false` to serve catalog data only (no tool listing or execution, no MCP Gateway, no OAuth routes) | `true` |
 | `SANDOCK_API_URL` | Sandock service URL | `https://sandock.ai` |
 | `MEILI_HTTP_ADDR` | MeiliSearch address | `http://meilisearch:7700` |
 | `MEILI_MASTER_KEY` | MeiliSearch master key | - |
 | `DAYTONA_API_KEY` | Daytona API Key (required when switching Provider) | - |
 | `DAYTONA_API_URL` | Daytona service URL | - |
 | `E2B_API_KEY` | E2B API Key (required when switching Provider) | - |
+
+#### Execution Modes
+
+- **`MCP_SANDBOX_PROVIDER=LOCAL`** (default): packages run on the registry host. Requests may
+  still select a sandbox with `sandboxProvider`, and the MCP Gateway (`/mcp/<package>`) is available.
+- **`MCP_SANDBOX_PROVIDER` set to a sandbox** (`SANDOCK`, `DAYTONA`, `E2B`): packages run only in
+  that sandbox. Requests cannot select `LOCAL`, packages whose runtime the sandbox does not support
+  are rejected, a sandbox failure fails the request, and the MCP Gateway is disabled because it
+  always runs servers on the host.
+- **`TOOL_EXECUTION_ENABLED=false`**: catalog-only. Package detail is returned without live tool
+  data; tool listing, tool execution, the MCP Gateway, and the OAuth routes are disabled.
+
+An unsupported `MCP_SANDBOX_PROVIDER` value stops the server at startup.
 
 #### Sandbox Provider Options
 

@@ -6,6 +6,7 @@ import { swaggerUI } from "@hono/swagger-ui";
 import { OpenAPIHono } from "@hono/zod-openapi";
 import type { Context } from "hono";
 import { configRoutes } from "../domains/config/config-route";
+import { ExecutionPolicyError } from "../domains/executor/execution-policy-error";
 import { createMcpGatewayHandler } from "../domains/mcp-gateway/mcp-gateway";
 import { oauthDemoRoutes, oauthRoutes } from "../domains/oauth/oauth-route";
 import { repository } from "../domains/package/package-handler";
@@ -13,8 +14,21 @@ import { packageRoutes } from "../domains/package/package-route";
 import { initRegistryFactory } from "../domains/registry/registry-factory";
 import { searchRoutes } from "../domains/search/search-route";
 import { SearchSO } from "../domains/search/search-so";
-import { getServerPort, isSearchEnabled } from "../shared/config/environment";
+import {
+  getSandboxProvider,
+  getServerPort,
+  isHostExecutionAllowed,
+  isSearchEnabled,
+  isToolExecutionEnabled,
+} from "../shared/config/environment";
 import { getDirname } from "../shared/utils";
+
+// Validate execution configuration at startup (throws on an unsupported provider).
+const sandboxProvider = getSandboxProvider();
+const toolExecutionEnabled = isToolExecutionEnabled();
+console.log(
+  `[Registry] Tool execution: ${toolExecutionEnabled ? `enabled (provider: ${sandboxProvider})` : "disabled"}`,
+);
 
 // Initialize Registry Factory with the local repository
 initRegistryFactory(repository);
@@ -39,10 +53,14 @@ const app = new OpenAPIHono();
 // Domain routes
 app.route("/api/v1", packageRoutes);
 app.route("/api/v1/config", configRoutes);
-app.route("/api/v1/oauth", oauthRoutes);
 
-// Demo routes (serves demo-oauth.html and handles callbacks)
-app.route("/demo", oauthDemoRoutes);
+// OAuth flows only serve tool execution against remote MCP servers.
+if (toolExecutionEnabled) {
+  app.route("/api/v1/oauth", oauthRoutes);
+
+  // Demo routes (serves demo-oauth.html and handles callbacks)
+  app.route("/demo", oauthDemoRoutes);
+}
 
 if (isSearchEnabled()) {
   initializeSearchService().catch(console.error);
@@ -82,6 +100,9 @@ app.notFound((c: Context) => {
 });
 
 app.onError((err: Error, c: Context) => {
+  if (err instanceof ExecutionPolicyError) {
+    return c.json({ success: false, code: 403, message: `[Registry API] ${err.message}` }, 403);
+  }
   console.error("Server Error:", err);
   return c.json(
     {
@@ -110,9 +131,29 @@ const server = createServer(async (req, res) => {
   if (url.startsWith(MCP_PATH_PREFIX)) {
     // Extract package name: /mcp/@scope/name or /mcp/name
     // Handle scoped packages: /mcp/@scope/name → @scope/name
+    // The gateway always starts MCP servers on this host, so it is only available
+    // when host execution is allowed (TOOL_EXECUTION_ENABLED and provider LOCAL).
+    if (!isHostExecutionAllowed()) {
+      res.writeHead(403, { "Content-Type": "application/json" });
+      res.end(
+        JSON.stringify({
+          error:
+            "MCP Gateway is disabled: it requires TOOL_EXECUTION_ENABLED and MCP_SANDBOX_PROVIDER=LOCAL",
+        }),
+      );
+      return;
+    }
+
     const pathAfterPrefix = url.slice(MCP_PATH_PREFIX.length);
     // Remove query string if any
-    const packageName = decodeURIComponent(pathAfterPrefix.split("?")[0]);
+    let packageName: string;
+    try {
+      packageName = decodeURIComponent(pathAfterPrefix.split("?")[0]);
+    } catch {
+      res.writeHead(400, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ error: "Invalid package name in URL" }));
+      return;
+    }
 
     if (!packageName) {
       res.writeHead(400, { "Content-Type": "application/json" });
@@ -138,7 +179,9 @@ const server = createServer(async (req, res) => {
 
 server.listen(port, () => {
   console.log(`🚀 Server is running on http://localhost:${port}`);
-  console.log(`🔌 MCP Gateway available at http://localhost:${port}/mcp/<packageName>`);
+  if (isHostExecutionAllowed()) {
+    console.log(`🔌 MCP Gateway available at http://localhost:${port}/mcp/<packageName>`);
+  }
 });
 
 export default app;
