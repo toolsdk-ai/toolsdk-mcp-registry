@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "Card Weather",
+  "packageName": "@toolsdk-remote/card-weather",
+  "description": "Hosted MCP server with dated, sourced rules for crypto debit and credit cards: fees, FX, cashback, limits, countries and recent changes. Every value carries its source URL and check date. No auth, free.",
+  "url": "https://github.com/hello-zveno/card-weather-mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cardweather.com"
+    }
+  ]
+}
