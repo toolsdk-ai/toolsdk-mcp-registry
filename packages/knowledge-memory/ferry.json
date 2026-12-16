@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Ferry",
+  "packageName": "@toolsdk-remote/ferry",
+  "description": "Sticky notes for AI agents: search, read, create and update notes and checklists, attach files and restore earlier versions in a Ferry account, which shows them at once on the desktop, phone widgets and watch.",
+  "readme": "https://ferrynotes.com/agents",
+  "url": "https://ferrynotes.com/agents",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ferrynotes.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "notes"
+        ]
+      }
+    }
+  ]
+}
