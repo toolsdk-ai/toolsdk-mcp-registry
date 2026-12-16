@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Celgrid",
+  "packageName": "@toolsdk-remote/celgrid",
+  "description": "Pixel-native 1:1 indexed sprite, animation, tileset, and full-level studio for 2D game development with locked palettes, zero alpha halos, AI Ripple Edit, and free Godot 4, Unity, Phaser, and Aseprite exports.",
+  "url": "https://celgrid.ai/agents",
+  "readme": "https://github.com/kallehiitola/celgrid-mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://celgrid.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
