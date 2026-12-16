@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "PackOpt MCP",
+  "packageName": "@toolsdk-remote/packopt-mcp",
+  "description": "Official hosted pure-Rust MCP server for PackOpt. Run deterministic 3D cartonization, 2027 UPS 50-lb AHS-Dim / FedEx / USPS Cubic / EU carrier DIM-weight quotes, Pallet Ti-Hi, mixed 3D pallet loading, and EU PPWR Art. 24 empty-space audits across 8 live tools.",
+  "url": "https://github.com/bittee/packopt-mcp",
+  "readme": "https://packopt.xyz/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "PackOpt",
+  "logo": "https://packopt.xyz/apple-touch-icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://packopt.xyz/mcp"
+    }
+  ]
+}
