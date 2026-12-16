@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Tiiny Host",
+  "packageName": "@toolsdk-remote/tiiny-host",
+  "description": "Publish files as live websites on Tiiny Host, manage your sites and find a domain for them.",
+  "url": "https://github.com/Tiiny-Host/skills",
+  "readme": "https://tiiny.host/docs/guides/mcp/",
+  "logo": "https://raw.githubusercontent.com/Tiiny-Host/skills/main/plugins/claude-code/assets/logo.png",
+  "author": "Tiiny Labs Limited",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tiiny.host/oauth",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
