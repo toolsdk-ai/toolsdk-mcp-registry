@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "AU Compliance MCP",
+  "packageName": "au-compliance-mcp",
+  "packageVersion": "1.2.0",
+  "description": "Zero-dependency MIT stdio MCP server with 7 deterministic read-only tools for Australian ATO Mod-89 ABN validation, ATO s 29-70 mixed GST tax invoice checks (Xero, MYOB, Cin7), Privacy Act APP 1.7-1.9 ADM policy auditing, 3-year AU AI TCO modelling, ABS 8165.0 state counts, and SHA-256 verified Australian open dataset manifests.",
+  "url": "https://github.com/jeremy665/au-compliance-mcp",
+  "readme": "https://jeremy665.github.io/au-compliance-mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://theaiconsultancy.com.au/apple-touch-icon.png",
+  "author": "The AI Consultancy Australia",
+  "env": {}
+}
