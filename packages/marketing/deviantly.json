@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Deviantly",
+  "packageName": "@toolsdk-remote/deviantly",
+  "description": "Official hosted MCP server for Deviantly.ai. Find rising TikTok Shop, dropshipping and print-on-demand products, check niche saturation, follow 30-day trend trajectories and spikes, and look up the short videos and creators driving a product.",
+  "readme": "https://github.com/deviationlab/deviantly-mcp",
+  "runtime": "node",
+  "author": "Deviantly",
+  "logo": "https://raw.githubusercontent.com/deviationlab/deviantly-mcp/main/assets/logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.deviantly.ai/connect",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
