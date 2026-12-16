@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SkillMDFile",
+  "packageName": "@toolsdk-remote/skillmdfile",
+  "description": "Free read-only Streamable HTTP MCP server with 6 deterministic tools for creating, validating, security-scanning, and converting SKILL.md agent skill files across Claude Code, Codex, Cursor, Windsurf, Gemini CLI, and OpenClaw, backed by a 164-skill MIT/Apache-2.0 open library.",
+  "url": "https://github.com/knowhyai/skillmdfile",
+  "readme": "https://skillmdfile.com/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "SkillMDFile",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://skillmdfile.com/api/mcp"
+    }
+  ]
+}
