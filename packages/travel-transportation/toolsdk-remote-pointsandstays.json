@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Points & Stays Travel Fine-Print",
+  "packageName": "@toolsdk-remote/pointsandstays",
+  "description": "Hosted, keyless read-only MCP server with 6 travel fine-print tools: live credit card points transfer bonuses, Q1 2027 Mexico/Caribbean resort rates, mandatory tourist taxes, US airline baggage & DOT refund rules, hotel award resort-fee waivers, and an all-inclusive true-cost calculator.",
+  "url": "https://pointsandstays.com/data/",
+  "readme": "https://github.com/DPWonder/pointsandstays-mcp#readme",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "Points & Stays",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pointsandstays-mcp.team-f86.workers.dev/mcp"
+    }
+  ]
+}
