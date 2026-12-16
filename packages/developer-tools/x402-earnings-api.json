@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "x402-earnings-api",
+  "description": "Pay-per-call AI API over x402 (HTTP 402):13 AI endpoints priced in USDC on Base and Solana, no API keys. Remote streamable-http MCP server (tools/list free discovery; tools/call returns x402 payment instructions).",
+  "url": "https://github.com/femidaali537-afk/x402-earnings-api",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {},
+  "name": "x402-earnings-api"
+}
