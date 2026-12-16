@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Crewvine",
+  "packageName": "@toolsdk-remote/crewvine",
+  "description": "Official hosted MCP server for Crewvine, a global job site. Search hundreds of thousands of jobs collected from company career sites and public ATS boards, with filters for work mode, country, city, remote region, working language, salary and posting date; read full postings, find similar roles and browse companies. Job search needs no sign-in; account features use OAuth.",
+  "readme": "https://crewvineai.com/en/ai",
+  "runtime": "node",
+  "logo": "https://crewvineai.com/brand/crewvine-512.png",
+  "author": "Crewvine",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://crewvineai.com/mcp"
+    }
+  ]
+}
