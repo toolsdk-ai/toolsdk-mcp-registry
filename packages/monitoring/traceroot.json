@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "traceroot",
+  "packageName": "@toolsdk-remote/traceroot",
+  "description": "Reads one traceroot project from an AI assistant: traces, sessions, detectors, alerts, dashboards, datasets and evaluation runs, plus read-only SQL. Project data access is read-only. Sign-in uses OAuth.",
+  "url": "https://github.com/traceroot-ai/traceroot",
+  "readme": "https://traceroot.ai/docs/mcp/get-started",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.traceroot.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
