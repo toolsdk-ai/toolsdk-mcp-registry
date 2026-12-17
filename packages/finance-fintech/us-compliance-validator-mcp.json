@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/us-compliance-validator-mcp",
+  "description": "Zero-dependency MIT MCP server and Apify PPE Actor computing deterministic 58-jurisdiction North America IFTA fuel tax, OSHA 29 CFR 1904 ITA CSV/TRIR validation, and SSA EFW2 512-byte W-2 layout linting (Zero-PII).",
+  "url": "https://github.com/xiaomo945/us-compliance-validator-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "US Compliance Validator MCP"
+}
