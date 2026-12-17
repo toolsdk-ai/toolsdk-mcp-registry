@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Hey Fonts",
+  "packageName": "@toolsdk-remote/heyfonts-mcp",
+  "description": "Searches 25,000+ free fonts by style, language and license, and shows whether each can be used in logos, products, ads or client work.",
+  "url": "https://github.com/cristiangguasch/heyfonts-mcp",
+  "readme": "https://github.com/cristiangguasch/heyfonts-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.heyfonts.com/mcp"
+    }
+  ]
+}
