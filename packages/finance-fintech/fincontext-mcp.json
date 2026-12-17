@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FinContext MCP",
+  "packageName": "@toolsdk-remote/fincontext-mcp",
+  "description": "Self-hosted MCP server for a Russian SMB: check cash position across bank accounts, verify a payment, reconcile a bank statement with accounting, and forecast a cash gap. The public endpoint serves get_cash_position and check_payment without a key; a Pro licence unlocks reconcile and cashgap_forecast.",
+  "url": "https://github.com/alterfo/fincontext-mcp",
+  "readme": "https://github.com/alterfo/fincontext-mcp/blob/fincontext-mcp-engineering-build/README.md",
+  "runtime": "node",
+  "license": "Proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://d5ddkcpsmc9uets0n8s8.kocrdvxt.apigw.yandexcloud.net/mcp"
+    }
+  ]
+}
