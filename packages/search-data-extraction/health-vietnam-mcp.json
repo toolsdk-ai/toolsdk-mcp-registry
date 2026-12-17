@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Health Vietnam MCP",
+  "packageName": "@toolsdk-remote/health-vietnam-mcp",
+  "description": "Zero-auth Streamable HTTP MCP server providing 9 read-only tools across 41 clinical and nutrition calculators, ICD-10/WHO ATC medical hubs, a 2-level medical knowledge graph, 15-language clinical guides, and Vietnam healthcare salary/job tools. CC-BY-4.0 documentation and skills.",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "readme": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "Health Vietnam",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  ]
+}
