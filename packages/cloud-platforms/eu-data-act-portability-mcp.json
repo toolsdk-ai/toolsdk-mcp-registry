@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "eu-data-act-portability-mcp",
+  "name": "EU Data Act Portability MCP",
+  "description": "Deterministic MCP server linting EU Data Act (Jan 12, 2027) zero cloud-switching fees, OpenAPI bulk export pagination, open formats, and relational schema integrity.",
+  "url": "https://github.com/xiaomo945/eu-data-act-portability-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
