@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "quiet-terminal",
+  "packageName": "@toolsdk-remote/quiet-terminal",
+  "description": "Agent-ops compatibility checks for MCP clients and model toolchains.",
+  "url": "https://github.com/elmatador27/quiet-terminal",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cizmqkevlvu3rollneid5f2pia.srv.us/mcp"
+    }
+  ]
+}
