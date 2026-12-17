@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "GiftAnalyzer",
+  "packageName": "@toolsdk-remote/giftanalyzer",
+  "description": "Official hosted MCP and HTTP x402 server for GiftAnalyzer (Santa as a Service). Analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines. 8 tools: 5 free discovery, browse, and deadline tools plus 3 paid AI tools via Base Mainnet USDC ($0.15-$0.50/call) or Stripe Checkout passes ($9+).",
+  "url": "https://github.com/theguysaccount/giftanalyzer-mcp",
+  "readme": "https://giftanalyzer.com/mcp-server",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "GiftAnalyzer",
+  "logo": "https://giftanalyzer.com/icons/icon-512.png",
+  "env": {
+    "GIFTANALYZER_API_KEY": {
+      "description": "Optional Bearer API key (gfa_live_...) from Stripe Checkout passes starting at $9; omit for the 5 free tools or HTTP x402 Base Mainnet USDC pay-per-call.",
+      "required": false
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://giftanalyzer.com/mcp"
+    }
+  ]
+}
