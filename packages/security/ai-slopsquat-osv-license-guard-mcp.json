@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/ai-slopsquat-osv-license-guard-mcp",
+  "description": "Zero-dependency MIT MCP server and Apify PPE Actor guarding coding agents against AI phantom packages (slopsquatting), OSV.dev CVEs, and GPL/AGPL copyleft licenses.",
+  "url": "https://github.com/xiaomo945/ai-slopsquat-osv-license-guard-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "AI Slopsquat OSV License Guard MCP"
+}
