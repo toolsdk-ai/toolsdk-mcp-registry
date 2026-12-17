@@ -6,7 +6,7 @@
   "url": "https://github.com/alterfo/fincontext-mcp",
   "readme": "https://github.com/alterfo/fincontext-mcp/blob/fincontext-mcp-engineering-build/README.md",
   "runtime": "node",
-  "license": "Proprietary",
+  "license": "Apache-2.0",
   "env": {},
   "remotes": [
     {
