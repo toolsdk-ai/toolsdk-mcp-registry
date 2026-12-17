@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AutosXchange",
+  "packageName": "@toolsdk-remote/autosxchange",
+  "description": "Official AutosXchange MCP server: 2M+ live US, UK & France car/motorcycle listings, VIN price-drop history, market valuations, itemized OTD quotes, and 24,000+ dealership AI agents.",
+  "url": "https://github.com/xbt916-svg/autosxchange-mcp",
+  "readme": "https://autos-xchange.com/developers",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "AutosXchange LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://autos-xchange.com/api/mcp"
+    }
+  ]
+}
