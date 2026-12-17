@@ -1,14 +1,14 @@
 {
   "type": "mcp-server",
-  "name": "OursMeme",
+  "name": "Ours (ours.meme) Perp DEX v1 MCP",
   "packageName": "@toolsdk-remote/ours-meme",
-  "description": "Remote Streamable HTTP MCP server for ours.meme on BNB Chain testnet. Lets AI agents query BTC, ETH, and gold perp markets, inspect orderbooks and fee splits, and build unsigned calldata for launching 0-fee perp markets or managing positions with client-side signing. Public read and calldata tools work without authentication; on-chain execution requires client-side wallet signing.",
-  "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
-  "readme": "https://ours.meme/agent",
+  "description": "Remote 48-tool Streamable HTTP MCP server for Ours v1 on BNB Chain testnet (chainId 97). Query isolated OLP (Ours LP) & OLV (Ours Liquidity Vault) perp markets across Pyth feeds (BTC, ETH, BNB, SOL, 24/7 Gold XAU), inspect 0.02%/0.035% OI-balanced fees, T+1 Loss Mining & Coin-Days dividends, and build unsigned calldata with client-side signing.",
+  "url": "https://github.com/oursmemeg-dev/ours-mcp",
+  "readme": "https://oursperp.gitbook.io/ours-documentation",
   "runtime": "node",
   "license": "MIT",
   "logo": "https://ours.meme/apple-touch-icon.png",
-  "author": "muranwirebaugh-cmyk",
+  "author": "oursmemeg-dev",
   "env": {},
   "remotes": [
     {
