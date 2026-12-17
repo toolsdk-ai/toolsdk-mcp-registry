@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/kdp-preflight-mcp",
+  "description": "Zero-dependency MCP server and CLI computing deterministic Amazon KDP paperback cover wrap dimensions, spine width (24-828 pages), inside gutter margins, bleed validation, and royalty estimates.",
+  "url": "https://github.com/xiaomo945/kdp-preflight-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "KDP Preflight MCP"
+}
