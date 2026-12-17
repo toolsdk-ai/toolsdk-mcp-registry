@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "RadarBG Agent Tools",
+  "packageName": "@toolsdk-remote/radarbg-agent-tools",
+  "description": "Hosted Streamable HTTP MCP server exposing 1,100+ deterministic business, EU compliance (VAT/VIES, IBAN, e-invoice), finance, crypto and web-extraction tools with free preview calls and x402 pay-per-call access.",
+  "readme": "https://github.com/Radarbg/radar-mcp-server#readme",
+  "url": "https://github.com/Radarbg/radar-mcp-server",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Radarbg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://radarbg.com/mcp"
+    }
+  ]
+}
