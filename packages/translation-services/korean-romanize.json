@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Korean Romanize",
+  "packageName": "@toolsdk-remote/korean-romanize",
+  "description": "Hosted MCP server that converts Korean Hangul text (addresses, place names, menus, signage) to the official Revised Romanization of Korean (2000). One read-only tool, romanize. Free; no account or API key. Published in the Official MCP Registry as dev.pages.korean-romanize/korean-romanize.",
+  "url": "https://korean-romanize.pages.dev/",
+  "readme": "https://korean-romanize.pages.dev/",
+  "runtime": "node",
+  "author": "GeunwooH",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://korean-romanize.pages.dev/mcp"
+    }
+  ]
+}
