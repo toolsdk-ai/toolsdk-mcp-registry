@@ -1,0 +1,21 @@
+{
+  "name": "ClockCC",
+  "description": "Free, no-key remote MCP server (streamable HTTP) for world time, time zones, DST, holidays, sun times and exchange rates. Registry: com.clockcc/clockcc. Docs: https://clockcc.com/mcp-docs",
+  "homepage": "https://clockcc.com/mcp-docs",
+  "repository": "https://github.com/stagbar-vape/clockcc-mcp",
+  "author": {
+    "name": "stagbar-vape",
+    "email": "keseo.ma@gmail.com",
+    "url": "https://github.com/stagbar-vape"
+  },
+  "license": "MIT",
+  "categories": ["other-tools-and-integrations"],
+  "tags": ["time", "world-clock", "timezone", "dst", "holidays", "sun-times", "exchange-rates", "remote", "free", "no-api-key"],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://clockcc.com/mcp",
+      "auth": { "type": "none" }
+    }
+  ]
+}
