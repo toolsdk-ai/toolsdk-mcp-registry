@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Backspin",
+  "packageName": "@toolsdk-remote/backspin",
+  "description": "Hosted Streamable HTTP MCP server for Backspin. Search live direct employer ATS job postings across 68 hiring platforms (zero LinkedIn or Indeed scraping) with 40 tools, 3 interactive MCP Apps, OAuth 2.1 (PKCE/DCR/CIMD), company hiring dossiers, zero-quota filter sizing, hosted XML/CSV job feeds, and recurring job watchlists.",
+  "url": "https://github.com/854Labs/backspin-mcp",
+  "readme": "https://backspin.io/docs/mcp",
+  "runtime": "node",
+  "logo": "https://backspin.io/icon-512.png",
+  "author": "854 Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.backspin.io/mcp/oauth",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["jobs:read", "account:read", "filters:write", "feeds:write"]
+      }
+    }
+  ]
+}
