@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "Branching Story MCP",
+  "packageName": "branching-story-mcp",
+  "description": "Zero-dependency MCP server exposing the deterministic branching-story-kit story-state kernel and the 2026 Consumer AI Story Continuity Benchmark (597 labeled turns across 10 platforms).",
+  "url": "https://github.com/ouba-studio/branching-story-mcp",
+  "readme": "https://github.com/ouba-studio/branching-story-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "Ouba Studio",
+  "env": {}
+}
