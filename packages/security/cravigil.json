@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "CRAVigil",
+  "packageName": "@toolsdk-remote/cravigil",
+  "description": "Official hosted MCP server for CRAVigil EU Cyber Resilience Act (Article 14) compliance. Validate CycloneDX/SPDX SBOMs against CISA KEV, ENISA EUVD, OSV, and German BSI TR-03183-2 v2.0, evaluate 24h/72h ENISA reporting timelines, and query monitored release ledgers across 5 tools. Anonymous free tier with optional OAuth 2.1 + PKCE.",
+  "url": "https://cravigil.zybric.com",
+  "readme": "https://cravigil.zybric.com/llms.txt",
+  "runtime": "node",
+  "author": "Zybric",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cravigil.zybric.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}

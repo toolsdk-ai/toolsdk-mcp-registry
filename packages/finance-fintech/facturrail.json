@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FacturRail",
+  "packageName": "@toolsdk-remote/facturrail",
+  "description": "Official stateless read-only remote MCP server for FacturRail EU EN 16931 B2B e-invoicing compliance. Validate ZUGFeRD 2.3, Factur-X, and XRechnung 3.0 XML invoices and check German Jan 1, 2027 E-Rechnung mandate rules with zero authentication or data retention.",
+  "url": "https://facturrail.zybric.com",
+  "readme": "https://facturrail.zybric.com/llms.txt",
+  "runtime": "node",
+  "author": "Zybric",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://facturrail.zybric.com/mcp"
+    }
+  ]
+}
