@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Alfred Please",
+  "packageName": "@toolsdk-remote/alfred-please",
+  "description": "Hosted Remote MCP server (5 tools, Streamable HTTP) for searching, reading, and triaging saved X posts, web articles, and spoken Instagram Reel transcripts from Claude, ChatGPT, and Codex. Personal vaults are invite-only during the beta (open Public Library available without signup).",
+  "readme": "https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp",
+  "runtime": "node",
+  "author": "Alfred Please",
+  "logo": "https://alfredplease.app/icon-192.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://beaming-stoat-552.convex.site/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["alfred:read", "alfred:write"]
+      }
+    }
+  ]
+}
