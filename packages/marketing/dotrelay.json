@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "DotRelay",
+  "packageName": "@toolsdk-remote/dotrelay",
+  "description": "Official hosted Streamable HTTP MCP server for DotRelay, an under-2 KB cookie-less edge web analytics and Meta CAPI / TikTok Events API conversion relay platform. Query live visitors, KPIs, UTM campaigns, AI Search referrals, breakdowns, conversion goals, funnels, custom event audits, and Ad Relay health across 13 tools. Requires a DotRelay account and scoped Bearer token (rl_read_..., read-only by default with optional domain-locked goal/funnel creation).",
+  "url": "https://dotrelay.app",
+  "readme": "https://docs.dotrelay.app/docs/guides/agent-mcp-and-audit",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "DotRelay",
+  "logo": "https://dotrelay.app/brand/avatar.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.dotrelay.app/mcp"
+    }
+  ]
+}
