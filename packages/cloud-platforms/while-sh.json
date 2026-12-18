@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "while.sh",
   "packageName": "@toolsdk-remote/sh-while-while",
-  "description": "Deploys the tools people build with Claude or ChatGPT, and they choose who to share them with: their team, a client or a supplier with a link and a password, or everyone. Each tool has its PostgreSQL database backed up every day, storage and scheduled jobs. Hosted in France. No account needed to try it; sign-in when a call needs one.",
+  "description": "while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules.",
   "url": "https://github.com/while-sh/while",
   "readme": "https://while.sh/en/docs/get-started/connect-your-agent/",
   "logo": "https://while.sh/icon-light.png",
