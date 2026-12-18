@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Hotels and Pets",
+  "packageName": "@toolsdk-remote/hotelsandpets",
+  "description": "Free, read-only search of pet friendly US hotels from Hotels and Pets: about 2,200 hotels in 120 towns, each published pet policy read into pet fee, weight limit, pets per room and cat rule. Find hotels that fit your pets, compare them, summarise a town or see how a chain treats pets; every result links to the hotel's page. Tools: search_pet_friendly_hotels, get_hotel, compare_hotels, list_cities, get_city_summary, get_brand_pet_policy. No authentication.",
+  "url": "https://github.com/williamhsu/hotelsandpets-mcp",
+  "readme": "https://github.com/williamhsu/hotelsandpets-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/williamhsu/hotelsandpets-mcp/main/logo.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "Hotels and Pets",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.hotelsandpets.com/mcp"
+    }
+  ]
+}
