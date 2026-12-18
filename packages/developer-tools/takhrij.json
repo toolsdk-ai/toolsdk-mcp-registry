@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "key": "takhrij",
+  "name": "takhrij",
+  "packageName": "ghcr.io/codercor/takhrij",
+  "description": "Offline deterministic Rust/WASM citation verifier and hallucination guardrail over 6,236 Quranic verses, 14,982 lossless classical Arabic hadiths (Bukhari, Muslim, Nawawi 40), and 75 Open Mawdu'at advisories via 10 read-only stdio MCP tools.",
+  "url": "https://github.com/codercor/takhrij",
+  "readme": "https://github.com/codercor/takhrij#readme",
+  "runtime": "docker",
+  "binArgs": ["run", "--rm", "-i", "ghcr.io/codercor/takhrij:2.5.0"],
+  "license": "MIT",
+  "env": {}
+}
