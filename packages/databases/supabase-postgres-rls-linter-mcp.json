@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/supabase-postgres-rls-linter-mcp",
+  "description": "Zero-dependency MIT MCP server and Apify PPE Actor linting PostgreSQL and Supabase .sql migrations for missing RLS, USING (true) leaks, unindexed auth.uid() initPlan bottlenecks, and lock-heavy DDL.",
+  "url": "https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "Supabase Postgres RLS Linter MCP"
+}
