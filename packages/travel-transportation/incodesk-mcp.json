@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "IncoDesk Trade Compliance & Sourcing MCP",
+  "packageName": "@toolsdk-remote/incodesk-mcp",
+  "description": "Local-first international trade compliance and China sourcing MCP server by ChinaBrandPath (Jinhua Wozan Technology Co., Ltd.) providing deterministic WCO HS6 tariff lookup, 18-digit China USCC corporate verification, Incoterms 2020 DDP/CIF/FOB landed-cost modeling, and ISO 2859-1 AQL inspection tools.",
+  "url": "https://github.com/yinghang815-create/incodesk-mcp",
+  "readme": "https://github.com/yinghang815-create/incodesk-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://incodesk.com/api/mcp"
+    }
+  ]
+}
