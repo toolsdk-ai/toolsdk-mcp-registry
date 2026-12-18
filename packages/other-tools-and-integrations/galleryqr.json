@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "GalleryQR",
+  "packageName": "@toolsdk-remote/galleryqr",
+  "description": "Create event QR photo galleries for birthdays, quinceaneras, corporate events and reunions, design printable QR signs, search and organize guest uploads, moderate the photo wall, and sync originals to Google Drive, OneDrive or Dropbox. OAuth 2.1 with Dynamic Client Registration; includes 5 test uploads before an optional $39 one-time host unlock.",
+  "url": "https://galleryqr.com/for-agents",
+  "readme": "https://galleryqr.com/for-agents",
+  "logo": "https://galleryqr.com/brand-icons/gallery/icon-192.png",
+  "author": "GOODNUF LLC",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://galleryqr.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["openid", "profile", "email", "offline_access"]
+      }
+    }
+  ]
+}
