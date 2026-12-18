@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "HUMANOIDS.ORG: Robotics Database & Engineering",
+  "packageName": "@toolsdk-remote/humanoids",
+  "description": "Zero-auth remote Streamable HTTP MCP server (humanoids.org/api/mcp, 36 tools) for the HUMANOIDS.ORG robotics database: 1,640 robotics companies, 66 humanoid robot dossiers, 1,619 datasheet-verified parts and SKUs, joint actuator, battery pack and wiring sizing calculators, BOM audits, and fleet ROI/TCO models.",
+  "url": "https://github.com/FlicLabs/humanoids-mcp",
+  "readme": "https://github.com/FlicLabs/humanoids-mcp#readme",
+  "logo": "https://raw.githubusercontent.com/FlicLabs/humanoids-mcp/main/assets/icon.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "FlicLabs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://humanoids.org/api/mcp"
+    }
+  ]
+}
