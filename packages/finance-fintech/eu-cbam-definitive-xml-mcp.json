@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "eu-cbam-definitive-xml-mcp",
+  "name": "EU CBAM Definitive XML MCP",
+  "description": "Deterministic MCP server validating EU CBAM Definitive Registry XML (Reg EU 2026/1740), EORI syntax, 8-10 digit CN/TARIC codes, and complex-goods precursor emissions.",
+  "url": "https://github.com/xiaomo945/eu-cbam-definitive-xml-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
