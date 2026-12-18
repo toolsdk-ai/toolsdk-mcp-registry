@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "CompBond US Workers' Comp & Surety Bond Data",
+  "packageName": "@toolsdk-remote/com-compbond-us-wc-surety",
+  "description": "Read-only statutory reference MCP server covering all 50 US states: workers' comp class codes, EMR/audit math, surety bond limits, BLS QCEW/SOII open datasets (CC BY 4.0), and live eCFR/FMCSA/WA/TX .gov proxies. Zero auth.",
+  "url": "https://github.com/compbond/compbond-open-data",
+  "readme": "https://compbond.com/developers",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "logo": "https://compbond.com/logo.png",
+  "author": "CompBond",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://compbond.com/api/mcp"
+    }
+  ]
+}
