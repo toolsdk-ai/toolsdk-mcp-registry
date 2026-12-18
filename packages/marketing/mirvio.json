@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Mirvio: Cloud Video & Audio Ad-Creative Tools",
+  "packageName": "@toolsdk-remote/ai-mirvio-cloud-video-tools",
+  "description": "Hosted stateless Streamable HTTP MCP server (v1.1.1, 7 tools, 9 cloud operations) for video and audio ad-creative processing: aspect-ratio reframe, compression, metadata replacement, Creative Mesh, Audio Mesh, thumbnails, audio split, and video/audio join. 5 free cloud outputs (no card); paid plans via Whop.",
+  "url": "https://mirvio.ai/mcp",
+  "readme": "https://mirvio.ai/mcp",
+  "logo": "https://mirvio.ai/icon.svg",
+  "runtime": "node",
+  "author": "Mirvio",
+  "env": {
+    "MIRVIO_MCP_TOKEN": {
+      "description": "Personal Mirvio MCP bearer token (Authorization: Bearer <MIRVIO_MCP_TOKEN>) created in Account settings.",
+      "required": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mirvio.ai/api/mcp"
+    }
+  ]
+}
