@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "LaunchShield Website Security & GEO Auditor MCP",
+  "packageName": "launchshield-mcp",
+  "description": "Zero-dependency MCP server for deterministic 25-point website security, secret-leak hygiene, Stripe/Creem payment-approval readiness, EAA/WCAG accessibility, and AI Search GEO (llms.txt) audits with 0 LLM tokens and live SVG score badges.",
+  "url": "https://github.com/iix-ai/launchshield-mcp",
+  "readme": "https://github.com/iix-ai/launchshield-mcp/blob/main/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {
+    "LAUNCHSHIELD_UNLOCK_KEY": {
+      "description": "Optional unlock key from https://audit.ii-x.com (works without any key for unlimited free 25-point website audits, shareable report URLs, and SVG score badges).",
+      "required": false
+    }
+  }
+}
