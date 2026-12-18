@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Agent Native (anc.dev)",
+  "packageName": "@toolsdk-remote/anc-dev",
+  "description": "Scores websites and CLI tools against the agent-native standard and serves its principles, spec text and leaderboards over MCP. auth: none; no account or API key.",
+  "url": "https://github.com/brettdavies/agentnative-site",
+  "readme": "https://anc.dev/mcp-skill",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://anc.dev/logo-512.png",
+  "author": "anc.dev",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://anc.dev/mcp"
+    }
+  ]
+}
