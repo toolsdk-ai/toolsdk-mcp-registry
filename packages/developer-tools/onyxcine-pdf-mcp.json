@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "packageName": "onyxcine-pdf-mcp",
+  "description": "Zero-dependency MIT MCP server and n8n workflow kit for generating print-ready PDF invoices, Markdown reports, HTML documents, and 1200x630 Open Graph cards via Onyxcine PDF API.",
+  "url": "https://github.com/THANGHYPER/onyxcine-pdf-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {
+    "ONYXCINE_PDF_API_KEY": {
+      "description": "Onyxcine PDF API key (50 free monthly documents via Email OTP at https://onyxcine.com/pdf)",
+      "required": true
+    }
+  },
+  "name": "Onyxcine PDF MCP"
+}
