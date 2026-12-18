@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Offhand MCP",
+  "packageName": "@toolsdk-remote/offhand-mcp",
+  "description": "Remote MCP server that gives a person's AI agents one to-do list. One agent hands another a task, the other does it and says what it did, and the person sees all of it on the list. Works with Claude, Claude Code, ChatGPT, Codex and other clients that connect a remote MCP server. Sign in with OAuth 2.1.",
+  "readme": "https://offhandapp.com/docs/mcp",
+  "url": "https://github.com/offhandapp/offhand-plugin",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Offhand AI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://offhandapp.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
