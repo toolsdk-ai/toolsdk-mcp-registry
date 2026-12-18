@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "RZLT",
   "packageName": "@toolsdk-remote/rzlt",
-  "description": "Official RZLT remote MCP server: ask RZLT, an AI-native growth and marketing agency, about its services, case studies and writing, check whether a company is a fit, run a free AI-readiness check on any website, and send RZLT a message after the user approves the text. No sign-in.",
+  "description": "Official RZLT remote MCP server. Your free MCP for AI marketing. Free GEO & AEO checks, inside your AI assistant: see what ChatGPT, Claude, Perplexity and AI agents can read on any website, get a score out of 100 and the fixes that matter most, and the full fix list by email. Also answers about RZLT, an AI-native growth and marketing agency: services, case studies, writing, a fit check and booking a call. 9 tools; the two that send something (the report by email, a message to RZLT) only do so with the user's OK. No sign-in.",
   "readme": "https://github.com/therzlt/rzlt-mcp#readme",
   "url": "https://mcp.rzlt.io",
   "runtime": "node",
@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.rzlt.io/mcp"
+      "url": "https://mcp.rzlt.io/mcp?src=toolsdk"
     }
   ]
 }
