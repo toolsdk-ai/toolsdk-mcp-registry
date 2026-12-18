@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "StoreMundi MCP",
+  "packageName": "@toolsdk-remote/storemundi",
+  "description": "European ecommerce intelligence for AI agents: search webshops by country, ecommerce platform and installed technologies, enrich company domains, find lookalike stores and track technology changes and platform migrations.",
+  "url": "https://github.com/storemundi/storemundi-mcp",
+  "readme": "https://storemundi.eu/api-docs/mcp/",
+  "runtime": "node",
+  "author": "StoreMundi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://storemundi.eu/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "api"
+        ]
+      }
+    }
+  ]
+}
