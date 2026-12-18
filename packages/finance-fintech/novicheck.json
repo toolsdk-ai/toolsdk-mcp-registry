@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "NoviCheck",
+  "packageName": "@toolsdk-remote/novicheck",
+  "description": "Official hosted MCP server for NoviCheck: on-chain rug alarms for Pump.fun (Solana) and Flap (BNB Chain) tokens, such as first-block bundles, linked wallet clusters, volume bots and dev wallet sells, real versus fake volume, holders, evidence-backed labels for up to 100 Solana wallets, Merkle proofs of each label and a live alarm feed. Six read-only tools; works without a key, an optional X-API-Key header makes the alarm feed live.",
+  "url": "https://github.com/b-turi/novicheck-api",
+  "readme": "https://novicheck.com/api",
+  "runtime": "node",
+  "logo": "https://raw.githubusercontent.com/b-turi/novicheck-api/main/assets/novicheck-logo-400.png",
+  "author": "NoviCheck",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://novicheck.com/mcp"
+    }
+  ]
+}
