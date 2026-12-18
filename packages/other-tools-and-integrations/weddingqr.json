@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "WeddingQR",
+  "packageName": "@toolsdk-remote/weddingqr",
+  "description": "Create wedding QR photo galleries, design printable signs, search and organize guest photos and videos, run a moderated wedding photo wall, check guestbook notes, and connect Google Drive, OneDrive or Dropbox to keep originals. OAuth 2.1 with Dynamic Client Registration; includes 5 test uploads before an optional $39 one-time host unlock.",
+  "url": "https://weddingqr.app/for-agents",
+  "readme": "https://weddingqr.app/for-agents",
+  "logo": "https://weddingqr.app/brand-icons/wedding/icon-192.png",
+  "author": "GOODNUF LLC",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://weddingqr.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["openid", "profile", "email", "offline_access"]
+      }
+    }
+  ]
+}
