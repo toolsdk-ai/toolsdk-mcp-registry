@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Milk & Minutes Baby Feeding Log & Stash",
+  "packageName": "@toolsdk-remote/milk-and-minutes-family",
+  "description": "Summarize baby feeding logs and trends in ChatGPT or Claude using OAuth 2.1 with PKCE. Source records stay read-only. Freezer inventory with Pro, plus private PDF/CSV reports with Pro.",
+  "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://parentingsuite-cardin.web.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ],
+  "readme": "https://milkandminutes.com/ai-assistant",
+  "author": "Cardin LLC"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Milk & Minutes Baby Feeding & Milk Storage Calculators",
+  "packageName": "@toolsdk-remote/milk-and-minutes-calculators",
+  "description": "Free calculators for CDC milk storage guidance, AAP feeding guidance, freezer stash coverage, illustrative pumping timetables and editorial wake-window estimates. No authentication required.",
+  "url": "https://github.com/RyanCardin15/milk-and-minutes-mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://milkandminutes.com/api/mcp"
+    }
+  ],
+  "readme": "https://milkandminutes.com/ai-assistant",
+  "author": "Cardin LLC"
+}
