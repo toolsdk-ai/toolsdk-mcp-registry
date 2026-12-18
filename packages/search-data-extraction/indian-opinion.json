@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Indian Opinion",
+  "packageName": "@toolsdk-remote/indian-opinion",
+  "description": "Search news briefs from 600+ Indian outlets, compare coverage and retrieve links to original reporting.",
+  "url": "https://github.com/IndianOpinion/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indianopinion.org/mcp"
+    }
+  ]
+}
