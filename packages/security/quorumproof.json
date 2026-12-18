@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "QuorumProof",
+  "packageName": "@toolsdk-remote/quorumproof",
+  "description": "Official read-only Streamable HTTP MCP server for deterministic zero-LLM verification: live domain DNS/DMARC/SPF/CAA/DNSSEC posture audits, C# vs SQL Server banker's rounding drift checks, and AWS RDS/SQL Extended Support calculators.",
+  "readme": "https://quorumproof.com/docs/",
+  "runtime": "node",
+  "author": "QuorumProof",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://quorumproof.com/mcp"
+    }
+  ]
+}
