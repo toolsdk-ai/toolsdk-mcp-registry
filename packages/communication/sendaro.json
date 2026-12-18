@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Sendaro",
+  "packageName": "@toolsdk-remote/sendaro",
+  "description": "Send transactional email and read message status through Sendaro's hosted MCP server or the npm package sendaro-mcp. A person approves every send. Pro plan required.",
+  "url": "https://sendaro.email/agents",
+  "readme": "https://sendaro.email/agents",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sendaro.email/api/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}

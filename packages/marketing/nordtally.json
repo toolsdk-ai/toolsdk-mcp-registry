@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Nordtally",
+  "packageName": "@toolsdk-remote/nordtally",
+  "description": "Read-only cookieless web analytics: list sites and read totals, time series and breakdowns through Nordtally's hosted MCP server with OAuth or an API key. Available on all plans.",
+  "url": "https://nordtally.com/docs/mcp",
+  "readme": "https://nordtally.com/docs/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.nordtally.com/api/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
