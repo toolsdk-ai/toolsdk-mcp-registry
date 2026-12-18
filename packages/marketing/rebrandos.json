@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "ReBrandOS",
+  "packageName": "@toolsdk-remote/rebrandos",
+  "description": "Reads a client's brand book, saves and checks social media drafts, renders carousels, creates client approval links, and schedules posts after the user approves the exact plan. Requires a ReBrandOS account.",
+  "url": "https://www.rebrandos.com/docs/mcp",
+  "readme": "https://www.rebrandos.com/docs/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ops.rebrandos.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
