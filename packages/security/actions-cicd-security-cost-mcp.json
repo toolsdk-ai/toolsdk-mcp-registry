@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/actions-cicd-security-cost-mcp",
+  "description": "Zero-dependency MIT MCP server and Apify PPE Actor auditing GitHub Actions workflows for unpinned mutable tags, pull_request_target injections, write-all scopes, and macOS 10x runner burn.",
+  "url": "https://github.com/xiaomo945/actions-cicd-security-cost-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "Actions CI/CD Security & Cost MCP"
+}
