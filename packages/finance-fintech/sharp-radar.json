@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Sharp Radar",
+  "packageName": "@toolsdk-remote/moni-sharp-radar",
+  "description": "Polymarket whale-cluster, liquidity-shock, and UMA Optimistic Oracle dispute/challenge-window scanner MCP server. Exposes free get_sharp_signals and get_uma_disputes tools plus optional Pro get_pro_signals with full wallets and filters.",
+  "url": "https://github.com/adityawirawan002/sharp-radar",
+  "readme": "https://sharp.monis.dpdns.org/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sharp.monis.dpdns.org/mcp"
+    }
+  ]
+}

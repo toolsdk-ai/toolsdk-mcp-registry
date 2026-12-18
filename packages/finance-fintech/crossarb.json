@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "CrossArb",
+  "packageName": "@toolsdk-remote/moni-crossarb",
+  "description": "Polymarket vs Kalshi cross-venue prediction market arbitrage and fee-adjusted Dutch-book spread scanner MCP server with strict structured event matching. Exposes free get_cross_venue_spreads and search_matched_markets tools plus optional Pro tool.",
+  "url": "https://github.com/adityawirawan002/crossarb",
+  "readme": "https://arb.monis.dpdns.org/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arb.monis.dpdns.org/mcp"
+    }
+  ]
+}

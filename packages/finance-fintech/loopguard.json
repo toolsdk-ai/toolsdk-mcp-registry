@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "LoopGuard",
+  "packageName": "@toolsdk-remote/moni-loopguard",
+  "description": "Pendle v2 fixed-yield PT (Ethereum, Base, Arbitrum) and Morpho Blue lending utilization & 3x/5x leveraged loop-APR intelligence MCP server. Exposes free get_yield_opportunities and check_loop_safety tools plus optional Pro tool.",
+  "url": "https://github.com/adityawirawan002/loopguard",
+  "readme": "https://yield.monis.dpdns.org/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yield.monis.dpdns.org/mcp"
+    }
+  ]
+}
