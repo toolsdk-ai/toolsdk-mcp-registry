@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Moordeck",
+  "packageName": "@toolsdk-remote/moordeck",
+  "description": "Local-first isolated Chromium browser workspaces for AI agents, QA, and teams. Hosted stateless Streamable HTTP MCP server exposing 5 read-only tools (proxy IP purity check, AI region readiness, signed release lookup, plan estimation, and Local API guide) with zero sign-in required, plus a 12-tool local Zero-CDP Native IPC desktop MCP at http://127.0.0.1:9112/mcp.",
+  "url": "https://moordeck.com/ai",
+  "readme": "https://moordeck.com/skill.md",
+  "runtime": "node",
+  "author": "Moordeck",
+  "logo": "https://moordeck.com/logo512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moordeck.com/mcp"
+    }
+  ]
+}
