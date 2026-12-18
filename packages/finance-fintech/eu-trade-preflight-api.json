@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/eu-trade-preflight-api",
+  "description": "Zero-dependency MIT MCP server and Cloudflare Worker OpenAPI 3.1 validator for German XRechnung EN 16931 XML invoices, EUDR GeoJSON polygons, and EU Battery DPP GS1 Digital Links.",
+  "url": "https://github.com/xiaomo945/eu-trade-preflight-api",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "EU Trade Preflight API & MCP"
+}
