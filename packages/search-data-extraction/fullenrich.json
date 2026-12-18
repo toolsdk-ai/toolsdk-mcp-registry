@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "FullEnrich",
+  "packageName": "@toolsdk-remote/fullenrich",
+  "description": "Official hosted MCP server for FullEnrich, the B2B contact enrichment platform. Search people and companies, enrich verified work emails and phone numbers through a waterfall of 20+ data providers, check credits and export results to CSV. Requires a FullEnrich account; sign in with OAuth 2.1, no API key needed.",
+  "url": "https://github.com/FullEnrich/fullenrich-mcp",
+  "readme": "https://github.com/FullEnrich/fullenrich-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/FullEnrich/fullenrich-mcp/main/assets/fullenrich-icon.png",
+  "author": "FullEnrich",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fullenrich.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
