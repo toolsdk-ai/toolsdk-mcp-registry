@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Grades.com Reviews MCP",
+  "packageName": "@toolsdk-remote/grades-reviews-mcp",
+  "description": "Official hosted MCP server for Grades.com review management. Reads and searches a business's reviews across sites and locations, drafts replies and posts the ones the user confirms (where the review site supports replies), and covers review requests, review pages, widgets, competitors and what AI assistants say about the business. Needs a Grades.com account; sign in with OAuth 2.1.",
+  "url": "https://github.com/smart-sites/grades-reviews-mcp",
+  "readme": "https://github.com/smart-sites/grades-reviews-mcp#readme",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "author": "Grades.com",
+  "logo": "https://www.grades.com/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.grades.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
