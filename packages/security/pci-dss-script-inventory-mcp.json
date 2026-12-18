@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/pci-dss-script-inventory-mcp",
+  "description": "Zero-dependency MIT MCP server auditing PCI DSS v4.0.1 Req 6.4.3 script inventory & SRI, Req 11.6.1 CSP headers, and Req 12.3.4 EOL package dependencies.",
+  "url": "https://github.com/xiaomo945/pci-dss-script-inventory-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "PCI DSS Script Inventory MCP"
+}
