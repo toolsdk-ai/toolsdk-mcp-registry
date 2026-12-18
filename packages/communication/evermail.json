@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Evermail",
+  "packageName": "@toolsdk-remote/evermail",
+  "description": "Official hosted MCP server for Evermail. Search, read, analyze, and export uploaded Outlook PST/OST, Apple Mail and Thunderbird MBOX, EML, and Google Takeout email archives across 9 tools (7 read-only, 2 additive non-destructive).",
+  "readme": "https://www.evermail.ai/integrations/mcp",
+  "runtime": "node",
+  "author": "Evermail",
+  "logo": "https://raw.githubusercontent.com/kallehiitola/evermail-mcp/main/icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.evermail.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:export"]
+      }
+    }
+  ]
+}
