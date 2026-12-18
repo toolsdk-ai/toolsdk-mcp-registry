@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "UIDesignMD",
+  "packageName": "@toolsdk-remote/uidesignmd",
+  "description": "Read-only UI engineering and DESIGN.md MCP server providing 84 MIT-licensed real-world design systems, 156 interactive UI/UX guides, 22,461 open-source SVG icons, contrast/code auditing, and 4 browser-gate UX checks across 32 tools. Free Streamable HTTP endpoint with no authentication required.",
+  "url": "https://github.com/knowhyai/uidesignmd",
+  "readme": "https://uidesignmd.com/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "UIDesignMD",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uidesignmd.com/api/mcp"
+    }
+  ]
+}
