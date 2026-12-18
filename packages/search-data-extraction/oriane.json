@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Oriane",
+  "packageName": "@toolsdk-remote/oriane",
+  "description": "Search indexed Instagram, TikTok and YouTube posts, reels, shorts, carousels and creators by visuals, speech transcript, on-screen text and caption, or acquire named accounts and posts live on demand. Credit-metered hosted MCP server.",
+  "url": "https://github.com/oriane-xyz/agent-kit",
+  "readme": "https://github.com/oriane-xyz/agent-kit/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/oriane-xyz/agent-kit/main/images/logo.png",
+  "runtime": "node",
+  "author": "Oriane",
+  "license": "MIT-0",
+  "env": {
+    "ORIANE_APIKEY": {
+      "description": "Oriane API key sent as Authorization: Bearer <ORIANE_APIKEY>. Sign up at https://app.oriane.xyz/signup?utm_source=toolsdk&utm_medium=distribution",
+      "required": true,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://connect.oriane.xyz/mcp"
+    }
+  ]
+}
