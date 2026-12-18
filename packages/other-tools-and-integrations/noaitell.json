@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "NoAITell",
+  "packageName": "@toolsdk-remote/noaitell",
+  "description": "Zero-auth Streamable HTTP MCP server with 14 stateless tools for auditing AI writing patterns across 7 languages, stripping invisible Unicode characters, normalizing punctuation/markdown, analyzing readability cadence, and generating style-guide cleanup prompts. Free public endpoint with no authentication required.",
+  "url": "https://github.com/knowhyai/noaitell",
+  "readme": "https://noaitell.com/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "NoAITell",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://noaitell.com/api/mcp"
+    }
+  ]
+}
