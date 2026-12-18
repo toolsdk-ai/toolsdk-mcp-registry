@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/eu-ppwr-box-empty-space-mcp",
+  "description": "Zero-dependency MIT MCP server and Apify PPE Actor computing EU PPWR (Regulation 2025/40) Article 24 50% empty-space void ratios and optimal 3D shipping cartons.",
+  "url": "https://github.com/xiaomo945/eu-ppwr-box-empty-space-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "EU PPWR Empty Space Optimizer MCP"
+}
