@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Mimon",
+  "packageName": "@toolsdk-remote/mimon-mcp",
+  "description": "Mimon's hosted MCP server for coordinated Creator launches for software on X. Brands follow their launches, results and Creators and set up launches; Creators see their offers, posts and earnings and hand in their post link. Never moves money, posts to X or writes a Creator's post. Requires a Mimon account.",
+  "url": "https://github.com/Codehagen/mimon-agent",
+  "readme": "https://getmimon.com/agents",
+  "runtime": "node",
+  "author": "Mimon",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getmimon.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
