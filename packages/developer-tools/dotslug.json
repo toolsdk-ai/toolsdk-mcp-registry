@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "Dotslug",
   "packageName": "@toolsdk-remote/dotslug",
-  "description": "Hosted Streamable HTTP MCP server for instant domain availability (30 curated TLDs plus any valid ICANN TLD), 30 developer/creator/social handles with honest 3-state verdicts, and neutral 6-registrar 3-year total cost pricing with zero affiliate links. Unauthenticated calls include a 15-unit/24h Core trial; extended presets, larger batches, and Deep Social use an optional Bearer API key from dotslug.com/account.",
+  "description": "Hosted Streamable HTTP MCP server for instant domain availability (30 curated TLDs plus any valid ICANN TLD), 30 developer/creator/social handles with honest 3-state verdicts, and neutral 7-registrar 3-year total cost pricing with zero affiliate links. Unauthenticated calls include a 15-unit/24h Core trial; extended presets, larger batches, and Deep Social use an optional Bearer API key from dotslug.com/account.",
   "url": "https://dotslug.com/mcp-server",
   "readme": "https://dotslug.com/llms.txt",
   "runtime": "node",
