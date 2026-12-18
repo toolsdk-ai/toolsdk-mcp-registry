@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/eu-cra-sbom-enisa-mcp",
+  "description": "Zero-dependency MIT MCP server and Apify PPE Actor auditing CycloneDX/SPDX SBOM gaps and Article 14 ENISA 24h/72h/14d reporting timelines under EU Cyber Resilience Act (Regulation 2024/2847).",
+  "url": "https://github.com/xiaomo945/eu-cra-sbom-enisa-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "EU CRA SBOM & ENISA Auditor MCP"
+}
