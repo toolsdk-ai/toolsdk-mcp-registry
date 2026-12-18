@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Shuffle",
+  "packageName": "@toolsdk-remote/shuffle-mcp",
+  "description": "Turn photos into a video with AI, review the caption and automatically cross-post approved content to Instagram, TikTok, YouTube and more. Publish now or schedule for later. AI generation uses credits.",
+  "url": "https://github.com/cherry-nft/shuffle-mcp",
+  "readme": "https://www.textshuffle.com/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.addshuffle.com/api/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
