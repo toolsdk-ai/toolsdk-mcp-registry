@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Perfloop",
+  "packageName": "@toolsdk-remote/perfloop",
+  "description": "Official remote MCP server for Perfloop. Finds and proves performance improvements, concurrency and correctness bugs, and (on Pro and Enterprise once enabled) security flaws across repositories.",
+  "url": "https://perfloop.ai",
+  "readme": "https://perfloop.ai/docs/work/mcp",
+  "runtime": "node",
+  "author": "Perfloop",
+  "logo": "https://perfloop.ai/perfloop-apple-touch-icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.perfloop.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
