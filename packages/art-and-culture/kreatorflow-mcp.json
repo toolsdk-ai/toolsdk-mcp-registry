@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "KreatorFlow",
+  "packageName": "@toolsdk-remote/kreatorflow-mcp",
+  "description": "Hosted MCP server that makes AI videos, images, voiceovers, music, sound effects and lip sync in the user's own KreatorFlow account, with templates, saved characters and a free 3D shot planner. Generations use the account's plan credits.",
+  "url": "https://github.com/stevensons-28/kreatorflow-mcp",
+  "readme": "https://github.com/stevensons-28/kreatorflow-mcp#readme",
+  "runtime": "node",
+  "author": "KreatorFlow",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kreatorflow.ai/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
