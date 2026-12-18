@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Drug Patent Expiration Tracker by Ghost Reports",
+  "packageName": "@toolsdk-remote/drug-patent-cliffs",
+  "description": "Hosted remote MCP server and JSON API for US drug and biologic patent and exclusivity expiry dates, Paragraph IV certifications and a computed cliff date per FDA application, built from the FDA Orange Book, Purple Book and Paragraph IV files, with source file dates and SHA-256 hashes. Tools: search_drugs, get_drug, list_cliffs, get_changes. Free tier of 10 calls a day without a key.",
+  "url": "https://cliffs.ghostreports.com/?utm_source=toolsdk-registry-cliffs",
+  "readme": "https://github.com/ghostreports/drug-patent-cliffs#readme",
+  "runtime": "node",
+  "author": "Ghost Reports",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cliffs.ghostreports.com/mcp"
+    }
+  ]
+}
