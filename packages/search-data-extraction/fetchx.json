@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "FetchX",
+  "packageName": "@toolsdk-remote/fetchx",
+  "description": "Hosted FetchX Studio MCP server. Fetch a public web page as HTML, markdown, text, links or a screenshot, read a page into JSON, and fetch up to 100 URLs as one batch. FetchX starts with plain HTTP and moves to proxies and a browser when a site needs it. Studio crawler-building tools need no sign-in; page-reading tools use OAuth sign-in or a FetchX API key.",
+  "url": "https://github.com/karthikbala/FetchX",
+  "readme": "https://fetchx.ai/docs/mcp",
+  "runtime": "node",
+  "author": "FetchX",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fetchx.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
