@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Bond Clean Brisbane",
+  "packageName": "@toolsdk-remote/bond-clean-brisbane",
+  "description": "Zero-auth public MCP server estimating 2026 GST-inclusive Brisbane bond cleaning AUD pricing bands, cleaner hours, and Queensland RTA Form 14a add-on scopes.",
+  "readme": "https://github.com/jeremy665/brisbane-bond-cleaning-benchmarks#live-hosted-mcp--a2a-server",
+  "runtime": "node",
+  "author": "Bond Clean Brisbane",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bondcleanbrisbane.com/api/v1/mcp"
+    }
+  ]
+}
