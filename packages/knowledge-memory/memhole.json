@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "memhole",
+  "packageName": "memhole",
+  "description": "Local hybrid search (BM25 + local EmbeddingGemma-300M vectors + cross-encoder reranking) over raw Claude Code, Codex, Antigravity, pi, and opencode chat transcripts, local notes, and PDFs. One local SQLite file, zero write-time LLM, no account or API key.",
+  "url": "https://github.com/nanafy/memhole",
+  "readme": "https://github.com/nanafy/memhole#readme",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "env": {}
+}
