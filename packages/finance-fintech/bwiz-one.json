@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "BWiz ONE",
+  "packageName": "@toolsdk-remote/bwiz-one",
+  "description": "Official hosted MCP server for BWiz ONE, a Swedish business system for small companies: bookkeeping, invoicing, payroll, projects/time reporting and CRM. Requires a BWiz ONE API key sent as a Bearer token.",
+  "url": "https://one.bwiz.se",
+  "readme": "https://one.bwiz.se/mcp-docs",
+  "runtime": "node",
+  "author": "BWiz AB",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://one.bwiz.se/mcp"
+    }
+  ]
+}
