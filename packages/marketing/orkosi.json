@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Orkosi",
+  "packageName": "@toolsdk-remote/orkosi",
+  "description": "Run the marketing of a website you already have (search audit, social posts, blog, ads, e-mail) and build, deploy and host web apps from plain-language tasks.",
+  "url": "https://github.com/Orkosi/orkosi-mcp",
+  "readme": "https://github.com/Orkosi/orkosi-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Orkosi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://orkosi.com/api/v1/public/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
