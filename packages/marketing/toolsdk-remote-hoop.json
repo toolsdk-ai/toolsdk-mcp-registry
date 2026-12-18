@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Hoop AI",
+  "packageName": "@toolsdk-remote/hoop",
+  "description": "Read-only Meta, Google, TikTok and LinkedIn Ads campaign data via Hoop AI: performance, diagnosis and forecasts. 12 read-only tools. OAuth.",
+  "readme": "https://hoopai.com.br/conectar-ia",
+  "url": "https://hoopai.com.br/conectar-ia",
+  "runtime": "node",
+  "logo": "https://hoopai.com.br/logo.png",
+  "author": "Hoop AI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.hoopai.com.br/mcp"
+    }
+  ]
+}
