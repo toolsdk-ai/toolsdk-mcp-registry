@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "DoraFolio",
+  "packageName": "@toolsdk-remote/dorafolio",
+  "description": "Official hosted MCP server for DoraFolio EU DORA Register of Information (ITS 2024/2956) compliance. Validate xBRL-CSV schemas, explain EBA/NCA rejection codes (Error 103, 703, 714, 720, 808, 809, R805, R807), and check live GLEIF LEI records across 5 tools. Anonymous free tier with optional OAuth 2.1 + PKCE.",
+  "url": "https://dorafolio.zybric.com",
+  "readme": "https://dorafolio.zybric.com/llms.txt",
+  "runtime": "node",
+  "author": "Zybric",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dorafolio.zybric.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
