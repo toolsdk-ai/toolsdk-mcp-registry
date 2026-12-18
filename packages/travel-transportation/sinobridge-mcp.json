@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "SinoBridge China Used Cars & EV Export",
+  "packageName": "@toolsdk-remote/sinobridge-mcp",
+  "description": "Demand-driven sourcing catalog and read-only MCP server for China used cars, EVs (BYD), heavy trucks (HOWO, Shacman), and excavators (Sany, XCMG) with live EXW USD pricing, shipping transit estimates, and 80/20 escrow rules.",
+  "url": "https://github.com/luoxiafeng-1990/sinobridge-mcp",
+  "readme": "https://github.com/luoxiafeng-1990/sinobridge-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trade.highgogo.uk/api/mcp"
+    }
+  ]
+}
