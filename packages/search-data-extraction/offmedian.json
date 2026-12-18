@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "OffMedian",
+  "packageName": "@toolsdk-remote/offmedian",
+  "description": "Read-only bilingual (EN + ZH) hosted MCP for X (Twitter) outlier post detection, 30d/60d/90d creator reach benchmarks, rising topics, daily digests, AI works, perks, and opportunities. Discovery (initialize, tools/list) is open; tool calls need a personal om_live_ API key from a free OffMedian account.",
+  "url": "https://github.com/offmedian/offmedian-mcp",
+  "readme": "https://offmedian.com/agent",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "OffMedian / Kai",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://offmedian.com/mcp"
+    }
+  ]
+}
