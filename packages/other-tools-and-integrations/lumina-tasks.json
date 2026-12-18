@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Lumina Tasks",
+  "packageName": "@toolsdk-remote/lumina-tasks",
+  "description": "Adds tasks, habits, notes and Google Calendar events to a Lumina account, reads the day, searches and checks off tasks, and reads and links notes.",
+  "url": "https://lumina-app.me/en/ai",
+  "readme": "https://lumina-app.me/en/ai",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lumina-app.me/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
