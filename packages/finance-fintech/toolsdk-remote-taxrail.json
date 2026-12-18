@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "TaxRail",
   "packageName": "@toolsdk-remote/taxrail",
-  "description": "Pre-execution US (IRS 1099-DA, Form 8949, HIFO/SpecID, tax-loss harvesting) and Brazil (Lei 14.754, R$35k rule, Lucro Real) crypto & DeFi tax optimization, Aave v3 borrow-vs-sell, and 0x/CoW/Jupiter swap calldata. Free simulation previews; paid unlocks and micro-checks settle via x402 v2 Base USDC. Tools: check_tax_impact, compare_borrow_vs_sell, classify_deductible_expense, unlock_tax_plan, scan_wallet_tlh, pre_trade_check, check_br_35k_status.",
+  "description": "Pre-execution US (IRS 1099-DA, Form 8949, HIFO/SpecID, TLH) and Brazil (Lei 14.754, R$35k rule, Lucro Real) crypto & DeFi tax optimization, Token Audit, AI Wallet Intel, Structured JSON Extraction, and Pay-per-call Gemini Reasoning via x402 v2 Base USDC. Tools (13): check_tax_impact, compare_borrow_vs_sell, classify_deductible_expense, prepare_execution, claim_dossier, unlock_tax_plan, scan_wallet_tlh, pre_trade_check, check_br_35k_status, wallet_intel, token_audit, extract_structured, ai_reason.",
   "readme": "https://api.taxrail.online/llms.txt",
   "url": "https://taxrail.online",
   "runtime": "node",
