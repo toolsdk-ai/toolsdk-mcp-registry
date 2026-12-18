@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Real Data Tech Stack",
+  "packageName": "@toolsdk-remote/realdata-tech-stack",
+  "description": "Official hosted MCP server for Real Data. Look up the tech stack of any domain with categories, evidence, first and last seen dates, email provider, SPF and DMARC, list domains that use a technology, and find domains that added or removed one. Every lookup needs a paid Real Data API key sent as the x-api-key header, which this entry does not configure.",
+  "url": "https://github.com/realdatahq/realdata-techstack",
+  "readme": "https://realdatahq.com/tech-stack-api?utm_source=toolsdk&utm_medium=directory&utm_campaign=dirs1217",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Real Data",
+  "logo": "https://realdatahq.com/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://realdatahq.com/mcp"
+    }
+  ]
+}
