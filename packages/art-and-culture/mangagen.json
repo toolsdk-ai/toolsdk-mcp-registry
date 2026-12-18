@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "MangaGen",
+  "packageName": "@toolsdk-remote/mangagen",
+  "description": "Hosted MCP server for MangaGen: turns a script into manga and comic pages and voiced anime clips, with reference sheets that keep characters, props and places consistent across a chapter. Generation uses the user's MangaGen credits; paid actions are quoted before they run.",
+  "readme": "https://github.com/mangagen-io/mangagen-mcp#readme",
+  "url": "https://github.com/mangagen-io/mangagen-mcp",
+  "runtime": "python",
+  "author": "mangagen-io",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mangagen.io/api/creator/mcp/",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
