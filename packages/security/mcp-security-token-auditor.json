@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/mcp-security-token-auditor",
+  "description": "Zero-dependency MIT MCP server and Apify PPE Actor for least-privilege MCP config auditing, masked secret-leak detection, and prompt cache token cost optimization.",
+  "url": "https://github.com/xiaomo945/mcp-security-token-auditor",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "MCP Security Token Auditor"
+}
