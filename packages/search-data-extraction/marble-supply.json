@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "MARBLE.SUPPLY — Portuguese Stone",
+  "packageName": "@toolsdk-remote/marble-supply",
+  "description": "Compare stone cutting layouts, slab yield and piece weights for Portuguese marble and limestone.",
+  "url": "https://github.com/m123k-2/marble-supply-mcp",
+  "readme": "https://github.com/m123k-2/marble-supply-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.marble.supply/mcp"
+    }
+  ]
+}
