@@ -1,0 +1,34 @@
+{
+  "type": "mcp-server",
+  "name": "MakersMCP",
+  "packageName": "makersmcp",
+  "description": "MakersMCP's open source kits in one MCP server, run on your own machine with no account or key: easybrandkit (a website's logo files, colors, fonts and first screen), easyfontkit (a site's fonts with their licenses and free look-alikes), easyscreenshotkit (clean screenshots and a short demo video of a website), launch-film (a launch film with music, the launch pictures and a check for any video), reframekit (one video in the shape, length and size each place takes), easycaptionkit (captions burned into a video, with the subtitle files) and musicfit (a music track cut to fit a video and laid under it). Needs Node 22 or newer and Chrome, Chromium, Edge or Brave; the video and music kits also need ffmpeg.",
+  "url": "https://github.com/MakersMCP/makersmcp",
+  "readme": "https://github.com/MakersMCP/makersmcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://makersmcp.com/assets/apple-touch-icon.png",
+  "author": "MakersMCP",
+  "env": {
+    "MAKERSMCP_OUT": {
+      "description": "Where the kits save their folders; ~ is your home folder. Leave it out for the folder makersmcp starts in, or ~/makersmcp when it cannot write there.",
+      "required": false
+    },
+    "MAKERSMCP_KITS": {
+      "description": "The kits to turn on, with commas between them, like easybrandkit,launch-film. Leave it out, or give all, for every kit.",
+      "required": false
+    },
+    "CHROME_PATH": {
+      "description": "The Chrome, Chromium, Edge or Brave the kits use, by its path or a command name on PATH, when makersmcp does not find one.",
+      "required": false
+    },
+    "FFMPEG_PATH": {
+      "description": "The ffmpeg the video and music kits use, by its path or a command name on PATH, when makersmcp does not find one.",
+      "required": false
+    },
+    "FFPROBE_PATH": {
+      "description": "The ffprobe the film, reframe and caption kits read videos with, by its path or a command name on PATH, when makersmcp finds none beside ffmpeg.",
+      "required": false
+    }
+  }
+}
