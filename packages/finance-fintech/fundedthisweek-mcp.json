@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "FundedThisWeek MCP Server",
+  "packageName": "fundedthisweek-mcp",
+  "description": "Zero-dependency Python stdio MCP server exposing daily verified U.S. SEC EDGAR Form D operating startup raises with pooled fund/SPV noise stripped, filing deltas, verified domains, and live ATS hiring counts.",
+  "url": "https://github.com/DPWonder/fundedthisweek-open-data",
+  "readme": "https://github.com/DPWonder/fundedthisweek-open-data#readme",
+  "runtime": "python",
+  "license": "CC-BY-4.0",
+  "author": "FundedThisWeek",
+  "env": {}
+}
