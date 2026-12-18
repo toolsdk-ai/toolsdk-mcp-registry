@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Exit Reality",
+  "packageName": "@toolsdk-remote/exit-reality",
+  "description": "Sell-side exit pricing for Solana tokens: quotes the buy, then the sell of the exact tokens received, at the size named, reads the mint for Token-2022 exit risks and returns a verdict, round-trip cost, both legs, policy and a size sweep. Nine tools; exit_radar and wallet_scan are free, new clients get a 10-call trial, then 0.005 USDC per call via x402 on Solana.",
+  "url": "https://github.com/5xbb/exitreality-mcp",
+  "readme": "https://exitreality.archlinuxonthinkpad.workers.dev/llms.txt",
+  "logo": "https://raw.githubusercontent.com/5xbb/exitreality-mcp/master/logo.svg",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "5xbb",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://exitreality.archlinuxonthinkpad.workers.dev/mcp"
+    }
+  ]
+}
