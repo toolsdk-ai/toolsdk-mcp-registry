@@ -1,0 +1,32 @@
+{
+  "type": "mcp-server",
+  "name": "airgap MCP",
+  "packageName": "airgap-mcp",
+  "description": "Run AI coding agent installs, builds, and tests in disposable Linux microVMs (GMI Cloud AgentBox v2, E2B Firecracker, or local Docker trial) with prompt-injection scanning, dependency supply-chain audits, canary honeytokens, and local secret redaction.",
+  "url": "https://github.com/dhruvil-codes/airgap",
+  "readme": "https://github.com/dhruvil-codes/airgap#readme",
+  "runtime": "node",
+  "license": "MIT OR Apache-2.0",
+  "author": "Dhruvil Mistry",
+  "env": {
+    "GMI_AGENTBOX_API_KEY": {
+      "description": "Compute-scoped GMI Cloud AgentBox v2 API key for disposable cloud microVMs (optional if using E2B or local Docker trial mode).",
+      "required": false,
+      "secret": true
+    },
+    "GMI_MAAS_API_KEY": {
+      "description": "Optional GMI Cloud MaaS inference API key for LLM-assisted prompt-injection scanning.",
+      "required": false,
+      "secret": true
+    },
+    "E2B_API_KEY": {
+      "description": "Optional E2B API key when running with AIRGAP_SANDBOX_BACKEND=e2b.",
+      "required": false,
+      "secret": true
+    },
+    "AIRGAP_SANDBOX_BACKEND": {
+      "description": "Optional sandbox backend selector (gmi, e2b, or docker).",
+      "required": false
+    }
+  }
+}
