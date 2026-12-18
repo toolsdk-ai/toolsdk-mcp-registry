@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "RequestProduct",
+  "packageName": "@toolsdk-remote/requestproduct",
+  "description": "Find software that fits a need from RequestProduct, a community directory where people post the product they need and others answer with real products. Read tools (no auth): suggest_products, search_requests, list_requests, list_categories, get_request, get_product. An optional personal API key lets an agent post requests, suggest products, comment and vote for its user.",
+  "url": "https://github.com/williamhsu/requestproduct-mcp",
+  "readme": "https://github.com/williamhsu/requestproduct-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/williamhsu/requestproduct-mcp/main/logo.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "RequestProduct",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.requestproduct.com/mcp"
+    }
+  ]
+}
