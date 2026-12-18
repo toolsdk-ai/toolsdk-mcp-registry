@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "SeedTopic MCP",
+  "packageName": "seedtopic-mcp",
+  "description": "Zero-dependency Python 3.10+ stdio MCP server and OpenAPI 3.1 REST API for 0-credit Reddit subreddit rule pre-check, community discovery, and logged-out visibility verification with offline --demo mode.",
+  "url": "https://github.com/Pocketaigc/seedtopic-mcp",
+  "readme": "https://seedtopic.com/api-docs",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "SeedTopic",
+  "env": {
+    "SEEDTOPIC_API_KEY": {
+      "description": "Optional SeedTopic API key (omit to run 7 tools in offline --demo mode)",
+      "required": false
+    }
+  }
+}
