@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp",
+  "description": "Zero-dependency MIT MCP server validating EU DORA Register of Information (xBRL-CSV) reporting packages and intercepting EBA rejection errors 103, 701, 702, 714, 805, 807, 808, and 809.",
+  "url": "https://github.com/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "EU DORA RoI Validator MCP"
+}
