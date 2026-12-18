@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "LandscapioAI",
+  "packageName": "@toolsdk-remote/landscapioai",
+  "description": "Official LandscapioAI MCP server with 15 read-only outdoor planning tools: 12-month lawn care plans, monthly garden jobs, planting borders and vegetable beds drawn to scale, plant spacing, mulch, gravel, sod and paver calculators, yard build plans, phased budgets and landscaping quote checks for USDA zones, US states and UK regions, over Streamable HTTP with 12 tools needing no sign-in or API key.",
+  "url": "https://github.com/StoicEnso/landscapioai-mcp",
+  "readme": "https://github.com/StoicEnso/landscapioai-mcp#readme",
+  "runtime": "node",
+  "author": "Luli Labs Limited",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.landscapioai.com/api/chatgpt/mcp"
+    }
+  ]
+}
