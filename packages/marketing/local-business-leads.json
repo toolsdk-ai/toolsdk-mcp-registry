@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "VOYGR: Local Business Leads",
+  "packageName": "@toolsdk-remote/local-business-leads",
+  "description": "VOYGR's hosted MCP server at https://api.voygr.tech/places/mcp. Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Searches 16M+ US places. Builds lead lists and fills in a CSV you bring. OAuth sign-in in the browser, no API key.",
+  "url": "https://github.com/voygr-tech/local-business-leads",
+  "readme": "https://github.com/voygr-tech/local-business-leads#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/voygr-tech/local-business-leads/main/plugins/local-business-leads/.claude-plugin/icon.png",
+  "author": "VOYGR",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.voygr.tech/places/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
