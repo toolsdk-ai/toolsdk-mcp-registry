@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "runtime": "node",
+  "packageName": "@500toolbox/mcp",
+  "packageVersion": "1.1.0",
+  "name": "500Toolbox",
+  "description": "Remote MCP server exposing 30 free tools (PDF, image, converter, calculator and developer utilities) from 500Toolbox. API key required. 100 free credits per month, plus 200 welcome credits.",
+  "readme": "https://www.500toolbox.com/api/mcp",
+  "author": "rox projects",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.500toolbox.com/api/v1/mcp/connect"
+    }
+  ],
+  "tags": ["pdf", "image", "converter", "calculator", "developer-tools"],
+  "categories": ["developer-tools"]
+}
