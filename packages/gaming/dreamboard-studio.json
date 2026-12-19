@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Dreamboard Studio",
+  "packageName": "@toolsdk-remote/dreamboard-studio",
+  "description": "Design board and card games with editable card templates, deck previews, browser playtests and print-and-play PDF preparation.",
+  "url": "https://github.com/dreamboard-games/board-game-design-mcp",
+  "readme": "https://dreamboard.games/mcp",
+  "runtime": "node",
+  "logo": "https://dreamboard.games/studio-icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.dreamboard.games/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["dreamboard"]
+      }
+    }
+  ]
+}
