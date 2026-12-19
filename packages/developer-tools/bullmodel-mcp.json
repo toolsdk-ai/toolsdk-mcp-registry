@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "BullModel AI Gateway & Pricing",
+  "packageName": "bullmodel-mcp",
+  "description": "Zero-key, read-only stdio MCP server for comparing live LLM token pricing across 240+ models, prefix-cache rates, measured throughput (tok/s), $1 budget simulation, and one-line setup snippets for coding agents.",
+  "url": "https://github.com/BullModel/bullmodel-mcp",
+  "readme": "https://github.com/BullModel/bullmodel-mcp#readme",
+  "runtime": "node",
+  "license": "mit",
+  "author": "BullModel",
+  "env": {}
+}
