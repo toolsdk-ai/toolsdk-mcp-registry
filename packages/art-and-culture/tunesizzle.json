@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "TuneSizzle",
+  "packageName": "@toolsdk-remote/tunesizzle",
+  "description": "Official remote MCP server for TuneSizzle. Turn text prompts into AI-produced songs and complete music videos with TuneSizzle. Search the public song catalog, read full lyrics and style tags, browse your library, toggle track visibility, check generation jobs, and retrieve release packages. Authenticates via OAuth 2.1 (DCR + PKCE).",
+  "url": "https://tunesizzle.com",
+  "readme": "https://tunesizzle.com/connect",
+  "logo": "https://dbegwddniyr2b.cloudfront.net/peacekeeper/tunesizzle-logo.svg",
+  "runtime": "node",
+  "author": "Peacekeeper Enterprises, LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tunesizzle.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
