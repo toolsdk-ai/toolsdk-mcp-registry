@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "TwoCut Calculators",
+  "packageName": "@toolsdk-remote/twocut-calculators-mcp",
+  "description": "Remote MCP server with 33 read-only construction and DIY material quantity calculators (concrete slab bags, gravel, mulch, topsoil, pavers, drywall, tile, grout, paint, roofing, deck, stair stringer, fence and more). Each result includes worked steps and a link to the matching calculator page. Free, no authentication.",
+  "readme": "https://github.com/okyono4747/twocut-calculators-mcp",
+  "url": "https://github.com/okyono4747/twocut-calculators-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "TwoCut",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.twocutweb.com/mcp"
+    }
+  ]
+}
