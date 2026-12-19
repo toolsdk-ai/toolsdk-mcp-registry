@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "ion7",
+  "packageName": "@toolsdk-remote/ion7",
+  "description": "Official remote MCP server for ion7. Build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps through your AI assistant. Inspect available runtimes and projects, create or duplicate apps, steer builds, approve plans, ask read-only codebase questions, check live previews, and publish live URLs. Authenticates via OAuth 2.1 (DCR + PKCE).",
+  "url": "https://ion7.com",
+  "readme": "https://ion7.com/connect",
+  "logo": "https://ion7.com/ion7-star.svg",
+  "runtime": "node",
+  "author": "Peacekeeper Enterprises, LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ion7.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
