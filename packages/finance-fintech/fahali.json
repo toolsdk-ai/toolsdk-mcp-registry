@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Fahali",
+  "packageName": "@toolsdk-remote/fahali-mcp",
+  "description": "Read-only market-risk judgment for AI agents: portfolio and crypto risk, contagion, stress testing, crash precursors, and signed pre-trade clearance receipts. Predictive warnings are registered before the outcome exists and scored against realized prices, with misses published. OAuth 2.1 or API key; observation, not financial advice.",
+  "url": "https://github.com/Future-Legends-Inc/fahali-mcp",
+  "readme": "https://github.com/Future-Legends-Inc/fahali-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Future-Legends-Inc",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fahaliai.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
