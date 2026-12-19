@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "TidyTools Free Web Data",
+  "packageName": "@toolsdk-remote/tidytools-free",
+  "description": "39 keyless web tools over MCP: URL to Markdown, OCR, short audio transcription, SEO, DNS and WHOIS. Free daily limits; optional prepaid key.",
+  "readme": "https://tools.yukai.uk/docs",
+  "url": "https://tools.yukai.uk/",
+  "runtime": "node",
+  "logo": "https://tools.yukai.uk/icons/markdown-crawler.png",
+  "author": "TidyTools",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tools.yukai.uk/mcp"
+    }
+  ]
+}
