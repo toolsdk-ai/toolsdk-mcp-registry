@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Bride To Be Finds",
+  "packageName": "@toolsdk-remote/bridetobefinds-mcp",
+  "description": "Searches AliExpress for bachelorette, hen party, bridal shower and wedding products by theme, colour and item in any language, with prices in the delivery country's currency and labels for what a listing cannot prove (925 silver is the seller's claim, glass can break in transit, check the veil length), and returns Bride To Be Finds' planning guides. Read-only, no authentication.",
+  "url": "https://github.com/skazi1976/bridetobefinds",
+  "readme": "https://bridetobefinds.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bridetobefinds.com/mcp"
+    }
+  ]
+}
