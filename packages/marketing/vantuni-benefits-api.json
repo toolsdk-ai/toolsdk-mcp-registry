@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Vantuni Benefits API",
+  "packageName": "@toolsdk-remote/vantuni-benefits-api",
+  "description": "White-label catalogue of online offers and coupons from brands in Brazil and Latin America, for apps, portals and chatbots that want a perks area under their own brand. Read-only. 5 tools: conhecer_api and exemplo_de_ofertas work without a key; listar_categorias, buscar_beneficios and ver_uso need the account API key.",
+  "url": "https://github.com/geelio/vantuni-api-beneficios-exemplo",
+  "readme": "https://vantuni.com.br/api",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Vantuni",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.vantuni.com.br/api/v1/partner/mcp"
+    }
+  ]
+}
