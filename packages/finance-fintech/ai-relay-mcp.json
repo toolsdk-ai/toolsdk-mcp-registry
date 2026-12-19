@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "Shuita AI Relay",
+  "packageName": "ai-relay-mcp",
+  "description": "Independent comparison of AI API relay services (Claude, OpenAI, Gemini, DeepSeek) from Shuita (shuita.xyz/relay): 100-point benchmark scores from hourly probes, 7-day availability and TTFT, billing-accuracy checks, hidden system-prompt detection, per-model pricing across 29 LLMs, and monthly cost estimates. Tools: list_relays, get_relay_detail, compare_model_prices, list_models, estimate_monthly_cost, get_recent_rate_changes. Read-only, no API key needed.",
+  "url": "https://github.com/gm365/shuita-ai-relay",
+  "readme": "https://github.com/gm365/shuita-ai-relay/tree/main/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "gm365",
+  "env": {}
+}
