@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CalcBasis",
+  "packageName": "@toolsdk-remote/calcbasis",
+  "description": "Open-source engineering calculation engine and MCP server with 768+ calculations across threaded fasteners, welds, piping, pressure vessels and heat exchangers, structural steel, and loads, with unit checking, applicability checks and standards citations. Free public beta, no sign-in.",
+  "url": "https://github.com/CalcBasis/calcbasis",
+  "readme": "https://github.com/CalcBasis/calcbasis#readme",
+  "runtime": "python",
+  "license": "AGPL-3.0",
+  "author": "CalcBasis",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.calcbasis.com/mcp"
+    }
+  ]
+}
