@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "traxy",
+  "packageName": "@toolsdk-remote/traxy",
+  "description": "Remote MCP server for traxy, the AI GTM engine for B2B teams. Find people who match your ideal customer profile and prepare LinkedIn and email outbound from AI clients. Every message requires user approval, and opt-outs are handled automatically.",
+  "url": "https://traxy.ai",
+  "readme": "https://github.com/traxy-ai/traxy-plugin#readme",
+  "logo": "https://traxy.ai/icon-512.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "traxy",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.traxy.ai/api/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
