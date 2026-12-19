@@ -14,5 +14,6 @@
       "type": "streamable-http",
       "url": "https://peptidecompare.co/mcp"
     }
-  ]
+  ],
+  "logo": "https://peptidecompare.co/brand/icon.svg"
 }
