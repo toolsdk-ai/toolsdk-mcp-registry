@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "image-ocr-mcp",
+  "name": "Image OCR MCP",
+  "description": "Multi-language Tesseract 5 image OCR (10 languages), QR/barcode decoder, and structured receipt/invoice JSON extractor with optional Gemini AI mode.",
+  "url": "https://github.com/rz-apiflow-studio/image-ocr-mcp",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}
