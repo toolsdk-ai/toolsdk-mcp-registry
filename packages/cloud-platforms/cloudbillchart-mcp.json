@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "CloudBillChart MCP",
+  "packageName": "cloudbillchart-mcp",
+  "description": "Deterministic MCP server for cloud VPS/compute plans, managed databases, GPU cloud hourly offers (H100/H200/B200/A100/L40S), and CDN egress TCO math backed by https://cloudbillchart.com.",
+  "url": "https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/cloudbillchart-mcp",
+  "readme": "https://github.com/usoftglobal/skillflare-open-ecosystem/blob/main/mcp-servers/packages/cloudbillchart-mcp/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Skillflare Data Research",
+  "env": {}
+}
