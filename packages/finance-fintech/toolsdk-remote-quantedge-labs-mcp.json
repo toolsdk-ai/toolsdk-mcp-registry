@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "QuantEdge Labs MCP",
+  "packageName": "@toolsdk-remote/quantedge-labs-mcp",
+  "description": "Remote Streamable HTTP MCP server exposing 19 pay-per-call Base Mainnet USDC x402 v2 intelligence tools: European day-ahead electricity spot & compute dispatch, SEC EDGAR XBRL fundamentals & Form 4 insider buying radar, DeFiLlama yields/TVL, DexScreener rug-risk scanner, CME FedWatch / Deribit / METAR Polymarket arbitrage, 5-chain EVM bytecode security audit, Hyperliquid/Deribit funding, Grants.gov, openFDA recalls, prompt-injection guard, and Shopify tech-stack detector.",
+  "readme": "https://stylefuse.top/store/",
+  "url": "https://github.com/Tomsabay/eu-grid-power-dispatch-x402",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "QuantEdge Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stylefuse.top/x402/mcp"
+    }
+  ]
+}
