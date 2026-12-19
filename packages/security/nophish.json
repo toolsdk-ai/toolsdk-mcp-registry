@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "nophi.sh",
+  "packageName": "@toolsdk-remote/nophish",
+  "description": "Official hosted MCP server for nophi.sh, phishing simulations and short security awareness training for small and mid-sized companies. 11 public tools work without an account (email domain DNS check, email header analysis, simulation template and course catalogue, pricing); 18 account tools after OAuth 2.1 sign-in read the security score, campaign results and reported emails, create and launch simulations, and assign courses.",
+  "url": "https://github.com/nophi-sh/nophish-mcp",
+  "readme": "https://nophi.sh/en/ai-agents",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "nophi.sh",
+  "logo": "https://nophi.sh/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.nophi.sh/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "write", "launch"]
+      }
+    }
+  ]
+}
