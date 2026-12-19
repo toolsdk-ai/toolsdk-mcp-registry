@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "PayrollTCO MCP",
+  "packageName": "payrolltco-mcp",
+  "description": "Deterministic MCP server for 2026-2027 US federal FICA/FUTA, 51-state SUTA wage bases, 14-state employer PFML/SDI payroll taxes, and payroll software TCO math backed by https://payrolltco.com.",
+  "url": "https://github.com/usoftglobal/payrolltco-mcp",
+  "readme": "https://github.com/usoftglobal/payrolltco-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Skillflare Data Research",
+  "env": {}
+}
