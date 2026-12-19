@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "RealUserQA MCP",
+  "packageName": "@toolsdk-remote/real-user-qa-mcp",
+  "description": "Remote OAuth 2.1 MCP server that dispatches real human QA testers on real devices to test website, signup, or checkout flows and return 3-minute bug videos.",
+  "readme": "https://realuserqa.com/connect",
+  "url": "https://github.com/IRL-MCPs/real-user-qa-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "RealUserQA",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://realuserqa.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

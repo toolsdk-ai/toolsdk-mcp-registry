@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "InkCardHQ MCP",
+  "packageName": "@toolsdk-remote/ink-card-mcp",
+  "description": "Remote OAuth 2.1 MCP server to mail real ballpoint-ink handwritten greeting and thank-you cards on heavy cotton cardstock with optional physical gift cards.",
+  "readme": "https://inkcardhq.com/connect",
+  "url": "https://github.com/IRL-MCPs/ink-card-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "InkCardHQ",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://inkcardhq.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

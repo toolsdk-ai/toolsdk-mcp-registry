@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "PrintDropHQ MCP",
+  "packageName": "@toolsdk-remote/print-drop-mcp",
+  "description": "Remote OAuth 2.1 MCP server to run 300 DPI preflight checks and print and ship laminated menus, flyers, posters, stickers, business cards, and booklets.",
+  "readme": "https://printdrophq.com/connect",
+  "url": "https://github.com/IRL-MCPs/print-drop-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "PrintDropHQ",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://printdrophq.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
