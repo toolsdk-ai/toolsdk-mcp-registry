@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "GridRocket",
+  "packageName": "@toolsdk-remote/gridrocket",
+  "description": "Official remote MCP server for GridRocket. Manage provisioned cloud AI agent servers across Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode. Browse 45 server plans across regions, inspect server status and health checks, launch, reboot, or destroy machines, and send HTTP requests directly to your deployed agents with server-side token injection. Authenticates via OAuth 2.1 (DCR + PKCE).",
+  "url": "https://gridrocket.dev",
+  "readme": "https://gridrocket.dev/connect",
+  "logo": "https://gridrocket.dev/assets/gridrocket-logo-BNoqimsq.png",
+  "runtime": "node",
+  "author": "Peacekeeper Enterprises, LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gridrocket.dev/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
