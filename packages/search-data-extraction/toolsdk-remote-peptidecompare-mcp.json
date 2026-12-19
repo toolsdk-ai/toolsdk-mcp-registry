@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "PeptideCompare.co MCP",
+  "packageName": "@toolsdk-remote/peptidecompare-mcp",
+  "description": "No-auth remote MCP server for verified 2027 cash prices across 450+ US prescribing peptide and NAD+ telehealth clinics (BPC-157, sermorelin, NAD+, GHK-Cu, tesamorelin, Wolverine/GLOW/KLOW stacks) and 12 self-ordered baseline blood tests (IGF-1, HbA1c, ApoB, Vitamin D), with FDA 503A compounding status, US state coverage, and active reader promo codes.",
+  "readme": "https://peptidecompare.co/developers",
+  "url": "https://github.com/founden-bot/us-peptide-prices",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "PeptideCompare.co",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://peptidecompare.co/mcp"
+    }
+  ]
+}
