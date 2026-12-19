@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "PostEscrow MCP",
+  "packageName": "@toolsdk-remote/post-escrow-mcp",
+  "description": "Remote OAuth 2.1 MCP server to commission direct-publisher editorial guest posts with live HTTP verification and 12-month takedown escrow protection.",
+  "readme": "https://postescrow.com/connect",
+  "url": "https://github.com/IRL-MCPs/post-escrow-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "PostEscrow",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://postescrow.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

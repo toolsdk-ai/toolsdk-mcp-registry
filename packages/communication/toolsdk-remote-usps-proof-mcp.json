@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "USPSProof MCP",
+  "packageName": "@toolsdk-remote/usps-proof-mcp",
+  "description": "Remote OAuth 2.1 MCP server to format, preview, and dispatch physical USPS First-Class letters and USPS Certified Mail with Return Receipt directly from chat.",
+  "readme": "https://uspsproof.com/connect",
+  "url": "https://github.com/IRL-MCPs/usps-proof-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "USPSProof",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uspsproof.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

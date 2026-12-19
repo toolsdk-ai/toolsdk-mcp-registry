@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "GetRealQuotes MCP",
+  "packageName": "@toolsdk-remote/get-real-quotes-mcp",
+  "description": "Remote OAuth 2.1 MCP server where human operators phone and email local vendors, contractors, movers, and caterers to return 3 itemized quotes.",
+  "readme": "https://getrealquotes.com/connect",
+  "url": "https://github.com/IRL-MCPs/get-real-quotes-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "GetRealQuotes",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getrealquotes.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

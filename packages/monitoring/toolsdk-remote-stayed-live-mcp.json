@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "StayedLive MCP",
+  "packageName": "@toolsdk-remote/stayed-live-mcp",
+  "description": "Remote OAuth 2.1 MCP server for 24/7 website change, competitor offer, restock, and backlink takedown monitoring with SHA-256 snapshot history and instant diffs.",
+  "readme": "https://stayedlive.com/connect",
+  "url": "https://github.com/IRL-MCPs/stayed-live-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "StayedLive",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stayedlive.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

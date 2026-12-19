@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "PortalFiler MCP",
+  "packageName": "@toolsdk-remote/file-it-mcp",
+  "description": "Remote OAuth 2.1 MCP server to submit legacy web forms, business licenses, FOIA requests, DMCA takedowns, and municipal portals with confirmation proof.",
+  "readme": "https://portalfiler.com/connect",
+  "url": "https://github.com/IRL-MCPs/file-it-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "PortalFiler",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://portalfiler.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
