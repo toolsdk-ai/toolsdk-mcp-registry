@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "grounded-screen",
+  "packageName": "grounded-screen",
+  "description": "Screen tool results for prompt injection before your agent reads them. It ships a stdio MCP server with tools grounded_extract and grounded_screen.",
+  "url": "https://github.com/argus-forge/grounded-screen",
+  "readme": "https://github.com/argus-forge/grounded-screen#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "Argus Forge LLC",
+  "env": {
+    "GROUNDED_SCREEN_KEY": {
+      "description": "private key of a Base wallet with USDC",
+      "required": true,
+      "secret": true
+    }
+  }
+}
