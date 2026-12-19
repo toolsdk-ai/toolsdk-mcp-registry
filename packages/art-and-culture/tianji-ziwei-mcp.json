@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Tianji Ziwei MCP",
+  "packageName": "@toolsdk-remote/tianji-ziwei-mcp",
+  "description": "Zero-LLM deterministic Zi Wei Dou Shu (Purple Star Astrology) 3-layer natal/decadal/annual chart engine with Lunar New Year day-1 divide, Quanshu brightness calibration, and China 1986-1991 DST detection, plus Tianji 64-hexagram Yangzhai Feng Shui and 2027 Ding-Wei annual focus tools.",
+  "url": "https://github.com/xuejinwei97/tianji-ziwei-skill",
+  "readme": "https://github.com/xuejinwei97/tianji-ziwei-skill#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "xuejinwei97",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tianji-ziwei-a26.pages.dev/mcp"
+    }
+  ]
+}
