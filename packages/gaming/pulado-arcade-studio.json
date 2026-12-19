@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Pulado Arcade Studio",
+  "packageName": "@toolsdk-remote/pulado-arcade-studio",
+  "description": "Official remote MCP server for Pulado Arcade Studio. Design, customize, and publish HTML5 browser arcade games through 35 MCP tools. Browse your games, apply templates, edit player/enemy/level/power-up specs and gameplay mods, wire built-in or generated sprites and music, play-test drafts in a browser with sprite verification, and publish live pulado.app links. Authenticates via OAuth 2.1 (DCR + PKCE).",
+  "url": "https://www.pulado.com",
+  "readme": "https://www.pulado.com/connect",
+  "logo": "https://dbegwddniyr2b.cloudfront.net/peacekeeper/pulado-logo.svg",
+  "runtime": "node",
+  "author": "Peacekeeper Enterprises, LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.pulado.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
