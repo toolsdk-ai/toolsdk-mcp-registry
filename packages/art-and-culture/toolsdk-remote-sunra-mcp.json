@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Sunra",
+  "packageName": "@toolsdk-remote/sunra-mcp",
+  "description": "AI media studio MCP server for generating images, videos, audio, and 3D models across 50+ frontier models (FLUX, Nano Banana, Seedance, Veo, Kling, ElevenLabs, Suno, Meshy) with credit estimation, approval quotes, and project workflows. Connects via hosted Streamable HTTP with OAuth 2.1 browser sign-in.",
+  "readme": "https://sunra.ai/mcp",
+  "url": "https://github.com/sunra-ai/sunra-plugin",
+  "logo": "https://mcp.sunra.ai/mcp/icon.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Sunra",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sunra.ai",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
