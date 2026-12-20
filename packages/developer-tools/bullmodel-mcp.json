@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "name": "BullModel MCP",
+  "packageName": "bullmodel-mcp",
+  "description": "Read-only MIT STDIO MCP server for real-time LLM token pricing (220+ in-stock models), throughput benchmarks, $1 budget simulation, and coding agent setup configs (Claude Code, Codex CLI, OpenCode, DeepSeek Harness) with offline snapshot fallback.",
+  "url": "https://github.com/BullModel/bullmodel-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
