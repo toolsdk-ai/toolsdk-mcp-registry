@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Thirdwatch",
+  "packageName": "@toolsdk-remote/thirdwatch-mcp",
+  "description": "Live public web data with source links: job postings, candidates, company employees, local businesses, reviews, products across marketplaces and Indian property listings. Free helpers estimate credit cost before each paid call. Sign in with OAuth or a Thirdwatch API key.",
+  "url": "https://github.com/thirdwatch-dev/thirdwatch-mcp-server",
+  "readme": "https://thirdwatch.dev/mcp",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Thirdwatch",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.thirdwatch.dev/mcp"
+    }
+  ]
+}
