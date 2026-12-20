@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "RAGbase Shield",
+  "packageName": "ragbase-shield",
+  "description": "Local, reversible PII pseudonymisation MCP server for lawyers, compliance, and regulated teams (French and English). Masks client names, addresses, IBANs, emails, and IDs locally before text reaches an LLM and restores real names locally in saved drafts. Encrypted per-dossier vault, zero network calls, zero telemetry.",
+  "readme": "https://raw.githubusercontent.com/ragbase/ragbase-shield/main/README.md",
+  "url": "https://github.com/ragbase/ragbase-shield",
+  "runtime": "python",
+  "license": "Apache-2.0",
+  "author": "RAGbase",
+  "env": {}
+}
