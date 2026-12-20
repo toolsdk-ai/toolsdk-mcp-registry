@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Custom AI Agent Blueprint MCP",
+  "packageName": "@toolsdk-remote/custom-ai-agent-blueprint-mcp",
+  "description": "Zero-auth stateless Streamable HTTP MCP server exposing 3 deterministic B2B AI agent architecture tools: design_agent_blueprint (topology, phased timeline, and risk flags), evaluate_guardrail_posture (eval suite floor and max step caps), and compare_build_vs_buy (build, hybrid, or native-software verdict).",
+  "url": "https://customaiagentdevelopment.com/mcp-agent-spec-api/",
+  "readme": "https://customaiagentdevelopment.com/mcp-agent-spec-api/",
+  "logo": "https://customaiagentdevelopment.com/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "Custom AI Agent Development",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://customaiagentdevelopment.com/api/mcp"
+    }
+  ]
+}
