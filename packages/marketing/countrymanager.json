@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "countrymanager",
   "packageName": "@toolsdk-remote/countrymanager",
-  "description": "Official hosted MCP server for countrymanager, App Store and Google Play review management by country. List an app's reviews by country, rating and date, read one with its tags and reply history, see the themes reviewers raise and per-country ratings, and draft a reply in the reviewer's language. Drafts wait in the team's dashboard for a person to send; publishing over MCP stays off unless an org admin enables it. Also reads and edits the app's localization strings. 26 tools. Open sign-up; paid plans from €49/month. Authenticates with OAuth 2.1 (discovery and dynamic client registration).",
+  "description": "Official hosted MCP server for countrymanager, App Store and Google Play review management by country. List an app's reviews by country, rating and date, read one with its tags and reply history, see the themes reviewers raise and per-country ratings, and draft a reply in the reviewer's language. Drafts wait in the team's dashboard for a person to send; publishing over MCP stays off unless an org admin enables it. Also reads and edits the app's localization strings. 26 tools. Open sign-up. Authenticates with OAuth 2.1 (discovery and dynamic client registration).",
   "readme": "https://countrymanager.app/mcp",
   "url": "https://countrymanager.app",
   "runtime": "node",
