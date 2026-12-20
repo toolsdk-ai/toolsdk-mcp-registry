@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "CanvasKeep MCP",
+  "packageName": "canvaskeep-mcp",
+  "description": "Generates Excalidraw diagrams from nodes and edges with auto-layout, and reads, edits and saves Excalidraw scenes, folders and workspaces in CanvasKeep.",
+  "url": "https://github.com/CanvasKeep/canvaskeep-mcp",
+  "readme": "https://github.com/CanvasKeep/canvaskeep-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "CANVASKEEP_API_KEY": {
+      "description": "API key from the CanvasKeep dashboard (profile menu > API Keys).",
+      "required": true,
+      "secret": true
+    },
+    "CANVASKEEP_MASTER_KEY": {
+      "description": "Encryption key for reading or editing encrypted diagrams, from canvaskeep.com/dashboard/encryption. Stays on your machine.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
