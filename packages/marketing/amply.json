@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Amply",
+  "packageName": "@toolsdk-remote/amply",
+  "description": "Official Amply server: create, target and launch in-app campaigns for iOS and Android apps, read their statistics, and manage App Store and Google Play prices by country. Needs an Amply account.",
+  "url": "https://amply.tools",
+  "readme": "https://docs.amply.tools/reference/mcp-tools",
+  "runtime": "node",
+  "author": "Amply",
+  "logo": "https://amply.tools/favicon/android-chrome-512x512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.amply.tools/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["campaigns:read", "campaigns:write", "campaigns:publish", "statistics:read", "prices:read", "prices:write", "prices:publish", "apps:write"]
+      }
+    }
+  ]
+}
