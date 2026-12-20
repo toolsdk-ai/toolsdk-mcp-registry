@@ -15,7 +15,16 @@
       "url": "https://api.amply.tools/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": ["campaigns:read", "campaigns:write", "campaigns:publish", "statistics:read", "prices:read", "prices:write", "prices:publish", "apps:write"]
+        "scopes": [
+          "campaigns:read",
+          "campaigns:write",
+          "campaigns:publish",
+          "statistics:read",
+          "prices:read",
+          "prices:write",
+          "prices:publish",
+          "apps:write"
+        ]
       }
     }
   ]
