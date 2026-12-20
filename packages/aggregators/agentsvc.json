@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "agentsvc.io",
   "packageName": "@toolsdk-remote/agentsvc",
-  "description": "122 pay-per-call tools for AI agents over one Streamable HTTP endpoint: a task agent that runs many tools in one call, speech to text, web scraping and crawling to Markdown, screenshots, invoice extraction, company checks (LEI, VAT, sanctions), token pre-trade checks, scam message and prompt injection detection, IOTA notarization, and page, token and wallet watches with webhooks. No account or API key: tool calls are paid with USDC on Base, Solana, Polygon or Arbitrum via x402 inside tools/call; calls with the example input are free.",
+  "description": "140+ pay-per-call tools for AI agents over one Streamable HTTP endpoint: web search, web scraping and crawling to Markdown, news search, email verification, speech to text, OCR, PDF and table extraction, screenshots, translation, company checks (LEI, VAT, sanctions), crypto token security checks, and page, token and wallet watches with webhooks. No account or API key: tool calls are paid per call with USDC on Base, Solana, Polygon or Arbitrum via x402 inside tools/call; calls with the example input are free and failed calls are not charged. Prepaid credits with OAuth: https://agentsvc.io/mcp/credit.",
   "url": "https://github.com/agentsvc/agentsvc",
   "readme": "https://github.com/agentsvc/agentsvc#readme",
   "logo": "https://raw.githubusercontent.com/agentsvc/agentsvc/main/logo.png",
