@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Longevity World Cup",
+  "packageName": "@toolsdk-remote/longevity-world-cup",
+  "description": "Look up public Longevity World Cup standings and season results, compare athletes and flag teams, and preview a hypothetical rank. Read-only access requires no sign-in or API key.",
+  "url": "https://github.com/nopara73/LongevityWorldCup",
+  "readme": "https://github.com/nopara73/LongevityWorldCup#mcp-server",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://longevityworldcup.com/assets/favicon-512x512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://longevityworldcup.com/mcp"
+    }
+  ]
+}
