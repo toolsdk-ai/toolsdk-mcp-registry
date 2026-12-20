@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "aicad-mcp",
+  "description": "Open-source parametric CAD MCP server, CLI, and TypeScript library generating watertight STL, exact B-rep STEP (ISO-10303-21), SVG, and AutoCAD R12 DXF parts for 3D printing using Manifold and OpenCascade/replicad.",
+  "url": "https://github.com/ACs-del/aicad-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "AI CAD Hub MCP"
+}
