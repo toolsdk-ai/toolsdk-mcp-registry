@@ -2,10 +2,8 @@
   "type": "mcp-server",
   "name": "NeoCore",
   "packageName": "neocore-memory",
-  "binArgs": [
-    "mcp"
-  ],
-  "description": "One local memory shared by Claude Code, Codex, Cursor, Gemini CLI and Hermes. Keeps your past chats in a SQLite file under ~/.neocore and recalls the few lines each prompt needs, verbatim and dated, with zero model calls at recall (about 16 ms median). Tools: neocore_search, neocore_open, neocore_timeline, neocore_facts, neocore_chats, neocore_profile and neocore_remember. Install with `pip install neocore-memory`, run `neocore setup` once, and the MCP server starts with `neocore mcp` (or `uvx neocore-memory mcp`). Python 3.10 or newer; no API key.",
+  "binArgs": ["mcp"],
+  "description": "One local memory shared by Claude Code, Codex, Cursor, Gemini CLI and Hermes. Keeps your past chats in a SQLite file under ~/.neocore and recalls the few lines each prompt needs, verbatim and dated, with zero model calls at recall (about 16 ms median). Tools: neocore_search, neocore_open, neocore_timeline, neocore_facts, neocore_chats, neocore_profile, neocore_remember and neocore_feedback. Install with `pip install neocore-memory`, run `neocore setup` once, and the MCP server starts with `neocore mcp` (or `uvx neocore-memory mcp`). Python 3.10 or newer; no API key.",
   "url": "https://github.com/VincentPorquet777/neocore",
   "readme": "https://github.com/VincentPorquet777/neocore#readme",
   "author": "VincentPorquet777",
