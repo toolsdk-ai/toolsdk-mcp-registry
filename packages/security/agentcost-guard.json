@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "name": "AgentCost Guard \u2014 AI Agent Budget & Secret Firewall MCP",
+  "packageName": "agentcost-guard",
+  "description": "Zero-dependency MCP server and drop-in circuit breaker for GPT-6.3 Astra Persistent Mode, Claude 4, Gemini, and DeepSeek agents. Simulates 24h overnight token burn, scans outbound prompts for leaked API keys/secrets, and exposes 2026-2027 model pricing.",
+  "url": "https://github.com/iix-ai/agentcost-guard",
+  "readme": "https://github.com/iix-ai/agentcost-guard/blob/main/README.md",
+  "runtime": "python",
+  "license": "MIT"
+}
