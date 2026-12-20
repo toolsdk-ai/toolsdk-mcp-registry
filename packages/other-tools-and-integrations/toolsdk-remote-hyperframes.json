@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "HyperFrames",
+  "packageName": "@toolsdk-remote/hyperframes",
+  "description": "Hosted HyperFrames connector from HeyGen: make and edit videos from an AI chat (cuts, captions, hooks and motion effects) and render them to MP4 in the cloud, with no local install. Requires a HeyGen account (OAuth sign-in). In beta.",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "readme": "https://hyperframes.heygen.com/guides/mcp",
+  "runtime": "node",
+  "author": "HeyGen",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.heygen.com/mcp/hyperframes/",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
