@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "GanttPRO",
+  "packageName": "@toolsdk-remote/ganttpro",
+  "description": "Official GanttPRO MCP server: read and update Gantt projects, tasks, dates, dependencies and people. Hosted remote server with OAuth sign-in; requires a GanttPRO account.",
+  "url": "https://github.com/GanttPRO/mcp",
+  "readme": "https://ganttpro.com/mcp/",
+  "logo": "https://cdn.ganttpro.com/statics/media/favicon/android-chrome-512x512.png",
+  "author": "GanttPRO",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ganttpro.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
