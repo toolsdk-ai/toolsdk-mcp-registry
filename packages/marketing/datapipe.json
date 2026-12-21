@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Datapipe",
+  "packageName": "@toolsdk-remote/datapipe",
+  "description": "Official hosted MCP server for Datapipe: query and update the data sources in your Datapipe projects, such as Google Analytics, Search Console, ad accounts, CRMs and stores. Combine sources in one read-only SQL query, build reports, and make the changes your workspace allows. Sign in with OAuth; a free plan is available.",
+  "readme": "https://trydatapipe.com/docs?guide=ai-and-mcp",
+  "runtime": "node",
+  "logo": "https://trydatapipe.com/logo-512.png",
+  "author": "Datapipe",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trydatapipe.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "write"]
+      }
+    }
+  ]
+}
