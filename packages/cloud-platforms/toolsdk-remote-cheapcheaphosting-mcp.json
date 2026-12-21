@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CheapCheapHosting MCP",
+  "packageName": "@toolsdk-remote/cheapcheaphosting-mcp",
+  "description": "MCP server letting AI agents create and deploy static, Node.js, Python, or PHP websites (500 MB free tier, plans from $3/year), manage PostgreSQL/MySQL databases, and register custom domains with PayPal checkout.",
+  "readme": "https://github.com/codecasastudios/cheapcheaphosting-mcp/blob/main/README.md",
+  "url": "https://github.com/codecasastudios/cheapcheaphosting-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CodeCasa Studios",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cheapcheaphosting.com/mcp"
+    }
+  ]
+}
