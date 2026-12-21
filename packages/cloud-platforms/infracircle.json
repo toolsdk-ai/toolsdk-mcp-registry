@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "infracircle",
+  "packageName": "@toolsdk-remote/infracircle",
+  "description": "Find the best bare metal servers across thousands of providers. Open to anyone, with no key. find_servers finds dedicated servers by cores, RAM, storage, budget and location; get_provider gives a provider's rating, SLA uptime and recent outages.",
+  "url": "https://infracircle.dev",
+  "readme": "https://infracircle.dev/docs/mcp",
+  "runtime": "node",
+  "logo": "https://infracircle.dev/apple-touch-icon.png",
+  "author": "infracircle",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://infracircle.dev/mcp"
+    }
+  ]
+}
