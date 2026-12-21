@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Ascendant Chart",
+  "packageName": "@toolsdk-remote/ascendantchart",
+  "description": "Free hosted server with no authentication: astrology calculators for birth charts, transits, synastry, Vedic charts, returns and astrocartography, with a link to open each chart on the site.",
+  "url": "https://github.com/solcarty/ascendantchart",
+  "readme": "https://github.com/solcarty/ascendantchart#readme",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ascendantchart.com/mcp"
+    }
+  ]
+}
