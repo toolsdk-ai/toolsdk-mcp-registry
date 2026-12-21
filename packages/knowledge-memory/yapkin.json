@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Yapkin",
+  "packageName": "@toolsdk-remote/yapkin",
+  "description": "Saves words and phrases you're learning in Yapkin (Spanish, French, German and more) as flashcards, lists your deck with how well you know each card, and reports how many cards are due to review. Sign in with your Yapkin account through OAuth.",
+  "url": "https://yapkin.app/developers",
+  "readme": "https://github.com/constantinginga/yapkin-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.yapkin.app/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
