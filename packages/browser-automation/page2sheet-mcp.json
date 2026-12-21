@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Page2Sheet MCP",
+  "packageName": "@toolsdk-remote/page2sheet-mcp",
+  "description": "Hosted MCP server that extracts clean tables, prices, contacts, links and SEO metadata from any public web page for AI agents (7 read-only tools). The free tier works without an account or API key and returns a 10-row preview per table; Pro features need a US$19 one-time license key appended to the endpoint URL.",
+  "url": "https://github.com/dodamyofficial/page2sheet-mcp",
+  "readme": "https://github.com/dodamyofficial/page2sheet-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://page2sheet-mcp.dodamy-official.workers.dev/mcp"
+    }
+  ]
+}
