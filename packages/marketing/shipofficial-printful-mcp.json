@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Printful MCP (ShipOfficial)",
+  "packageName": "@toolsdk-remote/shipofficial-printful-mcp",
+  "description": "Hosted unofficial Printful MCP server with 21 curated, safety-annotated tools for the print-on-demand catalog, store products, orders, shipping rates and cost estimates. initialize and tools/list work without credentials; vendor API calls need the user's own Printful API token sent as an X-Upstream-* request header. Read-only by default.",
+  "url": "https://github.com/shipofficial/printful-mcp",
+  "readme": "https://github.com/shipofficial/printful-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "ShipOfficial",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.shipofficial.dev/printful/mcp"
+    }
+  ]
+}

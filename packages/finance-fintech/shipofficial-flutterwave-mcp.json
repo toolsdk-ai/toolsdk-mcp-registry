@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Flutterwave MCP (ShipOfficial)",
+  "packageName": "@toolsdk-remote/shipofficial-flutterwave-mcp",
+  "description": "Hosted unofficial Flutterwave MCP server with 22 curated, safety-annotated tools for payments, refunds, settlements, payouts and wallet balances. initialize and tools/list work without credentials; vendor API calls need the user's own Flutterwave secret key sent as an X-Upstream-* request header. Read-only by default.",
+  "url": "https://github.com/shipofficial/flutterwave-mcp",
+  "readme": "https://github.com/shipofficial/flutterwave-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "ShipOfficial",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.shipofficial.dev/flutterwave/mcp"
+    }
+  ]
+}

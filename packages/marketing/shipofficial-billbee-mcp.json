@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Billbee MCP (ShipOfficial)",
+  "packageName": "@toolsdk-remote/shipofficial-billbee-mcp",
+  "description": "Hosted unofficial Billbee MCP server with 21 curated, safety-annotated tools for multichannel orders, invoices, products, stock, customers and shipments. initialize and tools/list work without credentials; vendor API calls need the user's own Billbee credentials sent as X-Upstream-* request headers. Read-only by default.",
+  "url": "https://github.com/shipofficial/billbee-mcp",
+  "readme": "https://github.com/shipofficial/billbee-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "ShipOfficial",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.shipofficial.dev/billbee/mcp"
+    }
+  ]
+}

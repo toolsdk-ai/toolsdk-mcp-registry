@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "sevDesk MCP (ShipOfficial)",
+  "packageName": "@toolsdk-remote/shipofficial-sevdesk-mcp",
+  "description": "Hosted unofficial sevDesk MCP server with 22 curated, safety-annotated tools for contacts, invoices, vouchers, bank transactions and products. initialize and tools/list work without credentials; vendor API calls need the user's own sevDesk API token sent as an X-Upstream-* request header. Read-only by default.",
+  "url": "https://github.com/shipofficial/sevdesk-mcp",
+  "readme": "https://github.com/shipofficial/sevdesk-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "ShipOfficial",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.shipofficial.dev/sevdesk/mcp"
+    }
+  ]
+}

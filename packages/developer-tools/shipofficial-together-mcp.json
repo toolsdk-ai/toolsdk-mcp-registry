@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Together AI MCP (ShipOfficial)",
+  "packageName": "@toolsdk-remote/shipofficial-together-mcp",
+  "description": "Hosted unofficial Together AI MCP server with 22 curated, safety-annotated tools for usage, fine-tuning jobs, files, batch jobs, evaluations and dedicated deployments. initialize and tools/list work without credentials; vendor API calls need the user's own Together AI API key sent as an X-Upstream-* request header. Read-only by default.",
+  "url": "https://github.com/shipofficial/together-mcp",
+  "readme": "https://github.com/shipofficial/together-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "ShipOfficial",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.shipofficial.dev/together/mcp"
+    }
+  ]
+}
