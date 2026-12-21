@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "SparkPict",
+  "packageName": "@toolsdk-remote/com-sparkpict-sparkpict",
+  "description": "Generate 1K-4K watermark-free PNG images across 7 hosted AI models (Nano Banana 3, GPT Image 2.6, FLUX 3, Qwen Image 3.0) with commercial rights via remote Streamable HTTP and OAuth 2.1.",
+  "url": "https://sparkpict.com/mcp",
+  "readme": "https://github.com/lilike/sparkpict-skill/blob/main/README.md",
+  "logo": "https://sparkpict.com/logo.png",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sparkpict.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
