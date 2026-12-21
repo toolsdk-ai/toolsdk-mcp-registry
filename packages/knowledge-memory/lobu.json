@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Lobu",
+  "packageName": "@toolsdk-remote/lobu",
+  "description": "Open-source context layer and ontology for AI agents that defines entities, relationships, segments, and metrics once so every agent reads them the same way, with shared permission-aware memory, live tools, and durable Automations across ChatGPT, Claude, Codex, and custom agents. OAuth sign-in on the hosted endpoint; the project is also self-hostable. Official docs: https://lobu.ai/mcp. Published in the Official MCP Registry as io.github.lobu-ai/lobu.",
+  "url": "https://github.com/lobu-ai/lobu",
+  "readme": "https://lobu.ai/mcp",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "author": "Lobu",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lobu.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
