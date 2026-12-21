@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Spottable",
+  "packageName": "@toolsdk-remote/spottable",
+  "description": "Managed, read-only remote Facebook Marketplace MCP server for Claude, ChatGPT, Codex, Cursor, OpenCode, and cloud agents. Exposes 5 tools (search_marketplace, get_listing, get_listings, get_listing_photos, analyze_listing) for live local search, photo inspection, and local price comps over Streamable HTTP + OAuth 2.1 with zero Facebook logins or browser cookies.",
+  "url": "https://github.com/dannolan/spottable-mcp",
+  "readme": "https://spottableapp.com/mcp/",
+  "runtime": "node",
+  "license": "unknown",
+  "author": "Spottable",
+  "logo": "https://spottableapp.com/images/app-icon.webp",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.spottableapp.com/v1/mcp"
+    }
+  ]
+}
