@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "NetAPI",
+  "packageName": "@toolsdk-remote/netapi",
+  "description": "Checks domains and IPs against the NetAPI compromised lists, finds domains registered in the last 1-7 days by keyword, and returns Top 1M ranks and TLD, registrar and DNS provider figures. Free without an account.",
+  "url": "https://github.com/coderockers/netapi-mcp",
+  "readme": "https://github.com/coderockers/netapi-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.netapi.com/mcp/public"
+    }
+  ]
+}
