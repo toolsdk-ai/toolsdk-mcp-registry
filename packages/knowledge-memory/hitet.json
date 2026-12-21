@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Hitet - Visual Workspace for AI Agents",
+  "packageName": "@toolsdk-remote/hitet",
+  "description": "Official Hitet MCP service: infinite whiteboard for flowcharts, mind maps and diagrams, plus docs, kanban, forms, real-time collaboration and AI drafts.",
+  "url": "https://hitet.com/docs/mcp",
+  "readme": "https://hitet.com/docs/mcp",
+  "runtime": "node",
+  "license": "proprietary",
+  "author": "Hitet",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hitet.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
