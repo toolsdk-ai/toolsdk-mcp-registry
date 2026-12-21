@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "MyPropEdge",
+  "packageName": "@toolsdk-remote/mypropedge",
+  "description": "Compare prop-firm plans and challenge rules, inspect payout, drawdown, refund and trading-day evidence, and use strategy-validation context. Public read-only research tools work without authentication; private library and validation features use OAuth or a Bearer API key. No trading execution.",
+  "url": "https://github.com/Desmath3/MyPropEdge-MCP",
+  "readme": "https://github.com/Desmath3/MyPropEdge-MCP#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Tickwire Labs",
+  "logo": "https://edge.mypropguard.io/brand/favicons/favicon-orange-256x256.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edge.mypropguard.io/mcp"
+    }
+  ]
+}
