@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "DexTrading",
+  "packageName": "@toolsdk-remote/dextrading",
+  "description": "Official hosted MCP server for DexTrading: ranked on-chain traders to copy on Solana, BNB Chain, Base and Robinhood Chain (rankings also cover Ethereum, Arbitrum and Optimism), wallet report cards with red flags, side-by-side wallet comparisons, copy squads (several traders copied as one), the coins proven wallets are buying now, the meme coin narratives leading a chain and the proven wallets in each narrative. Seven read-only tools; no key or sign-in. Copy links open DexTrading's copy form, where the user confirms; figures are past results.",
+  "url": "https://github.com/DexTradingApp/dextrading-skills",
+  "readme": "https://dextrading.com/mcp",
+  "runtime": "node",
+  "logo": "https://dextrading.com/icon/android-chrome-512x512.png",
+  "author": "DexTrading",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dextrading.com/api/mcp"
+    }
+  ]
+}
