@@ -7,7 +7,7 @@
   "readme": "https://github.com/posttab/posttab-mcp#readme",
   "logo": "https://raw.githubusercontent.com/posttab/posttab-mcp/main/logo-400.png",
   "runtime": "node",
-  "license": "MIT",
+  "license": "Proprietary",
   "author": "PostTab",
   "env": {}
 }
