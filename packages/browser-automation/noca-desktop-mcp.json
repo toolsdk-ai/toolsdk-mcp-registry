@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "noca-desktop-mcp",
+  "packageName": "noca-desktop-mcp",
+  "description": "Source-available, local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop, Browser CDP, and Terminal control with DLP, approvals, and audit logging.",
+  "url": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
+  "readme": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp#readme",
+  "runtime": "python",
+  "license": "Source-Available & Commercial Dual License v1.0",
+  "env": {
+    "NOCA_SERVICE_TOKEN": {
+      "description": "Bearer token for local NVIDIA NOCA controller authentication.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
