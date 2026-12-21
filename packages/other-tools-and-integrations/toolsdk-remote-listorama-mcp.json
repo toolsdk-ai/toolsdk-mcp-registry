@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Listorama MCP",
+  "packageName": "@toolsdk-remote/listorama-mcp",
+  "description": "Official remote MCP server for Listorama — cinema camera, lighting, and grip equipment lists, 16,430+ gear catalog search, rental quote parsing, and sequential 512-channel DMX patching (exportable to Lumographe JSON and Blackout CSV).",
+  "readme": "https://getlistorama.com/mcp/",
+  "url": "https://github.com/nolocome-glitch/listorama-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "NOLO SAS",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cinecyclop.fr/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["lists:read", "catalog:read", "lists:write"]
+      }
+    }
+  ]
+}
