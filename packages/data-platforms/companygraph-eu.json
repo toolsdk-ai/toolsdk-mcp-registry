@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "name": "CompanyGraph EU",
+  "packageName": "companygraph-eu",
+  "description": "Zero-dependency European Company Registry (France SIRENE/RNE, Norway Bronnoysundregistrene, Finland PRH YTJ, Czech ARES), BODACC insolvency, live EU27 VIES VAT validation, and GLEIF LEI MCP server with SHA-256 provenance and local change-watch diffing.",
+  "url": "https://github.com/stephanet88/companygraph-eu",
+  "readme": "https://github.com/stephanet88/companygraph-eu#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Stephane Toue (Ackly)",
+  "env": {},
+  "bin": "companygraph-mcp"
+}
