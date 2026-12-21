@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "X402 Router",
+  "packageName": "@toolsdk-remote/x402-router",
+  "description": "Find, compare and preflight-check live x402 pay-per-call APIs (60,000+ live-verified endpoints across 7,200+ hosts) and route agents to the best match with backups. Free search, compare and preflight tools; paid routing at $0.01 USDC on Base and Solana. Also runs locally with npx -y x402-mcp-router.",
+  "url": "https://github.com/camerxnduff/x402-router-mcp",
+  "readme": "https://github.com/camerxnduff/x402-router-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "camerxnduff",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402route.com/mcp"
+    }
+  ]
+}
