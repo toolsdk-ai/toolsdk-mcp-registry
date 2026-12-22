@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Underbook hotel price check",
+  "packageName": "@toolsdk-remote/underbook",
+  "description": "Hosted read-only MCP server: one hotel stay's price per night on each booking site Google Hotels lists, lowest first, with the time of the check and a link to the full result. No sign-in and no account. Live checks have a daily limit. Tools: check_hotel_prices, how_underbook_works.",
+  "url": "https://underbook.co/mcp",
+  "readme": "https://underbook.co/mcp",
+  "runtime": "node",
+  "author": "Underbook",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://underbook-mcp.underbook.workers.dev/mcp"
+    }
+  ]
+}
