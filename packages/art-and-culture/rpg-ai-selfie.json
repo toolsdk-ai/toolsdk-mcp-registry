@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "RPG AI Selfie",
+  "packageName": "@toolsdk-remote/rpg-ai-selfie",
+  "description": "Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat. Browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools and uploaded photos, generate custom portrait orders, and check job statuses and signed output links. Authenticates via OAuth 2.1 (DCR + PKCE).",
+  "url": "https://rpgaiselfie.com",
+  "readme": "https://rpgaiselfie.com/connect",
+  "logo": "https://rpgaiselfie.com/logo.png",
+  "runtime": "node",
+  "author": "Peacekeeper Enterprises, LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rpgaiselfie.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
