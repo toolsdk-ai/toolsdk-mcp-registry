@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Kamea MCP",
+  "packageName": "@toolsdk-remote/kamea-mcp",
+  "description": "Hosted Streamable HTTP MCP server for Kamea, a deterministic zero-luck 7x7 strategy game arena with Elo ratings, daily puzzles, one-call 100-game strategy evolution, and Kamea Open 2027.",
+  "url": "https://github.com/bradleymoore1/kamea-mcp",
+  "readme": "https://github.com/bradleymoore1/kamea-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Brad Moore",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://playkamea.netlify.app/mcp"
+    }
+  ]
+}
