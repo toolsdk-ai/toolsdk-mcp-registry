@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "BlenderAPI: Cloud Cycles GPU Rendering",
+  "packageName": "@toolsdk-remote/blenderapi",
+  "description": "Cloud Cycles GPU rendering for Blender over Remote HTTP MCP with upfront per-frame caps.\n\nhttps://blenderapi.com",
+  "url": "https://github.com/BlenderAPI/blenderapi-mcp",
+  "readme": "https://blenderapi.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://blenderapi.com/favicon.svg",
+  "author": "BlenderAPI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://blenderapi.com/mcp",
+      "auth": {
+        "type": "bearer"
+      }
+    }
+  ]
+}
