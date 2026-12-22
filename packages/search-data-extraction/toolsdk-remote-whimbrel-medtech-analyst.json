@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "Whimbrel: Medtech Research",
   "packageName": "@toolsdk-remote/whimbrel-medtech-analyst",
-  "description": "For firms that sell to medical device companies. Whimbrel finds the device companies that could hire your firm, with why now and a source for each. Add Whimbrel in ChatGPT, Claude or another AI app, or use the web app. First month free.",
+  "description": "Whimbrel is the medtech research tool that finds the device companies most likely to hire your firm, with why now and a source for each. Built for firms that sell to medical device companies. Use Whimbrel in ChatGPT, Claude or any AI you already use. Try Whimbrel free for 14 days. No card required.",
   "url": "https://github.com/WhimbrelResearch/whimbrel-mcp",
   "readme": "https://whimbrelresearch.com/connect/",
   "runtime": "node",
