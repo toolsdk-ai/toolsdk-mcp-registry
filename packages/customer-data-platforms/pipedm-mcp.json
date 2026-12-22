@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "PipeDM Remote MCP",
+  "packageName": "pipedm-mcp",
+  "packageVersion": "1.1.3",
+  "bin": "pipedm-mcp",
+  "description": "24/7 ban-safe Remote MCP server & zero-dep stdio bridge for multi-social DM sales pipelines (Instagram, LinkedIn + Sales Navigator, WhatsApp Web, X, Messenger, TikTok). 11 scoped tools for pipeline triage, Smart Tracked Links, and human-approved DM draft queuing.",
+  "url": "https://github.com/vinzify/pipedm-mcp",
+  "readme": "https://github.com/vinzify/pipedm-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://pipedm.com/assets/stripe-pipedm-solo-512.png",
+  "author": "Vincenzo Romeo (PipeDM)",
+  "env": {
+    "PIPEDM_API_KEY": {
+      "description": "Scoped PipeDM workspace API key (pdm_live_...) created at https://pipedm.com/app#agents",
+      "required": true,
+      "secret": true
+    }
+  }
+}
