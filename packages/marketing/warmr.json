@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Warmr",
+  "packageName": "@toolsdk-remote/warmr",
+  "description": "Hosted MCP server for Warmr, a social media publishing tool: plan, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube, read account statistics and reply to Instagram comments. Sign in with OAuth; the free plan includes the server and 4 posts a month per network.",
+  "url": "https://warmr.pt-pro.ch/en/ai-assistant",
+  "readme": "https://warmr.pt-pro.ch/en/ai-assistant",
+  "runtime": "node",
+  "logo": "https://warmr.pt-pro.ch/warmr/icon-512.png",
+  "author": "PT-PRO",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://warmr.pt-pro.ch/app/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
