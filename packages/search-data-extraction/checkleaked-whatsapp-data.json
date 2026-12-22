@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "WhatsApp Data API",
+  "packageName": "@toolsdk-remote/checkleaked-whatsapp-data",
+  "description": "Hosted read-only server for WhatsApp number data: check whether a number is on WhatsApp, read its public profile and business profile, run live bulk checks, search a number database by country, category or location, and add carrier, Telegram and breach lookups. 19 tools, no messaging. Needs a prepaid API key in the x-rapidapi-key header; unpaid calls return an x402 payment request.",
+  "url": "https://github.com/eduair94/whatsapp-mcp-server",
+  "readme": "https://whatsapp.checkleaked.cc/docs",
+  "runtime": "node",
+  "logo": "https://whatsapp.checkleaked.cc/favicon-96x96.png",
+  "author": "CheckLeaked",
+  "env": {
+    "WHATSAPP_DATA_API_KEY": {
+      "description": "WhatsApp Data API key, sent as the x-rapidapi-key header.",
+      "required": false,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whatsapp-mcp.checkleaked.com/mcp"
+    }
+  ]
+}
