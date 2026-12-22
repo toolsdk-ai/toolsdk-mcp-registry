@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "TripMemo Photo Books",
+  "packageName": "@toolsdk-remote/app-tripmemo-photo-books",
+  "description": "Shows illustrated printed travel photo book cover designs for a place or trip, with prices and delivery dates, then opens the chosen cover on tripmemo.app to add photos and order. Read-only, no sign-in.",
+  "url": "https://github.com/tripmemoapp/tripmemo-mcp",
+  "readme": "https://github.com/tripmemoapp/tripmemo-mcp#readme",
+  "runtime": "node",
+  "license": "Proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tripmemo.app/mcp"
+    }
+  ]
+}
