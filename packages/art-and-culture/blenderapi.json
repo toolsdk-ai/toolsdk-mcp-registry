@@ -9,14 +9,16 @@
   "license": "MIT",
   "logo": "https://blenderapi.com/favicon.svg",
   "author": "BlenderAPI",
-  "env": {},
+  "env": {
+    "BLENDERAPI_API_KEY": {
+      "description": "Scoped BlenderAPI project key passed via Authorization: Bearer bapi_...",
+      "required": true
+    }
+  },
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://blenderapi.com/mcp",
-      "auth": {
-        "type": "bearer"
-      }
+      "url": "https://blenderapi.com/mcp"
     }
   ]
 }
