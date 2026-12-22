@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Resync",
+  "packageName": "@toolsdk-remote/resync-mcp",
+  "description": "Team secrets manager built on OpenBao: list organisations, projects and key names, set or delete keys after a confirm step, and read the values of keys you name.",
+  "url": "https://resyncsecrets.com/mcp",
+  "logo": "https://resyncsecrets.com/brand/resync-tile-512.png",
+  "author": "Devino Solutions",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.resyncsecrets.com/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["secrets:list", "secrets:read", "secrets:write", "offline_access"]
+      }
+    }
+  ]
+}
