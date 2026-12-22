@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "VibeCodePicks",
+  "packageName": "@toolsdk-remote/vibecodepicks",
+  "description": "Live free MCP server (https://vibecodepicks.com/api/mcp) that lets AI assistants search, compare and recommend 584 active verified AI tools by goal, budget and platform, with official-source pricing checks.",
+  "url": "https://vibecodepicks.com",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vibecodepicks.com/api/mcp"
+    }
+  ]
+}
