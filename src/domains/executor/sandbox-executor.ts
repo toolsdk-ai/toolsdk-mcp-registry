@@ -47,7 +47,9 @@ export class SandboxExecutor implements ToolExecutor {
         request.inputData || {},
         request.envs,
       );
-      console.log(`[SandboxExecutor] Tool ${request.toolKey} executed successfully in sandbox`);
+      console.log(
+        JSON.stringify({ executor: "sandbox", event: "tool_success", toolKey: request.toolKey }),
+      );
       return result;
     } catch (error) {
       console.error(
