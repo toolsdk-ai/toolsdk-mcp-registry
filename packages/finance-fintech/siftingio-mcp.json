@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "SiftingIO Market Data",
+  "packageName": "siftingio-mcp",
+  "description": "Official SiftingIO MCP server for live prices, historical bars, company fundamentals, holdings and market calendars, with WebSocket collection tools. Requires a SiftingIO API key; data access follows the user’s plan.",
+  "url": "https://github.com/SiftingIO/siftingio-mcp",
+  "readme": "https://sifting.io/integrations/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "SIFTING_API_KEY": {
+      "description": "API key from the SiftingIO dashboard. Required for market-data calls.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
