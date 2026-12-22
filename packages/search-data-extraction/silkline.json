@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Silkline",
+  "packageName": "@toolsdk-remote/silkline",
+  "description": "Live public data from 35 Chinese and global platforms (Xiaohongshu, Douyin, Weibo, WeChat, Taobao, Bilibili, TikTok and more) through 300+ endpoints, priced per record. tools/list and search_endpoints work without a key; data calls need a Silkline API key sent as a Bearer token.",
+  "url": "https://github.com/silklinedata/silkline-mcp",
+  "readme": "https://silklinedata.com/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Silkline",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.silklinedata.com/mcp"
+    }
+  ]
+}
