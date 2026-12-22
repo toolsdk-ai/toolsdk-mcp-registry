@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "AIPriceChart MCP",
+  "packageName": "aipricechart-mcp",
+  "description": "Zero-hallucination MCP server for live LLM token API pricing, prompt-caching discounts, AI image/video/audio media APIs, and coding-plan vs. pay-as-you-go break-even math backed by https://aipricechart.com.",
+  "url": "https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/aipricechart-mcp",
+  "readme": "https://github.com/usoftglobal/skillflare-open-ecosystem/blob/main/mcp-servers/packages/aipricechart-mcp/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Skillflare Data Research",
+  "env": {}
+}
