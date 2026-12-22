@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Open Medical Reasoning (YPipe MCP)",
+  "packageName": "@toolsdk-remote/open-medical-reasoning-mcp",
+  "description": "Zero-auth remote Streamable HTTP MCP discovery server for Open Medical Reasoning (CC-BY-4.0): inspect 14 peer-reviewed clinical guideline KnowledgeModules and a 34,658-triple WHO ATC drug-drug interaction RDF/SKOS engine (parameters, units, [min, max) lab thresholds, DOI/PMID citations) via ypipe_inspect_module. Deterministic offline ypipe_evaluate execution runs locally via YPipe at http://127.0.0.1:12000/mcp.",
+  "url": "https://github.com/neurosymbolic-ai/open-medical-reasoning",
+  "readme": "https://github.com/neurosymbolic-ai/open-medical-reasoning#readme",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "iunera Research",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ypipe.com/mcp"
+    }
+  ]
+}
