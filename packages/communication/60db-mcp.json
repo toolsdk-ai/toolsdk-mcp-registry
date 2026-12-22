@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "60db",
+  "packageName": "@toolsdk-remote/60db-mcp",
+  "description": "Official 60db server for voice work: text to speech, speech to text, voices, meetings, music, phone calls and call analysis. Needs a 60db account. Buying or releasing a phone number requires explicit confirmation.",
+  "url": "https://github.com/60db-ai/mcp",
+  "readme": "https://docs.60db.ai/mcp-server/introduction",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "60db",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.60db.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
