@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "ConsistentCharacterAI",
+  "packageName": "@toolsdk-remote/com-consistentcharacterai-consistent-character",
+  "description": "Generate, edit, upscale, and remove backgrounds for visually consistent AI characters across poses, outfits, and scenes using saved character libraries or up to 5 reference images.",
+  "url": "https://consistentcharacterai.com/mcp",
+  "readme": "https://consistentcharacterai.com/mcp",
+  "logo": "https://consistentcharacterai.com/logo.png",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://consistentcharacterai.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
