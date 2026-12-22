@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "FarsiRouter",
+  "packageName": "@toolsdk-remote/farsirouter-mcp",
+  "description": "Hosted MCP server of the FarsiRouter AI API gateway: search hundreds of AI models, read live prices in USD and Toman next to the official price, estimate what a workload costs and read the docs. Tools: search_models, get_model, list_providers, estimate_cost, search_docs, read_doc, get_balance. Every tool is read-only and six of the seven work without a key; get_balance needs a FarsiRouter API key in the Authorization header. Streamable HTTP. The same server also ships on npm and PyPI as farsirouter-mcp (stdio bridge).",
+  "url": "https://github.com/farsirouter-ai/farsirouter-mcp",
+  "readme": "https://github.com/farsirouter-ai/farsirouter-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://farsirouter.ir/android-chrome-512x512.png",
+  "author": "farsirouter-ai",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://farsirouter.ir/mcp"
+    }
+  ]
+}
