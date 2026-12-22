@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "PriceGate Edge Tools",
+  "packageName": "@toolsdk-remote/pricegate-edge-tools",
+  "description": "Zero-auth, stateless sub-2ms Streamable HTTP MCP server providing 7 read-only compliance, accounting, and DevSecOps tools: US HTS tariff stacking (MFN/301/232/MPF/HMF/IEEPA), German ZUGFeRD/XRechnung to DATEV EXTF 700 CSV conversion, global e-invoice & tax ID validation (Poland KSeF FA(3)/NIP, Saudi ZATCA Phase 2/TLV QR, France Factur-X 2026/SIREN/SIRET/TVA, Italy FatturaPA SDI/Partita IVA, Spain VeriFactu 2026/NIF/CIF, Korea NTS e-Tax/BRN, Japan PINT-JP/T-Number, Brazil NF-e IBS/CBS/Alphanumeric CNPJ), EU EN 16931 validation, PostgreSQL migration lock auditing, OpenAPI 3.x breaking-change diffing, and Supabase RLS security scanning.",
+  "url": "https://github.com/leijiexuray-art/pricegate-tools",
+  "readme": "https://github.com/leijiexuray-art/pricegate-tools#readme",
+  "logo": "https://pricegate-tools.leijiexuray.workers.dev/icon.svg",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pricegate-tools.leijiexuray.workers.dev/mcp"
+    }
+  ]
+}
