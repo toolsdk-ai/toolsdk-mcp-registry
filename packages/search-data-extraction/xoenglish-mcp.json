@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xoenglish/xoenglish-mcp",
+  "name": "XO English Corpus MCP",
+  "description": "Zero-dependency MIT MCP server connecting AI assistants to XO English's 4.84M+ timestamped English sentences across TV shows, movies, TED talks, and classic books, with morphological/pronoun-slot search, 4-register usage stats, and episode timestamps. No API key required for core corpus tools.",
+  "url": "https://github.com/xoenglish/xoenglish-mcp",
+  "readme": "https://www.xoenglish.com/",
+  "runtime": "node",
+  "license": "mit",
+  "author": "XO English",
+  "env": {}
+}
