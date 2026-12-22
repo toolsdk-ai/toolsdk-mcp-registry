@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AI-Search (/llms.txt, JSON-LD) SEO Auditor & E-Commerce CSV MCP",
+  "packageName": "@toolsdk-remote/llms-txt-seo-auditor",
+  "description": "Stateless zero-auth Streamable HTTP MCP server (6 tools) for 10-point Technical SEO & AI-Search readiness audits (/llms.txt, GPTBot/ClaudeBot robots.txt, Schema.org JSON-LD, sitemapindex catalog extraction, WAF 403 challenge detection) and e-commerce CSV/XML reconciliation.",
+  "readme": "https://github.com/thanvantuan/llms-txt-seo-auditor#readme",
+  "url": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "thanvantuan",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://radar-day-gia.radardaygia.workers.dev/mcp"
+    }
+  ]
+}
