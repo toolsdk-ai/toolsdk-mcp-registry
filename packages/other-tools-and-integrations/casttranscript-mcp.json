@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "CastTranscript MCP",
+  "packageName": "@toolsdk-remote/casttranscript-mcp",
+  "description": "Public Streamable HTTP MCP server for CastTranscript that resolves Apple Podcasts, Spotify, Castbox, iHeart, Acast, and RSS episodes into show metadata and ready-to-transcribe deep links.",
+  "url": "https://casttranscript.com/mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://casttranscript.com/mcp"
+    }
+  ]
+}
