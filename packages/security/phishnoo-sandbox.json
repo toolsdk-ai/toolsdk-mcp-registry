@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Phishnoo Sandbox",
+  "packageName": "@toolsdk-remote/phishnoo-sandbox",
+  "description": "Keyless read-only Phishnoo Sandbox MCP: synthetic Human Firewall Score from Deep Reporting, sample phishing campaign results and training progress (demo data only; the keyed endpoint is not listed).",
+  "url": "https://github.com/PangPang83/phishnoo-sandbox-mcp",
+  "readme": "https://api.phishnoo.nl/docs/toolsdk/",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.phishnoo.nl/mcp/chatgpt"
+    }
+  ]
+}
