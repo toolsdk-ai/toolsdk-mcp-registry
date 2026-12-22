@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SpideyData MCP Server",
+  "packageName": "@toolsdk-remote/spideydata-mcp",
+  "description": "Hosted SpideyData MCP server with two tools that discover and call 111 web, SERP, SEO, social media and Google Maps data capabilities. Requires a SpideyData Team API key sent as a Bearer token.",
+  "url": "https://github.com/spideydata/spideydata-mcp",
+  "readme": "https://kieapi.com/api-docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "SpideyData",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kieapi.com/mcp"
+    }
+  ]
+}
