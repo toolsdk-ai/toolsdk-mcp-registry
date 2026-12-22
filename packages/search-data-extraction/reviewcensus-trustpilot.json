@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "ReviewCensus",
+  "packageName": "@toolsdk-remote/reviewcensus-trustpilot",
+  "logo": "https://reviewcensus.com/apple-touch-icon.png",
+  "description": "Unofficial hosted server for public Trustpilot data. Reads a company's score, star split and recent reviews, filters reviews by stars, language or date, searches companies and lists categories by country. 9 read-only tools. Works without a key, with shortened answers; an API key returns full answers.",
+  "url": "https://github.com/eduair94/reviewcensus-mcp",
+  "readme": "https://reviewcensus.com/trustpilot-mcp-server",
+  "runtime": "node",
+  "author": "ReviewCensus",
+  "env": {
+    "REVIEWCENSUS_KEY": {
+      "description": "Optional ReviewCensus API key, sent as the x-api-key header. Without it answers are shortened.",
+      "required": false,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.reviewcensus.com/mcp"
+    }
+  ]
+}
