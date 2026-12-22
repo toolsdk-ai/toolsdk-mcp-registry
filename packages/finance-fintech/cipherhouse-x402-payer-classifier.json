@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CipherHouse x402 Payer Classifier",
+  "packageName": "@toolsdk-remote/cipherhouse-x402-payer-classifier",
+  "description": "Free read-only remote MCP server for Base x402 USDC payment analytics. Calls lookup_seller on any Base payTo address to estimate human-like, agent-like, script-like, and operator-test payer shares from public EIP-3009 onchain transfers. Heuristic estimates from a ~1.2% Base block sample, not verified identities.",
+  "url": "https://x402.ratingplay.cc/lookup/?src=toolsdk-mcp&utm_source=toolsdk-mcp&utm_medium=directory&utm_campaign=x402-classifier",
+  "readme": "https://github.com/cipherhouse-hq/x402-traffic-classifier",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CipherHouse",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402.ratingplay.cc/mcp"
+    }
+  ]
+}
