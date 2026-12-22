@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "SealedIn MCP",
+  "packageName": "sealedin-mcp",
+  "description": "Discover models, prices, routes and documentation for SealedIn, a privacy-focused AI router with no account or registration required, including uncensored models and abliterated routes. Read-only discovery requires no key; local prepaid inference is separately opt-in.",
+  "url": "https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+  "readme": "https://sealedin.ai/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
