@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "BF16 MCP Server",
+  "packageName": "bf16-mcp-server",
+  "description": "Official MCP server for bf16.ai, an OpenAI- and Anthropic-compatible API for 1M-context open-weight LLMs. Lists live models and per-1M token pricing, estimates workload costs with prompt-cache hit rates, generates client setup configs, and runs zero-data-retention chat completions. Catalog, cost estimation, and client setup tools work without an API key; completions require BF16_API_KEY.",
+  "url": "https://github.com/BF16-AI/bf16-mcp-server",
+  "readme": "https://github.com/BF16-AI/bf16-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "BF16_API_KEY": {
+      "description": "bf16.ai API key, used only by the bf16_complete tool.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
