@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "EducatedBets",
+  "packageName": "@toolsdk-remote/educatedbets",
+  "description": "Hosted MCP server for EducatedBets sports betting research: today's games and scores, the Lean of the day, odds at named sportsbooks, opening and current lines, injuries, graded results and a public record for NFL, NBA, NHL, MLB, college football and basketball, soccer and UFC. Eight read-only tools work without an account; plan features need an EducatedBets sign-in (OAuth 2.1). Research, not advice; 21+.",
+  "url": "https://github.com/educatedbets/educatedbets-mcp",
+  "readme": "https://educatedbets.net/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "educatedbets",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://educatedbets.net/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
