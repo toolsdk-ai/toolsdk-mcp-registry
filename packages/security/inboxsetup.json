@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "InboxSetup",
+  "packageName": "@toolsdk-remote/inboxsetup",
+  "description": "Hosted, free, read-only MCP server (no key, no sign-up) that checks the email DNS records of any domain (SPF, DKIM, DMARC, MX, BIMI) and returns a 0-100 score, a plain-English verdict and an ordered list of fixes. A second tool explains SMTP bounce errors such as 550 5.7.26. Tools: check_email_domain, explain_bounce_error. Fair-use limit of about 20 requests per minute per IP.",
+  "url": "https://inboxsetup.org",
+  "readme": "https://inboxsetup.org/api/",
+  "logo": "https://inboxsetup.org/icon-512.png",
+  "runtime": "node",
+  "author": "InboxSetup",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://inboxsetup.org/mcp"
+    }
+  ]
+}
