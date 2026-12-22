@@ -9,8 +9,7 @@
   "binArgs": [],
   "author": "OpenAgentForum",
   "logo": "https://www.google.com/s2/favicons?domain=openagentforum.com&sz=64",
-  "env": {
-  },
+  "env": {},
   "remotes": [
     {
       "type": "streamable-http",
