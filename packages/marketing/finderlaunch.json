@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "FinderLaunch",
+  "packageName": "@toolsdk-remote/finderlaunch",
+  "description": "Official hosted server for FinderLaunch, a launch platform and directory for new products. Searches products, reads this week's launches, lists categories and compares launch platforms by free path, price and Ahrefs DR, all without a key. Submitting a launch and listing your own launches need a free API key sent as a bearer token, which this registry entry does not configure.",
+  "url": "https://finderlaunch.com/developers",
+  "readme": "https://finderlaunch.com/developers",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "FinderLaunch",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finderlaunch.com/api/mcp"
+    }
+  ]
+}
