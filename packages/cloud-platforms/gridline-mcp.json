@@ -8,6 +8,10 @@
   "runtime": "node",
   "license": "MIT",
   "env": {
-    "GRIDLINE_TOKEN": { "description": "Gridline API key. Optional: without it the server offers a browser login.", "required": false, "secret": true }
+    "GRIDLINE_TOKEN": {
+      "description": "Gridline API key. Optional: without it the server offers a browser login.",
+      "required": false,
+      "secret": true
+    }
   }
 }
