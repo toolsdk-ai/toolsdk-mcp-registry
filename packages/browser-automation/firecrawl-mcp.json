@@ -1,15 +1,17 @@
 {
   "type": "mcp-server",
+  "name": "Firecrawl",
   "packageName": "firecrawl-mcp",
-  "description": "Integration with FireCrawl to provide advanced web scraping capabilities for extracting structured data from complex websites.",
-  "url": "https://github.com/mendableai/firecrawl-mcp-server",
+  "description": "Access web data with Firecrawl (Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor) into Markdown or structured JSON, plus data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer).",
+  "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "readme": "https://github.com/firecrawl/firecrawl-mcp-server#readme",
   "runtime": "node",
-  "license": "unknown",
+  "license": "MIT",
   "env": {
     "FIRECRAWL_API_KEY": {
-      "description": "YOUR-API-KEY",
-      "required": true
+      "description": "Firecrawl API key for full tool access and Firecrawl Alexandria data providers.",
+      "required": true,
+      "secret": true
     }
-  },
-  "name": "FireCrawl MCP Server"
+  }
 }
