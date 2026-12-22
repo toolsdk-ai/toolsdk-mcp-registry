@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "uistax",
+  "description": "MCP server and UI design rules for AI coding agents (Claude Code, Cursor, Windsurf, Copilot). Gives agents a 4-pt spacing grid, type hierarchy, theme tokens and all required UI states so the UI they build is consistent and doesn't look AI-generated. Works across React, React Native, Flutter, Android and iOS.",
+  "url": "https://github.com/skmdroid/uistax-free",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "uistax"
+}
