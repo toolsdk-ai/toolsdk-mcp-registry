@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:antofallea/ChronoWeave",
+  "name": "ChronoWeave",
+  "description": "Zero-core-dependency Python vector index and stdio MCP server for agent memory combining hashed or custom embeddings, exponential temporal recency, source-group-capped corroboration, and fsync'd JSONL WAL persistence.",
+  "url": "https://github.com/antofallea/ChronoWeave",
+  "readme": "https://github.com/antofallea/ChronoWeave#readme",
+  "author": "antofallea",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}
