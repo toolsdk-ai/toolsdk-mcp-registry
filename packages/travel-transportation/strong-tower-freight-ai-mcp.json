@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Strong Tower Consulting Freight & AI MCP Server",
+  "packageName": "@toolsdk-remote/strong-tower-freight-ai-mcp",
+  "description": "Zero-authentication remote Streamable HTTP freight engineering MCP server by Strong Tower Consulting, LLC (https://strongtoweronline.com/, Forest City, Iowa; serving freight transportation since 2008). Exposes 10 live tools for USDOT/MC carrier safety, 12-point fraud audit, Class 7/8 truck VIN recalls, weekly EIA diesel FSC, 50-state FMCSA census, ANSI X12 EDI validation/generation, LTL NMFC density, and freight math. Exspeedite is a Strong Tower company.",
+  "url": "https://github.com/stjmelliott/strong-tower-freight-ai-mcp",
+  "readme": "https://github.com/stjmelliott/strong-tower-freight-ai-mcp#readme",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "Strong Tower Consulting, LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://strongtoweronline.com/mcp"
+    }
+  ]
+}
