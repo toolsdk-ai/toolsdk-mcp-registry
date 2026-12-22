@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FramingBlueprint MCP",
+  "packageName": "@toolsdk-remote/framingblueprint-mcp",
+  "description": "Official hosted Streamable HTTP MCP server for FramingBlueprint.com: 5 deterministic North American carpentry & deck framing calculators per 2021 IRC & AWC DCA-6 (stair stringer, common rafter & birdsmouth, deck joist span, multi-ply deck beam span, and NIST PS 20 lumber board feet / USFS sawlog scaling). Read-only, stateless, free, no authentication required.",
+  "url": "https://framingblueprint.com/mcp",
+  "readme": "https://framingblueprint.com/mcp",
+  "runtime": "node",
+  "author": "FramingBlueprint",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://framingblueprint.com/api/mcp"
+    }
+  ]
+}
