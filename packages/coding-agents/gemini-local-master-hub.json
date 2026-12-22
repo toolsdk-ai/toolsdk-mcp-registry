@@ -2,9 +2,7 @@
   "type": "mcp-server",
   "name": "Gemini Local Master Hub",
   "packageName": "gemini-local-master-hub",
-  "binArgs": [
-    "--stdio"
-  ],
+  "binArgs": ["--stdio"],
   "description": "Cross-platform (Windows/macOS/Linux) all-in-one local MCP & OpenAPI 3.1 hub (v2.11.2, 53 tools across 9 groups + ask-gemini-mcp reverse bridge): Tailscale Funnel / Cloudflare / ngrok, SecretPath / OAuth 2.1 + PIN, Nonce-CSP Mission Control Console (:28791) with Permission Center, declarative run_pipeline, persistent UTF-8 terminal_session, auto-rollback edits + Checkpoints, pluggable dispatch_agent & mcp_hub, per-client Chrome DevTools tab isolation, ~9ms persistent Win32 desktop worker, and offline OCR.",
   "url": "https://github.com/441777523/gemini-local-master-hub",
   "readme": "https://github.com/441777523/gemini-local-master-hub#readme",
