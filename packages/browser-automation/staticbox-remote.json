@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "StaticBox",
+  "packageName": "@toolsdk-remote/staticbox",
+  "description": "Persistent cloud Chrome browser on a fixed US residential IP over Streamable HTTP MCP (https://staticbox.co/mcp) and CDP, keeping authenticated sessions alive across runs with live human handoff. Instant 5-minute no-signup guest browser and 7-day free trial, then $5/month.",
+  "url": "https://github.com/staticbox-co/staticbox",
+  "readme": "https://staticbox.co/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://staticbox.co/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
