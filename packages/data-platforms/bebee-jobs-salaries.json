@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "beBee Jobs & Salaries",
+  "packageName": "@toolsdk-remote/bebee-jobs-salaries",
+  "description": "Public read-only remote Streamable HTTP MCP server for labor market data across 99 countries (including US, ES, GB, DE, FR, MX, BR, PT, AO) and 41 languages. Provides 13 tools, 7 prompts, and 6 resources covering salary benchmarks, city purchasing power, skill premiums, job search, and local service pros with zero authentication required. Also ships CC BY 4.0 open datasets catalog and OpenAPI 3.1 spec.",
+  "url": "https://github.com/jcamara-oink/bebee-mcp-docs",
+  "readme": "https://bebee.com/ai-apps",
+  "runtime": "node",
+  "author": "BEBEE PLATFORM SL",
+  "logo": "https://bebee.com/og-image.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bebee.com/mcp"
+    }
+  ]
+}
