@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AgentMemory",
+  "packageName": "agentmemory-local",
+  "description": "Local-first SQLite/FTS5 project memory and Git Intelligence MCP server for coding agents. Stores architectural decisions with Git and SHA-256 file evidence (withholding stale advice when referenced files change), Error Memory, session checkpoints, and read-only Git preflight, historical risk, and dependency/architecture analysis with linked-worktree isolation.",
+  "url": "https://github.com/emirhannavdar/AgentMemory",
+  "readme": "https://github.com/emirhannavdar/AgentMemory/blob/main/docs/MCP.md",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "emirhannavdar",
+  "env": {
+    "AGENTMEMORY_DB": {
+      "description": "Optional custom SQLite database file path outside the repository.",
+      "required": false,
+      "secret": false
+    }
+  }
+}
