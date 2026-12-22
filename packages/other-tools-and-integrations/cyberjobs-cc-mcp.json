@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CyberJobs.cc Cybersecurity Jobs & Salaries MCP",
+  "packageName": "@toolsdk-remote/cyberjobs-cc-mcp",
+  "description": "Official remote MCP server for CyberJobs.cc (cc.cyberjobs/mcp v2.0.0). Search live US, UK, Canadian, and European cybersecurity job postings (SOC, cloud security, AppSec, detection engineering, GRC, IAM, pentesting, cleared DoD 8140, and remote AI red-teaming) with employer-stated salary bands and country eligibility, read directly from employer ATS boards every 3 hours. Four read-only tools, no API key required.",
+  "url": "https://cyberjobs.cc/data#mcp",
+  "readme": "https://cyberjobs.cc/llms.txt",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "CyberJobs.cc",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cyberjobs.cc/api/mcp"
+    }
+  ]
+}
