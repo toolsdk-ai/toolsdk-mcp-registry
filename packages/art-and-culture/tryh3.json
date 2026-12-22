@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "TryH3",
+  "packageName": "@toolsdk-remote/com-tryh3-tryh3",
+  "description": "Make viral AI videos from 100+ meme, dance, and transformation templates or generate MiniMax H3 & Seedance videos with synchronized audio via remote Streamable HTTP and OAuth 2.1.",
+  "url": "https://tryh3.com/mcp",
+  "readme": "https://github.com/lilike/tryh3-skill/blob/main/README.md",
+  "logo": "https://tryh3.com/logo.png",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tryh3.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
