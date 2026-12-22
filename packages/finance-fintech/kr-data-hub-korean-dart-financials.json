@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "KR Data Hub — Korean DART English Financials",
+  "packageName": "@toolsdk-remote/kr-data-hub-korean-dart-financials",
+  "description": "English DART financial statements and 90-day disclosure records for 350 Korean listed companies (KOSPI 200 + KOSDAQ 150), normalized from the FSS Open DART English API. Free 10-company sample tools; paid tools cost $0.01–$0.05 USDC on Base per call via x402 and return payment requirements without moving funds. Disclosures refresh via a Cloudflare Cron Trigger.",
+  "url": "https://github.com/zenithse1211/korea-dart-english-financials",
+  "readme": "https://krdata-dart-api.krdata.workers.dev/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "KR Data Hub",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://krdata-dart-api.krdata.workers.dev/mcp"
+    }
+  ]
+}

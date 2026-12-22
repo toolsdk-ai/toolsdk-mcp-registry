@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "KR Data Hub — Seoul Commercial Area Summary",
+  "packageName": "@toolsdk-remote/kr-data-hub-seoul-commercial-area",
+  "description": "Seoul commercial area data for AI agents: 427 administrative dongs, 552,422 stores, resident population, and 12-month apartment/commercial real-estate metrics from Korean government open data. Free service_info tool; commercial_area_summary is $0.01 USDC on Base per call via x402 and returns payment requirements without moving funds.",
+  "url": "https://github.com/zenithse1211/korea-commercial-district-data",
+  "readme": "https://krdata-commercial-area.pages.dev/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "KR Data Hub",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://krdata-api.krdata.workers.dev/mcp"
+    }
+  ]
+}
