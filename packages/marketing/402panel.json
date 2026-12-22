@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "402panel",
+  "packageName": "@toolsdk-remote/402panel",
+  "description": "Wholesale social media services (followers, likes, views, subscribers and more on Instagram, TikTok, YouTube, Facebook, Telegram, X, Spotify, Twitch and LinkedIn) for AI agents. Listing services and quotes are free; placing an order is paid over x402 (USDC on Base) and needs no account or API key.",
+  "url": "https://github.com/402panel/402panel-mcp",
+  "readme": "https://402panel.com/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://402panel.com/logo.png",
+  "author": "402panel",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.402panel.com/mcp"
+    }
+  ]
+}
