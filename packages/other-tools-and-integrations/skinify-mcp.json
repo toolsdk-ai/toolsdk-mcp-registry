@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Skinify: Skincare Shop (Tunisia only)",
+  "packageName": "@toolsdk-remote/skinify-mcp",
+  "description": "Tunisia only. Official hosted MCP server of the Skinify online skincare shop: search products with prices in Tunisian dinars, get the total with delivery, create an order link with the form filled in, send an order request, ask for a call, or write to support. The shop calls to confirm and the customer pays in cash on delivery. No sign-in.",
+  "url": "https://skinify.ai/tn/en/order-with-chatgpt/",
+  "readme": "https://skinify.ai/tn/en/order-with-chatgpt/",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Skinify",
+  "logo": "https://skinify.ai/assets/v2/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.skinify.ai/mcp"
+    }
+  ]
+}
