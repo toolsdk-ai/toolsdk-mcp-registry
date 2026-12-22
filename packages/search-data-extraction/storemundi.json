@@ -14,9 +14,7 @@
       "url": "https://storemundi.eu/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "api"
-        ]
+        "scopes": ["api"]
       }
     }
   ]
