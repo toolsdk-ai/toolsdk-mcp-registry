@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:antofallea/nexus-ai",
+  "name": "NEXUS AI",
+  "description": "Budget-aware Python/FastAPI AI gateway with constrained Rust/Python model and context routing, /v1/plan preflight estimates, local PyTorch generation, ChronoWeave memory, and a stdio MCP bridge exposing plan, chat, and remember.",
+  "url": "https://github.com/antofallea/nexus-ai",
+  "readme": "https://github.com/antofallea/nexus-ai#readme",
+  "author": "antofallea",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}
