@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Soundza",
+  "packageName": "@toolsdk-remote/soundza",
+  "description": "Official hosted server for Soundza, a free library of sound effects, music loops and ambience. Search sounds and packs, download WAV or MP3 files, or generate new sound effects from a prompt. Free for commercial use, no attribution needed.",
+  "url": "https://github.com/soundza/soundza-mcp",
+  "readme": "https://soundza.com/developers",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Soundza",
+  "logo": "https://soundza.com/apple-touch-icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.soundza.com/mcp/oauth",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["sounds"]
+      }
+    }
+  ]
+}
