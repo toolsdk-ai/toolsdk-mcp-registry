@@ -1,0 +1,29 @@
+{
+  "type": "mcp-server",
+  "name": "Veselo MCP",
+  "packageName": "@toolsdk-remote/veselo-mcp",
+  "description": "Remote Streamable HTTP MCP server (https://veselo.ai/mcp, OAuth 2.1 + Bearer API key) for the Veselo unified OpenAI/Anthropic-compatible AI API gateway. Provides 13 MCP tools to browse 200+ models and voices, check balance and usage, and run text, image, video, TTS, STT, music, embedding, and rerank models, alongside 83 free browser/server tools and the zero-dependency veselo-ai Node CLI.",
+  "url": "https://github.com/KOLAYDER69/veselo-ai",
+  "readme": "https://veselo.ai/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Veselo AI",
+  "logo": "https://veselo.ai/icons/mark-512.png",
+  "env": {
+    "VESELO_API_KEY": {
+      "description": "Optional Bearer API key (sk-vsl-...) for clients that do not use browser OAuth 2.1.",
+      "required": false,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://veselo.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
