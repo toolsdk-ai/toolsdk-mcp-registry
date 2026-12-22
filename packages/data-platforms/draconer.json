@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Draconer",
+  "packageName": "@toolsdk-remote/draconer",
+  "description": "Official hosted Streamable HTTP MCP server for Draconer (com.draconer/ucp-mcp, v1.4.2). Zero-auth read-only search across 21,100+ personalized gifts, <1s live preview links, 10%-20% Mix & Match pricing, 20-market delivery cutoffs, and 22 CC-BY-4.0 retail benchmark datasets (18 tools).",
+  "readme": "https://draconer.com/agents.md",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "Draconer LLC",
+  "logo": "https://draconer.com/wp-content/themes/draconer-parity/assets/chatgpt-app-icon-light-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://draconer.com/api/ucp/mcp"
+    }
+  ]
+}
