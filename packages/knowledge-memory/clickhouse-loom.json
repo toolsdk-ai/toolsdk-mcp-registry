@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "ClickHouse Loom",
+  "packageName": "clickhouse-loom",
+  "description": "Self-hosted context plane for coding agents (Claude Code, Codex, Cursor, and Gemini CLI). Stores shared memory, indexed code, document search, and run history in one Apache-2.0 server, links lessons to code symbols, and flags stale memories when commits change that code.",
+  "url": "https://github.com/ClickHouse/loom",
+  "readme": "https://loom.clickhouse.com",
+  "runtime": "python",
+  "license": "Apache-2.0",
+  "author": "ClickHouse",
+  "env": {}
+}
