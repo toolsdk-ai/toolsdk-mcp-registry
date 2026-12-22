@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "SEO·AEO·GEO",
+  "packageName": "@toolsdk-remote/seo-aeo-geo",
+  "description": "Audits a public page as Google and the AI search crawlers (OAI-SearchBot, Claude-SearchBot, PerplexityBot) see it and returns prioritized fixes a coding agent can apply.",
+  "url": "https://github.com/aalhadc/seo-aeo-geo-mcp",
+  "readme": "https://github.com/aalhadc/seo-aeo-geo-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://seoaeogeo.app/mcp"
+    }
+  ]
+}
