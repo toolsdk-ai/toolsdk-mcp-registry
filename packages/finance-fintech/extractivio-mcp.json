@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Extractivio",
+  "packageName": "@toolsdk-remote/extractivio-mcp",
+  "description": "Hosted Streamable HTTP MCP server that converts text-based PDF bank and credit card statements into structured transactions (ISO date, description, signed amount, running balance) with a per-row running-balance check. Tools: convert_statement, validate_ofx, list_conversions, get_usage. initialize and tools/list work without credentials; every tools/call needs an Extractivio API key sent as a Bearer token (free tier: 30 pages/month, JSON and CSV), which this entry does not configure.",
+  "url": "https://github.com/gjarrosson/extractivio-mcp",
+  "readme": "https://www.extractivio.com/docs/mcp",
+  "runtime": "node",
+  "license": "CC BY 4.0",
+  "author": "Extractivio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.extractivio.com/api/mcp"
+    }
+  ]
+}
