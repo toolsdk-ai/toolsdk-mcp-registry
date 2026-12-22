@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Spur",
+  "packageName": "@toolsdk-remote/spur",
+  "description": "Official hosted MCP server for Spur. Run WhatsApp broadcasts, draft and submit WhatsApp templates, build Spur and Shopify segments, look up and update contacts, and read and answer inbox conversations across WhatsApp, Instagram, Messenger, live chat and email. Sign in with a Spur account (OAuth 2.1).",
+  "readme": "https://www.spurnow.com/mcp/quickstart",
+  "url": "https://github.com/spurnow/spur-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Spur",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.spurnow.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
