@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Hire Overseas",
+  "packageName": "@toolsdk-remote/hire-overseas-mcp",
+  "description": "Hosted Streamable HTTP MCP server at https://api.hireoverseas.com/mcp for searching vetted remote talent across the Philippines, Latin America, and Africa, benchmarking offshore salaries, estimating US hiring savings, building shareable shortlists, and requesting candidate introductions. Keyless search over Streamable HTTP (no API key required).",
+  "readme": "https://www.hireoverseas.com/agents",
+  "url": "https://github.com/Hire-Overseas/hire-overseas-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Hire Overseas",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.hireoverseas.com/mcp"
+    }
+  ]
+}
