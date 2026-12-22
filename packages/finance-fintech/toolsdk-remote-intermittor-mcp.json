@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Intermittor MCP",
+  "packageName": "@toolsdk-remote/intermittor-mcp",
+  "description": "Official remote MCP server for Intermittor — French intermittent du spectacle 507-hour tracker, AEM PDF importer, CDDU collective-bargaining timesheet builder (IDCC 3097, 2642, 3090, 1285), and France Travail ARE daily allowance simulator (Annexes 8 & 10).",
+  "readme": "https://intermittor.fr/mcp/",
+  "url": "https://github.com/nolocome-glitch/intermittor-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "NOLO SAS",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.intermittor.fr/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "write", "delete"]
+      }
+    }
+  ]
+}
