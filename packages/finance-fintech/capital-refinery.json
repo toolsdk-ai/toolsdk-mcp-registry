@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Capital Refinery — Verified Deal Memory MCP",
+  "packageName": "@toolsdk-remote/capital-refinery",
+  "description": "Read-only private-markets MCP server exposing cell-cited financials, QoE bridges, covenant headroom, and typed refusals for PE, private credit, and M&A. Hosted Streamable HTTP endpoint; requires a tenant-scoped mcp:read API key (Bearer). Also in the official MCP Registry as com.capitalrefinery/verified-deal-memory.",
+  "url": "https://github.com/duainemcdonald/capitalrefinery-mcp",
+  "readme": "https://github.com/duainemcdonald/capitalrefinery-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Capital Refinery",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://capitalrefinery.com/api/mcp/v1"
+    }
+  ]
+}
