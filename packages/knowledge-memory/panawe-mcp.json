@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Panawe",
+  "packageName": "@toolsdk-remote/panawe-mcp",
+  "description": "Hosted Panawe MCP server: search, read, summarize, translate and export your own Panawe transcripts and meeting notes, and start new transcriptions. OAuth 2.1 sign-in on panawe.com, no API key.",
+  "url": "https://github.com/panawe-ai/panawe-mcp",
+  "readme": "https://github.com/panawe-ai/panawe-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.panawe.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
