@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "BaZi Brief MCP",
+  "packageName": "bazi-brief-mcp",
+  "description": "Deterministic Four Pillars (BaZi) chart calculation corrected to true solar time: longitude, equation of time and historical IANA time-zone/DST rules, with year and month pillars from the Sun's apparent ecliptic longitude and a side-by-side check of clock-time versus corrected pillars. No API key required.",
+  "url": "https://github.com/bazibrief/bazi-brief-mcp",
+  "readme": "https://github.com/bazibrief/bazi-brief-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "BaZi Brief (https://bazibrief.com)",
+  "env": {}
+}
