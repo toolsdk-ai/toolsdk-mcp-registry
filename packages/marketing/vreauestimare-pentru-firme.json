@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "VreauEstimare pentru firme",
+  "packageName": "@toolsdk-remote/vreauestimare-pentru-firme",
+  "description": "Find a Romanian business's page on VreauEstimare.ro, a directory of local tradespeople and service businesses, and claim it, or sign up a business that has no page yet. A person at the business finishes in a browser, from a confirmation email. No account and no key.",
+  "url": "https://github.com/vreauestimare/vreauestimare-mcp",
+  "readme": "https://github.com/vreauestimare/vreauestimare-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://vreauestimare.ro/android-chrome-512x512.png",
+  "author": "VreauEstimare.ro",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vreauestimare.ro/mcp"
+    }
+  ]
+}
