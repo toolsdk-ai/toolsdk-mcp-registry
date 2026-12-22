@@ -32,7 +32,9 @@ export class LocalExecutor implements ToolExecutor {
         arguments: request.inputData,
       });
 
-      console.log(`[LocalExecutor] Tool ${request.toolKey} executed successfully`);
+      console.log(
+        JSON.stringify({ executor: "local", event: "tool_success", toolKey: request.toolKey }),
+      );
       return result;
     } finally {
       await closeConnection();
