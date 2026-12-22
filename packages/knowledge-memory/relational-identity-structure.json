@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:antofallea/relational-identity-structure",
+  "name": "Relational Identity Structure (RIS)",
+  "description": "Local Python entity-resolution graph engine and stdio MCP server representing entity identity via deterministic weighted relational hash signatures for similarity lookup, comparison, and merging.",
+  "url": "https://github.com/antofallea/relational-identity-structure",
+  "readme": "https://github.com/antofallea/relational-identity-structure#readme",
+  "author": "antofallea",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}
