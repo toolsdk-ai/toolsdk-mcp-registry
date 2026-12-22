@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Spotify Data",
+  "packageName": "@toolsdk-remote/checkleaked-spotify-data",
+  "logo": "https://spotify.checkleaked.cc/apple-touch-icon.png",
+  "description": "Unofficial server for public Spotify data. Reads track play counts, artist monthly listeners and top cities, albums, playlists, charts by country, stored daily play-count history and ISRC lookups. 15 read-only tools. Needs an API key sent as a Bearer token; unpaid calls return an x402 payment request.",
+  "url": "https://github.com/eduair94/spotify-data-mcp",
+  "readme": "https://spotify.checkleaked.cc/spotify-mcp-server",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "CheckLeaked",
+  "env": {
+    "SPOTIFY_API_KEY": {
+      "description": "Spotify Data API key, sent as Authorization: Bearer <key>. The free trial needs no card.",
+      "required": false,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spotify-proxy.checkleaked.cc/mcp"
+    }
+  ]
+}
