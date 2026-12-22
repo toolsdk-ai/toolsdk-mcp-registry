@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Packpat Custom Packaging",
+  "packageName": "@toolsdk-remote/packpat-mcp",
+  "description": "Official hosted MCP server for Packpat, an online editor and print service for custom mailer boxes and folding cartons from 100 pieces. Recommends a box for product dimensions, creates and edits box designs, previews them in 3D, checks print readiness and returns print quotes. Payment is completed by the user on packpat.com. AI artwork uses account credits. Sign in with OAuth 2.1.",
+  "url": "https://github.com/packpat/packpat-agent-tools",
+  "readme": "https://github.com/packpat/packpat-agent-tools#connect-through-hosted-mcp",
+  "runtime": "node",
+  "author": "Packpat",
+  "logo": "https://packpat.com/packpat-mark.svg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://packpat.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["projects:read", "projects:write", "orders:read"]
+      }
+    }
+  ]
+}
