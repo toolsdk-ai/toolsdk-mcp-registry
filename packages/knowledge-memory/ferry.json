@@ -13,9 +13,7 @@
       "url": "https://ferrynotes.app/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "notes"
-        ]
+        "scopes": ["notes"]
       }
     }
   ]
