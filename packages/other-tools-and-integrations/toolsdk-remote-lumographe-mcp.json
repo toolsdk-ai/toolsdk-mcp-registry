@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Lumographe DMX MCP",
+  "packageName": "@toolsdk-remote/lumographe-mcp",
+  "description": "Official remote MCP server for Lumographe, an offline-first 2D/3D lighting plot and live DMX512 console (Art-Net 4, sACN, CRMX) for macOS, Windows, iPadOS, iOS, and Android. Supports scoped OAuth 2.1 permissions (dmx:read, plot:design, dmx:control) with 1-step undo for inspecting fixtures, patching DMX addresses, and controlling scenes and live cues.",
+  "readme": "https://lumographe.com/mcp/",
+  "url": "https://github.com/nolocome-glitch/lumographe-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "NOLO SAS",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.lumographe.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["dmx:read", "plot:design", "dmx:control"]
+      }
+    }
+  ]
+}
