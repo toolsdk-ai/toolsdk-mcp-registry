@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Levea AI Video Editor",
+  "packageName": "@toolsdk-remote/levea-ai-video-editor",
+  "description": "Hosted video editor for AI agents: cuts, captions, vertical reframes, color, motion graphics and MP4 export, with rendered preview frames.",
+  "url": "https://github.com/brajendrak00068/agentic-ai-video-production",
+  "readme": "https://github.com/brajendrak00068/agentic-ai-video-production#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/brajendrak00068/agentic-ai-video-production/main/mcp-server/icon-512.png",
+  "author": "Levea",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.livecore.ai/api/v1/misc/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
