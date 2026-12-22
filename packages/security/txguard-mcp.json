@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "TxGuard",
+  "packageName": "@toolsdk-remote/txguard-mcp",
+  "description": "Pre-sign transaction, EIP-712 signature, address/contract, and token security firewall for AI agents across 6 EVM chains (Base, Ethereum, Arbitrum, Optimism, Polygon, BSC) and Solana. Returns EIP-191 signed ALLOW/WARN/BLOCK verdicts.",
+  "url": "https://github.com/idioma/txguard",
+  "readme": "https://github.com/idioma/txguard#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://txguard.aiutino-sfida.workers.dev/mcp"
+    }
+  ]
+}
