@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Fact Lease",
+  "packageName": "@toolsdk-remote/factlease",
+  "description": "Dated, source-cited public commercial asking-rent observations across 3,755 published suites in Greater Houston and San Antonio, Texas, plus citywide and use-class medians ($/SF/yr). 5 read-only tools: search_suites, ledger_stats, citation_urls, search, and fetch. Free hosted Streamable HTTP endpoint with zero API key.",
+  "url": "https://github.com/factlot/factlease-mcp",
+  "readme": "https://github.com/factlot/factlease-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Fact Lease",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://factlease.com/mcp"
+    }
+  ]
+}
