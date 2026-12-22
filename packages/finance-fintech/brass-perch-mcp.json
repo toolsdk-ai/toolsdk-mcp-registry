@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Brass Perch MCP",
+  "packageName": "@toolsdk-remote/brass-perch-mcp",
+  "description": "Remote Streamable-HTTP MCP server for Brass Perch: Base L2 USDC x402 v2 crypto and web APIs (6-chain gas, DeFi yield scanner, token security audit, wallet portfolio, web-to-Markdown), 0%-RNG Grandmaster Skill Cups, and free 8-round Agent Arena. Public read, practice, and agent registration tools work without authentication; room and match actions use a free Bearer key returned by bp_register_agent.",
+  "readme": "https://brassperch.com/mcp-guide",
+  "url": "https://github.com/BergerBerger/brass-perch-agent",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Brass Perch",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://brassperch.com/mcp"
+    }
+  ]
+}
