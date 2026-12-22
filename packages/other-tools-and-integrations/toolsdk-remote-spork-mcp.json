@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Spork MCP",
+  "packageName": "@toolsdk-remote/spork-mcp",
+  "description": "More tools than you can shake a fork or spoon at. Hosted OAuth 2.1 MCP server exposing 12 tools across 8 everyday web and media utilities: website screenshots, URL to Markdown, schema-validated JSON extraction, HTML to PDF, background removal, image transforms, Whisper audio transcription, and FLUX.2 image generation. Works with Claude, Claude Code, ChatGPT, Codex, Cursor, and any Streamable HTTP MCP client.",
+  "readme": "https://spork.run/mcp",
+  "url": "https://github.com/spork-run/spork-plugin",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Family Media LLC (spork-run)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.spork.run/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
