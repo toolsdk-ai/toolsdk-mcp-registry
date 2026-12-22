@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "name": "securepayAPI Docs",
+  "packageName": "securepayapi",
+  "binArgs": ["mcp"],
+  "description": "Search and read the securepayAPI documentation: card payments with Payment Intents, the checkout widget, subscriptions and signed webhooks. Read-only; it needs no API key and cannot create payments.",
+  "readme": "https://github.com/securepayAPI/securepayAPI/tree/main/packages/node#readme",
+  "url": "https://github.com/securepayAPI/securepayAPI",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "securepayAPI",
+  "env": {}
+}
