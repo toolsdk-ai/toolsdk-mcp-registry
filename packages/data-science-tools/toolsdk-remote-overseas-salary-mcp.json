@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "OverseasSalary MCP",
+  "packageName": "@toolsdk-remote/overseas-salary-mcp",
+  "description": "Remote OAuth 2.1 MCP server to compare global offshore salary benchmarks across regions and roles and estimate hiring savings.",
+  "readme": "https://overseassalary.com/connect",
+  "url": "https://github.com/IRL-MCPs/overseas-salary-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "OverseasSalary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://overseassalary.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

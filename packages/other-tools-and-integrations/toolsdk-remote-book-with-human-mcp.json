@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "BookWithHuman MCP",
+  "packageName": "@toolsdk-remote/book-with-human-mcp",
+  "description": "Remote OAuth 2.1 MCP server where real human specialists call venues without online booking (dentists, doctors, mechanics, restaurants) and confirm your slot.",
+  "readme": "https://bookwithhuman.com/connect",
+  "url": "https://github.com/IRL-MCPs/book-with-human-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "BookWithHuman",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bookwithhuman.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

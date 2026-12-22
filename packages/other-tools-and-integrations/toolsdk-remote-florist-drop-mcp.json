@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "FloristDrop MCP",
+  "packageName": "@toolsdk-remote/florist-drop-mcp",
+  "description": "Remote OAuth 2.1 MCP server for same-day local flower delivery arranged directly with top-rated neighborhood florists across US zip codes.",
+  "readme": "https://floristdrop.com/connect",
+  "url": "https://github.com/IRL-MCPs/florist-drop-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "FloristDrop",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://floristdrop.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

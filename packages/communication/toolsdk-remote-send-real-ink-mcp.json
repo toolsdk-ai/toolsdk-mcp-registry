@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "SendRealInk MCP",
+  "packageName": "@toolsdk-remote/send-real-ink-mcp",
+  "description": "Remote OAuth 2.1 MCP server to compose and mail physical handwritten letters on heavy archival stationery with real pen ink and postage stamps.",
+  "readme": "https://sendrealink.com/connect",
+  "url": "https://github.com/IRL-MCPs/send-real-ink-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "SendRealInk",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sendrealink.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

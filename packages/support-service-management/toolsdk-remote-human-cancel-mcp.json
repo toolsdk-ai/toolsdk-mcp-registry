@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "HumanCancel MCP",
+  "packageName": "@toolsdk-remote/human-cancel-mcp",
+  "description": "Remote OAuth 2.1 MCP server where human advocates sit on hold to cancel recurring subscriptions and negotiate lower bills with written confirmation.",
+  "readme": "https://humancancel.com/connect",
+  "url": "https://github.com/IRL-MCPs/human-cancel-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "HumanCancel",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://humancancel.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

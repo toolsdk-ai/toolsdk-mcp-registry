@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "SubmitMyDir MCP",
+  "packageName": "@toolsdk-remote/submit-my-dir-mcp",
+  "description": "Remote OAuth 2.1 MCP server for human-verified product launches across 50+ startup, SaaS, AI, and MCP directories with a live submission checklist.",
+  "readme": "https://submitmydir.com/connect",
+  "url": "https://github.com/IRL-MCPs/submit-my-dir-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "SubmitMyDir",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://submitmydir.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

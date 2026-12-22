@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "ShareMyReport MCP",
+  "packageName": "@toolsdk-remote/share-my-report-mcp",
+  "description": "Remote OAuth 2.1 MCP server to publish HTML reports, proposals, and styled Markdown documents to live hosted URLs with optional password and view tracking.",
+  "readme": "https://sharemyreport.com/connect",
+  "url": "https://github.com/IRL-MCPs/share-my-report-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ShareMyReport",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sharemyreport.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
