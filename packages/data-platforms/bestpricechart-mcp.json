@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "BestPriceChart MCP",
+  "packageName": "bestpricechart-mcp",
+  "description": "Deterministic MCP server for consumer electronics, camera, audio, gaming, and home hardware new/used fair-price bands and accessory-trap checks backed by https://bestpricechart.com.",
+  "url": "https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/bestpricechart-mcp",
+  "readme": "https://github.com/usoftglobal/skillflare-open-ecosystem/blob/main/mcp-servers/packages/bestpricechart-mcp/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Skillflare Data Research",
+  "env": {}
+}
