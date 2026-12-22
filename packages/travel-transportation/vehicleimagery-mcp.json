@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Vehicle Imagery",
+  "packageName": "vehicleimagery-mcp",
+  "description": "Official MCP server for the Vehicle Imagery API. Search a vehicle catalog by make, model and year, check which camera views and factory paint colors exist for a car, and get links to studio-quality car images.",
+  "url": "https://github.com/vehicleimagery/vehicleimagery-mcp",
+  "readme": "https://github.com/vehicleimagery/vehicleimagery-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "VI_API_KEY": {
+      "description": "API key for the Vehicle Imagery API, available on request at https://vehicleimagery.com/contact.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
