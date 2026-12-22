@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "Sailplan.net MCP",
+  "packageName": "@toolsdk-remote/sailplan-mcp",
+  "description": "Sailing planner MCP server: 13.9k+ marinas, 35.5k+ bays, anchorage shelter scoring, Bora/Jugo/Meltemi/Mistral wind risk, marine forecasts, tides, 20-year ERA5 history, 140 yacht polars, coastline-safe routing, and GPX publishing to interactive maps, H.264 MP4 videos, and posters. Public read-only access works at /mcp; OAuth 2.1 at /mcp/oauth unlocks personal cruises and GPX publishing.",
+  "url": "https://github.com/lukaszolek/sailplan-mcp",
+  "readme": "https://sailplan.net/ai",
+  "license": "MIT",
+  "logo": "https://sailplan.net/icons/icon-512.png",
+  "runtime": "python",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sailplan.net/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://sailplan.net/mcp/oauth",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write", "mcp:publish", "profile"]
+      }
+    }
+  ]
+}
