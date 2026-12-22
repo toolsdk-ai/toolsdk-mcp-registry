@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "packageName": "x-apikey-mcp",
+  "description": "Official MCP server for X-APIKEY: live OpenAI-compatible LLM catalog, chat completions, 4K image generation, XVoice Studio TTS, and B2B digital catalog search through one pay-as-you-go API key.",
+  "url": "https://github.com/thieuhoangviet/x-apikey-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {
+    "XAPIKEY_API_KEY": {
+      "description": "Pay-As-You-Go API key from https://x-apikey.com (optional for keyless live model listing)",
+      "required": false,
+      "secret": true
+    }
+  },
+  "name": "X-APIKEY MCP",
+  "readme": "https://github.com/thieuhoangviet/x-apikey-mcp#readme"
+}
