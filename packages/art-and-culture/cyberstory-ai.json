@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "CyberStory AI",
+  "packageName": "@toolsdk-remote/cyberstory-ai",
+  "description": "Official remote MCP server for CyberStory AI. Browse and author interactive CyberStory fiction directly from your AI assistant. Search published stories and reading adventures, create new story drafts from an idea, inspect or revise existing drafts, choose cover and scene art styles, and submit stories for review. Authenticates via OAuth 2.1 (DCR + PKCE).",
+  "url": "https://cyberstory.ai",
+  "readme": "https://cyberstory.ai/connect",
+  "logo": "https://dbegwddniyr2b.cloudfront.net/peacekeeper/cyberstory-ai-logo.svg",
+  "runtime": "node",
+  "author": "Peacekeeper Enterprises, LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cyberstory.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
