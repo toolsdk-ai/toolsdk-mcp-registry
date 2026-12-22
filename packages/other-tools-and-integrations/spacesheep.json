@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Spacesheep",
+  "packageName": "@toolsdk-remote/spacesheep",
+  "description": "Official hosted server for Spacesheep. Publish pages your agent writes to a private, shareable URL, then read, comment on and update them. OAuth sign-in on the same endpoint.",
+  "url": "https://spacesheep.dev/setup",
+  "readme": "https://spacesheep.dev/docs/mcp-tools",
+  "runtime": "node",
+  "logo": "https://spacesheep.dev/favicon.svg",
+  "author": "Spacesheep",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.spacesheep.dev/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
