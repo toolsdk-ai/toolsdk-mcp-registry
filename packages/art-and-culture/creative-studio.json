@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Creative Studio: AI Video & Image",
+  "packageName": "@toolsdk-remote/creative-studio",
+  "description": "Hosted remote MCP server for generating and editing AI images and video, recording voiceovers, transcribing audio and video, creating music and sound effects, and editing media such as background removal, upscaling, trimming, subtitles and lip sync.",
+  "url": "https://creativesagents.com/",
+  "readme": "https://github.com/SalumuRamazani/creative-studio-marketplace/blob/main/plugins/creative-studio/README.md",
+  "runtime": "node",
+  "author": "Creative MCP Studio",
+  "logo": "https://creativesagents.com/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://creativesagents.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
