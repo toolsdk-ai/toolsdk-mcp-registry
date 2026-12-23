@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Studio Router",
+  "packageName": "@toolsdk-remote/studiorouter",
+  "description": "Make and edit AI videos, images and audio with models from multiple providers through one MCP connection. No subscription, no markup on generations, and failed ones are free. See the price before you generate.",
+  "url": "https://studiorouter.com/connect",
+  "readme": "https://github.com/studiorouter/skills#readme",
+  "runtime": "node",
+  "logo": "https://studiorouter.com/mark.svg",
+  "author": "Studio Router",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.studiorouter.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
