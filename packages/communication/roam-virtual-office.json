@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Roam Virtual Office",
+  "packageName": "@toolsdk-remote/roam-virtual-office",
+  "description": "Meetings, chat, and follow-ups from your Roam virtual office. Search and read meeting transcripts and Magic Minutes summaries, read and post chat messages, look up people and groups, and check your calendar. Hosted server; sign in with OAuth.",
+  "url": "https://github.com/WonderInventions/roam-plugins",
+  "readme": "https://developer.ro.am/docs/integrations/mcp",
+  "runtime": "node",
+  "logo": "https://raw.githubusercontent.com/WonderInventions/roam-plugins/main/assets/logo.png",
+  "author": "Roam",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.ro.am/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
