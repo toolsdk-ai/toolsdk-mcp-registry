@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "GuGuData.AI",
+  "packageName": "@toolsdk-remote/gugudata-ai-mcp",
+  "description": "Official hosted Remote MCP server (MCP 2026-07-28 + OAuth 2.1/PKCE) for Japan corporate due diligence and compliance: NTA Corporate Number, Qualified Invoice T-Number verification, METI gBizINFO profiles, FSA EDINET filings, global sanctions, and US SEC EDGAR. Credit-based pricing; verified in the Official MCP Registry as ai.gugudata/gugudata-ai.",
+  "url": "https://www.gugudata.ai/document",
+  "readme": "https://www.gugudata.ai/document",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "GuGuData",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gugudata.ai",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
