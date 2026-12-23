@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "BestEOR.co",
+  "packageName": "@toolsdk-remote/besteor",
+  "description": "Looks up what employer of record (EOR) providers charge per employee a month (97 providers, each fee linked to the provider's own page), what an employer pays on top of a salary in 139 countries, and which providers employ in a country. Read-only, no key or account.",
+  "url": "https://besteor.co/mcp-server",
+  "readme": "https://besteor.co/mcp-server",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://besteor.co/api/mcp"
+    }
+  ]
+}
