@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Pangolinfo Amazon Data MCP",
+  "packageName": "pangolinfo-amazon-data-mcp",
+  "description": "Official stdio bridge to Pangolinfo Amazon Data MCP with 19 ecommerce and market intelligence tools.",
+  "url": "https://github.com/pangolinfo/amazon-data-mcp",
+  "readme": "https://github.com/pangolinfo/amazon-data-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "PANGOLINFO_API_KEY": {
+      "description": "API key for the hosted Pangolinfo MCP server.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
