@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Pangolinfo Amazon Reviews MCP",
+  "packageName": "pangolinfo-amazon-reviews-mcp",
+  "description": "Official Amazon Reviews MCP for AI agents: ratings, complaint signals, review media and structured VOC research.",
+  "url": "https://github.com/pangolinfo/amazon-reviews-mcp",
+  "readme": "https://github.com/pangolinfo/amazon-reviews-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "PANGOLINFO_API_KEY": {
+      "description": "API key for the hosted Pangolinfo MCP server.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
