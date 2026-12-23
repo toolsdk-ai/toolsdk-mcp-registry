@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "x402 Pre-Flight & Bazaar Readiness Checker (Remote)",
+  "packageName": "@toolsdk-remote/northwestwa-x402-preflight",
+  "description": "Remote Streamable HTTP MCP server from NorthWest Wa with 36 tools (17 free *_sample tools plus 19 paid tools): x402 pre-flight and manifest-drift checks, AI-readiness and agent-commerce audits, MCP server, sitemap SEO and email-DNS checks, Canadian solar, grid emissions, clean-energy incentives, energy project and company data, Japanese corporate lookup and property-hazard checks, and a Japan directory. No account or API key to connect: initialize and tools/list are free, and paid tools are paid per call with x402 v2 in USDC on Base, 0.0050-0.3500 USDC, so paid calls need an x402-capable wallet.",
+  "url": "https://github.com/Northwestwa/x402-agent-starter",
+  "readme": "https://api.northwestwa.com/v1/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.northwestwa.com/mcp"
+    }
+  ]
+}
