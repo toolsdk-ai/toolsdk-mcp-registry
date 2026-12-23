@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "WorkEmailFinder",
+  "packageName": "@toolsdk-remote/workemailfinder",
+  "description": "Hosted MCP server for cold email prep: ranked likely work email formats for a person's name and company domain, cleaning of 1 to 40 email addresses per call (syntax, common domain typos, disposable domains, role inboxes), live MX, SPF, DMARC and DKIM checks for a sending domain, safe company homepage lookup that honors robots.txt, and one-line cold email openers. No account or API key.",
+  "url": "https://workemailfinder.com",
+  "readme": "https://workemailfinder.com/docs/mcp",
+  "runtime": "node",
+  "author": "WorkEmailFinder",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://workemailfinder.com/api/mcp"
+    }
+  ]
+}
