@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Citelyn",
+  "packageName": "@toolsdk-remote/citelyn-mcp",
+  "description": "Hosted Citelyn MCP server: track how ChatGPT, Perplexity, Gemini, Claude, and Google AI mention and cite your site, inspect Search Console rankings and site watch, and review drafted pages or placements. 17 tools with OAuth 2.1 (PKCE, dynamic client registration).",
+  "url": "https://github.com/zvizr/citelyn-cli",
+  "readme": "https://citelyn.com/developers",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://citelyn.com/apple-touch-icon.png",
+  "author": "Citelyn",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.citelyn.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
