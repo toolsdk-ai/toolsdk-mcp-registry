@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "GetAScraper Google Lens OCR",
+  "packageName": "@toolsdk-remote/getascraper-google-lens-ocr",
+  "description": "Image to text and scanned PDF OCR with word boxes, plus Google Lens reverse image search, from two Apify Actors by getascraper, called through the hosted Apify MCP server. Sign in with your own Apify account; Actor runs are billed to that account.",
+  "url": "https://apify.com/getascraper/google-lens-ocr",
+  "readme": "https://apify.com/getascraper/google-lens-ocr",
+  "runtime": "node",
+  "author": "getascraper",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=getascraper/google-lens-ocr,getascraper/google-lens-visual-search",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
