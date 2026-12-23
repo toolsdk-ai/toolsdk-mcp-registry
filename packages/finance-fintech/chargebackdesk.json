@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "ChargebackDesk",
+  "packageName": "@toolsdk-remote/chargebackdesk",
+  "description": "Official hosted remote MCP server for Stripe chargebacks and disputes: inspect each dispute with its deadline, answer evidence questions from your own records, and review the written response. Responses are sent only from the ChargebackDesk website, by your tap or Autopilot.",
+  "url": "https://thechargebackdesk.com/assistants/mcp",
+  "readme": "https://github.com/dheerajitbhu/chargebackdesk-plugin#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.thechargebackdesk.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
