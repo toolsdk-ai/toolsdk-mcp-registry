@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "3Dstudio.co AI Render",
+  "packageName": "@toolsdk-remote/3dstudio-co-ai-render",
+  "description": "Hosted MCP server for 3Dstudio.co AI Render, from an architectural visualization studio working since 2013. Turns a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal architectural render, and also renders DWG/DXF plans and 3D model files. Edit a finished render: change materials or style, relight, redesign or stage a room, fix an area, upscale to HD or animate it. The same renderer runs as plugins for SketchUp, Revit, Rhino, Archicad and 3ds Max and as apps in ChatGPT and Claude. OAuth 2.1 sign-in, no API key. Free renders to start; unlimited HD renders and edits on every paid plan.",
+  "url": "https://3dstudio.co/tools/ai-render/",
+  "readme": "https://3dstudio.co/tools/ai-render/build-with-ai/",
+  "logo": "https://3dstudio.co/wp-content/uploads/2022/02/cropped-3D-Studio-Round-Icon.png",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.3dstudio.co/api/mcp/auth",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["render"]
+      }
+    }
+  ]
+}
