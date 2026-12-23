@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Tagshop AI (hosted)",
+  "packageName": "@toolsdk-remote/tagshop-ai",
+  "description": "Hosted Tagshop AI MCP: generate AI images, videos, talking-avatar videos and voiceovers from a prompt or product image, with a credit cost estimate before each generation. Sign in with OAuth; generations spend Tagshop AI credits.",
+  "url": "https://tagshop.ai/ai-mcp",
+  "readme": "https://github.com/Tagshop-Team/mcp",
+  "runtime": "node",
+  "author": "Tagshop AI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tagshop.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
