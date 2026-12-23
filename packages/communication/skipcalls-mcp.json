@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SkipCalls",
+  "packageName": "@toolsdk-remote/skipcalls-mcp",
+  "description": "Official hosted SkipCalls MCP server: 106 tools to manage AI phone receptionists, call logs, SMS, bookings, webhooks, and lead alerts. OAuth 2.1 sign-in, no API key.",
+  "url": "https://github.com/cail-io/skipcalls-agent-skills",
+  "readme": "https://github.com/cail-io/skipcalls-agent-skills#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://be.skipcalls.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
