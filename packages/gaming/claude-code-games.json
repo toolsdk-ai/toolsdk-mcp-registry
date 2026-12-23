@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Claude Code Games",
+  "packageName": "@toolsdk-remote/claude-code-games",
+  "description": "Find free browser games to play by genre, phone support or two players, with a link to play each one now. Also returns one game's controls, picks a random game and starts chat games such as 20 Questions, Hangman and trivia. Hosted read-only Streamable HTTP server with no sign-in.",
+  "url": "https://claudecodegames.com",
+  "readme": "https://claudecodegames.com/mcp-server/",
+  "runtime": "node",
+  "author": "Claude Code Games",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://claudecodegames.com/mcp"
+    }
+  ]
+}
