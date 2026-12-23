@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Photo Book – Fernscout",
+  "packageName": "@toolsdk-remote/photo-book-fernscout",
+  "description": "Make a printed photo book in the conversation: add photos, choose an idea, look through every page and order the finished book.",
+  "url": "https://github.com/severinlindenmann/fernscout-photo-book",
+  "readme": "https://github.com/severinlindenmann/fernscout-photo-book#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://books.fernscout.ch/img/mark.png",
+  "author": "Fernscout",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://books.fernscout.ch/mcp"
+    }
+  ]
+}
