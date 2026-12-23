@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "OpenGenogram Symbols",
+  "packageName": "@toolsdk-remote/opengenogram",
+  "description": "Free, read-only lookup of the 177 genogram symbols in Open Genogram Notation, used in therapy, social work, nursing and medicine. Find a symbol by name, meaning or looks, read how to draw it and a common mistake, get the drawing rules, printable one-page PDFs and citations. Tools: search_symbols, explain_symbol, drawing_rules, printable_sheets, cite_notation. No authentication.",
+  "url": "https://github.com/williamhsu/opengenogram-mcp",
+  "readme": "https://github.com/williamhsu/opengenogram-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/williamhsu/opengenogram-mcp/main/logo.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "OpenGenogram",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://opengenogram.com/mcp"
+    }
+  ]
+}
