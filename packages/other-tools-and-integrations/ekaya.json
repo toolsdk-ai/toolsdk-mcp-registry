@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Ekaya",
+  "packageName": "@toolsdk-remote/ekaya",
+  "description": "Ekaya enables your AI assistant to create custom, personalized productivity applications for you and your team. Ekaya hosts your applications with a database and has a secure gateway to connect to over 600 different remote services and databases.",
+  "url": "https://ekaya.ai",
+  "readme": "https://ekaya.ai/docs/",
+  "runtime": "node",
+  "author": "Ekaya Inc.",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ekaya.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
