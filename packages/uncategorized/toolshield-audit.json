@@ -1,0 +1,18 @@
+{
+  "packageName": "@toolsdk-remote/toolshield-audit",
+  "description": "Static security scanner for MCP manifests, tool definitions and agent rules; flags capability over-reach, prompt-injection surface and command injection.",
+  "homepage": "https://github.com/lazarus426666/toolshield-audit",
+  "repository": {
+    "url": "https://github.com/lazarus426666/toolshield-audit",
+    "source": "github"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "lazarus426666"
+  },
+  "runtime": "remote",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://app.toolshield-audit.workers.dev/mcp"
+  }
+}
