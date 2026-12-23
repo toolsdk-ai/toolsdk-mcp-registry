@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "MailPeel MCP",
+  "packageName": "mailpeel-mcp",
+  "description": "Zero-dependency, read-only stdio MCP server for MailPeel. Queries account usage, parsers, confirmed schemas, parsed emails, PDF invoice extractions, attachment summaries, and bounded CSV slices via scoped API keys without requiring full mailbox OAuth.",
+  "url": "https://github.com/dannymaster1995-developer/mailpeel-mcp",
+  "readme": "https://github.com/dannymaster1995-developer/mailpeel-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "MAILPEEL_API_KEY": {
+      "description": "Scoped read-only MailPeel API key (mp_live_...) created at /api-keys.",
+      "required": true,
+      "secret": true
+    },
+    "MAILPEEL_API_BASE_URL": {
+      "description": "Optional HTTPS origin override (https://app.mailpeel.com or https://dev.mailpeel.com).",
+      "required": false
+    }
+  }
+}
