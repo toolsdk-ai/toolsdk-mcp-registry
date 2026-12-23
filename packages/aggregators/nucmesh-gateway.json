@@ -1,0 +1,34 @@
+{
+  "type": "mcp-server",
+  "name": "Nucmesh Gateway",
+  "packageName": "@toolsdk-remote/nucmesh-gateway",
+  "description": "One hosted Streamable HTTP MCP endpoint with 44 live tools for verified public data: 7,129 official entities, 5,571 IBGE municipalities, official YouTube, and global open data (Wikipedia/Wikidata, npm/PyPI/crates.io, OSV.dev, Open-Meteo, Hacker News, podcasts, OpenAlex/Crossref/PubMed, arXiv, SEC EDGAR), plus web/PDF extraction. 27 read tools can be called anonymously without an API key (20 calls/hour/IP); other tools require OAuth 2.1 + PKCE or a wallet key. Every call returns an Ed25519-signed receipt verifiable offline.",
+  "url": "https://github.com/RenanCazon/nucmesh-mcp",
+  "readme": "https://nucmesh.com/llms-full.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nucmesh.com/mcp"
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
