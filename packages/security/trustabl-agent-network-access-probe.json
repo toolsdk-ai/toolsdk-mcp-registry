@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "Trustabl Probe",
+  "packageName": "@trustabl/agent-network-access-probe",
+  "description": "Drafts a least-privilege network allow list for an agent tool from static analysis of its code, and runs the tool in a network-blocked sandbox to catch problems that only appear at runtime. Reports findings worst-first with fix hints; no model or API key is required.",
+  "url": "https://github.com/trustabl/agent-network-access-probe",
+  "readme": "https://github.com/trustabl/agent-network-access-probe/blob/main/mcp/README.md",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "env": {}
+}
