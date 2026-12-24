@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Ourano Agentic Audit & DeFi Risk MCP",
+  "packageName": "@toolsdk-remote/ourano-agentic-audit",
+  "description": "8-tool read-only Streamable HTTP MCP server for AI Agent/llms.txt readiness audits, SSRF-safe Web-to-Agent citation Markdown extraction, zero-log secret and PII redaction, MCP001-MCP011 SARIF config auditing, GitHub/SKILL.md supply-chain hygiene, multi-chain EVM bytecode scanning, Base ERC-8021 attribution codec, and DeFi protocol TVL/hack risk monitoring. Free tier (20 requests/hour per IP, no authentication required); optional X-API-Key or x402 USDC headers for higher limits.",
+  "url": "https://github.com/Shah-Limon/apify-agentic-actors",
+  "readme": "https://github.com/Shah-Limon/apify-agentic-actors#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Shah-Limon",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ourano.us/mcp?app=auditapi&p=/mcp"
+    }
+  ]
+}
