@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "NoctHost",
+  "packageName": "@toolsdk-remote/nocthost-mcp",
+  "description": "Official hosted NoctHost MCP server for managing cloud VPS, NVIDIA GPU instances, billing, and deployments over Streamable HTTP with OAuth 2.1.",
+  "url": "https://nocthost.com/docs/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.nocthost.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "deploy", "destroy", "support", "billing"]
+      }
+    }
+  ]
+}
