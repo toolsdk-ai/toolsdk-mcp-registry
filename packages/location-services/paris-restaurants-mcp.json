@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "Paris Restaurants MCP",
+  "packageName": "paris-restaurants-mcp",
+  "description": "Zero-dependency Python MCP server over 783 curated Paris restaurants across all 20 arrondissements: filter by neighborhood, Paris landmark, nearest metro, cuisine, occasion, Sunday opening, walk-in, and OpenStreetMap (ODbL) or own-website booking and menu signals.",
+  "url": "https://github.com/martincrescenzo-dotcom/paris-restaurants",
+  "readme": "https://github.com/martincrescenzo-dotcom/paris-restaurants#readme",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}
