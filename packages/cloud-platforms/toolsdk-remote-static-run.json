@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Static.run",
+  "packageName": "@toolsdk-remote/static-run",
+  "description": "Official hosted MCP server for Static.run. Publish and update static websites from AI apps like Claude, ChatGPT, Claude Code and Codex, and get a live link for each site. Sign in with OAuth.",
+  "url": "https://static.run/connect-your-ai",
+  "readme": "https://static.run/docs/connect-ai-apps",
+  "runtime": "node",
+  "logo": "https://static.run/images/logo/icon-512.png",
+  "author": "Static.run",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.static.run/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
