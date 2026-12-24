@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "Sophon MCP",
+  "packageName": "sophon-mcp",
+  "description": "Zero-dependency read-only MIT MCP server (Official MCP Registry: io.github.Sophon-LLC/sophon-mcp) for local PDF redaction-leak and metadata auditing (single-pass O(N) lexical scanner across raw bytes and single-stage /FlateDecode streams via built-in node:zlib, XMP/Info metadata, incremental %%EOF revisions, and /AcroForm fields) plus querying 16 open voice-agent benchmarks and 25 PDF/OOXML fidelity fixtures.",
+  "url": "https://github.com/Sophon-LLC/sophon-mcp",
+  "readme": "https://github.com/Sophon-LLC/sophon-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
