@@ -1,0 +1,58 @@
+{
+  "type": "mcp-server",
+  "name": "AKKO MCP server for Trino",
+  "packageName": "akko-mcp-trino",
+  "description": "Gives AI agents read-only access to Trino: each query runs as the verified user, so Trino's own access rules (files, Ranger or OPA) decide what the agent sees.",
+  "url": "https://github.com/AKKO-p/akko-mcp-trino",
+  "readme": "https://github.com/AKKO-p/akko-mcp-trino#readme",
+  "runtime": "python",
+  "license": "Apache-2.0",
+  "env": {
+    "TRINO_HOST": {
+      "description": "Trino coordinator host",
+      "required": true
+    },
+    "TRINO_HTTP_SCHEME": {
+      "description": "https (required by the default identity mode)",
+      "required": true
+    },
+    "MCP_JWKS_URL": {
+      "description": "JWKS endpoint of the OIDC provider",
+      "required": true
+    },
+    "MCP_OIDC_ISSUER": {
+      "description": "Expected token issuer",
+      "required": true
+    },
+    "MCP_OIDC_AUDIENCE": {
+      "description": "The audience of tokens issued for this server (never Trino's)",
+      "required": true
+    },
+    "TRINO_TOKEN_EXCHANGE_URL": {
+      "description": "Token endpoint for OAuth 2.0 Token Exchange (jwt mode)",
+      "required": false
+    },
+    "TRINO_TOKEN_EXCHANGE_CLIENT_ID": {
+      "description": "This server's client at the provider (jwt mode)",
+      "required": false
+    },
+    "TRINO_TOKEN_EXCHANGE_CLIENT_SECRET": {
+      "description": "Its secret (jwt mode)",
+      "required": false,
+      "secret": true
+    },
+    "TRINO_TOKEN_EXCHANGE_AUDIENCE": {
+      "description": "The audience Trino accepts (jwt mode)",
+      "required": false
+    },
+    "TRINO_IDENTITY_MODE": {
+      "description": "jwt (default), impersonation, oauth2 (Trino browser login, stdio only; needs the door open, MCP_AUTH_REQUIRED=false, or a verified MCP_USER_TOKEN), or service",
+      "required": false
+    },
+    "MCP_USER_TOKEN": {
+      "description": "The user's bearer token, issued for this server (stdio transport)",
+      "required": true,
+      "secret": true
+    }
+  }
+}
