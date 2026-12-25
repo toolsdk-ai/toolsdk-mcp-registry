@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "OpenVEX / CycloneDX / CSAF VEX Exploitability Triage & EU CRA MCP",
+  "packageName": "@toolsdk-remote/chinatsushita-vex-sbom-cra-triage",
+  "description": "Reconcile CycloneDX/SPDX SBOMs with OpenVEX v0.2, CycloneDX VEX, and CSAF 2.0 VEX enriched live by OSV.dev (CVSS v3/v4), CISA KEV & FIRST EPSS; enforce CISA Minimum Elements and EU CRA Art. 14 gates.",
+  "url": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers",
+  "readme": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers/blob/main/servers/vex-sbom-cra-triage/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "logo": "https://api.apify.com/v2/key-value-stores/aM5gtgxEFihAhk7jz/records/icon.jpg",
+  "author": "CHInatsuShita",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=chinatsushita/vex-sbom-cra-triage",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
