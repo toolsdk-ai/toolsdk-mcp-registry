@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "ARB-Radar",
+  "packageName": "@toolsdk-remote/arb-radar",
+  "description": "Sub-5ms normalized prediction market quotes across Kalshi v2, Polymarket Gamma, and Manifold Markets, semantically matched cross-venue YES probability arbitrage spreads, and live Kalshi v2 L2 binary orderbook depth, mid-price, spread bps, and vig. All 3 read-only tools work without authentication (30 calls/hour per IP). Official MCP Registry: io.github.R7lab/arb-radar. Open-source MIT CLI and local multi-arch Docker stdio MCP server (ghcr.io/r7lab/arb-radar:1.0.0).",
+  "url": "https://github.com/R7lab/arb-radar",
+  "readme": "https://github.com/R7lab/arb-radar#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "R7Lab",
+  "logo": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/arb/api/mcp"
+    }
+  ]
+}
