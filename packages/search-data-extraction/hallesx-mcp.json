@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "HallesX",
+  "packageName": "hallesx-mcp",
+  "description": "Read-only access to French fresh-produce market data from public open data: wholesale prices (RNM quotations), wholesale markets and their daily price reports, certified organic producers, and guides on EGalim rules for catering. No API key.",
+  "url": "https://github.com/Bros-AI/hallesx-api",
+  "readme": "https://github.com/Bros-AI/hallesx-api#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
