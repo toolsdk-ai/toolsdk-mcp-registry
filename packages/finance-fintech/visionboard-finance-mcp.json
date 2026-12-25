@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "VisionBoard Finance & Catalysts MCP",
+  "packageName": "@toolsdk-remote/visionboard-finance-mcp",
+  "description": "Remote Streamable-HTTP MCP server for VisionBoard Finance: 7 read-only desks covering US macro business-cycle scores & shadow CPI/U-6, S&P 500 11-sector rotation, WTI/Brent & 3-2-1 refinery crack spreads, 18,600+ Phase 2/3 ClinicalTrials.gov biotech catalysts, 100-point NCT protocol audits, post-readout options implied moves, and short-squeeze rankings. Free daily tier works with zero authentication.",
+  "readme": "https://visionboardfinance.com/mcp",
+  "url": "https://github.com/BergerBerger/visionboard-finance-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "VisionBoard Finance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://visionboardfinance.com/mcp"
+    }
+  ]
+}
