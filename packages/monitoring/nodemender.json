@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "NodeMender",
+  "packageName": "@toolsdk-remote/nodemender",
+  "description": "Check Linux server availability, inspect systemd services and read permitted logs using OAuth and per-host policies.",
+  "readme": "https://nodemender.com/docs/nodemender",
+  "url": "https://nodemender.com/",
+  "runtime": "python",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.nodemender.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:tools"
+        ]
+      }
+    }
+  ]
+}
