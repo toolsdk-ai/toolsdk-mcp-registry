@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Baywick Property Market",
+  "packageName": "@toolsdk-remote/baywick-property-market",
+  "description": "Hosted, read-only UK property research for England and Wales using HM Land Registry sold prices. Compare postcode districts, check budgets, see resale data and read the evidence behind a home estimate. No sign-in or API key.",
+  "readme": "https://www.baywick.co.uk/developers/mcp/",
+  "runtime": "node",
+  "author": "Baywick",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.baywick.co.uk/mcp/"
+    }
+  ]
+}
