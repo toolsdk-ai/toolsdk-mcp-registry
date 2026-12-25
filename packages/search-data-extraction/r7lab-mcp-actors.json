@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "R7Lab MCP",
+  "packageName": "@toolsdk-remote/r7lab-mcp-actors",
+  "description": "Hosted read-only MCP server with 8 pure-HTTP intelligence tools: App/Play/Chrome Web Store search and MV3 manifest audits, Y Combinator startup directory, Korean Kimchi Premium and perp funding, Musinsa rankings, Naver Blog and KRX equities, TrustMRR verified SaaS revenue, Kalshi/Polymarket/Manifold spreads, and GEO/AEO plus Post-Quantum TLS audits. Unauthenticated free tier (15 calls/hour per IP); optional pay-per-call overflow via x402.",
+  "url": "https://github.com/R7lab/r7lab-mcp-actors",
+  "readme": "https://github.com/R7lab/r7lab-mcp-actors#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "R7Lab",
+  "logo": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/mcp"
+    }
+  ]
+}
