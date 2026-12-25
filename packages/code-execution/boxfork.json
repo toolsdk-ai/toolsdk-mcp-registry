@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "boxfork MCP Server",
+  "packageName": "boxfork",
+  "description": "Self-hosted gVisor sandbox service for AI agents on Linux. Runs commands, reads and writes files, and creates file-level snapshots, forks, and resets via stdio MCP (boxfork mcp). Connects to a running boxfork daemon.",
+  "url": "https://github.com/mvplab-ai/boxfork",
+  "readme": "https://boxfork.dev/reference/mcp-and-tools/",
+  "runtime": "go",
+  "license": "apache-2.0",
+  "binArgs": [
+    "mcp"
+  ],
+  "env": {
+    "BOXFORK_URL": {
+      "description": "Address of the boxfork daemon (defaults to http://127.0.0.1:7070).",
+      "required": false,
+      "secret": false
+    },
+    "BOXFORK_API_KEY": {
+      "description": "API key for the boxfork daemon (required when connecting to a remote daemon or when the local key file is not readable).",
+      "required": false,
+      "secret": true
+    }
+  }
+}
