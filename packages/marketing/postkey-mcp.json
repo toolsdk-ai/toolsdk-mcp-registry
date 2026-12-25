@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Postkey",
+  "packageName": "@toolsdk-remote/postkey-mcp",
+  "description": "Hosted Postkey MCP server for official-API Instagram DM automation, comment-to-DM workflows, and 21-network social media scheduling with OAuth 2.1 and human-in-the-loop approvals.",
+  "url": "https://github.com/Rabbithole-llc/postkey-mcp",
+  "readme": "https://github.com/Rabbithole-llc/postkey-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://postkey.pro/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
