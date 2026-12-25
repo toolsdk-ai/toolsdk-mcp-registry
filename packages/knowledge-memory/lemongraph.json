@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Lemongraph",
+  "packageName": "@toolsdk-remote/lemongraph",
+  "description": "Personal task manager and meeting point for daily priorities and agents. Turns conversations across email and meetings into action items with exact quotes, people notes, and updates from other agents over MCP. Hosted Streamable HTTP server with OAuth 2.1 + PKCE sign-in (read-only demo at https://api.lemongraph.dev/mcp/demo).",
+  "url": "https://github.com/thegeorgekats/lemongraph-plugin",
+  "readme": "https://github.com/thegeorgekats/lemongraph-plugin#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lemongraph.dev/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
