@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Clipy",
+  "packageName": "@clipy/mcp",
+  "description": "Open-source MCP server for Clipy, the AI screen recorder. Agents search and read your screen recordings: what was said, what was clicked and a screenshot of each key moment.",
+  "url": "https://github.com/clipy-recorder/clipy-mcp",
+  "readme": "https://github.com/clipy-recorder/clipy-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "CLIPY_API_KEY": {
+      "description": "Clipy API key. Not needed if you signed in with the Clipy command-line tool.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
