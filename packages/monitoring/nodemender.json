@@ -13,9 +13,7 @@
       "url": "https://mcp.nodemender.com/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp:tools"
-        ]
+        "scopes": ["mcp:tools"]
       }
     }
   ]
