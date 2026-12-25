@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "StudioMeyer RAG",
+  "packageName": "@toolsdk-remote/studiomeyer-rag",
+  "description": "Hosted document search for AI agents. Search text, PDFs and images, and cite the exact passage, document version and PDF page.",
+  "url": "https://github.com/studiomeyer-io/studiomeyer-rag",
+  "readme": "https://github.com/studiomeyer-io/studiomeyer-rag#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "StudioMeyer",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rag.studiomeyer.io/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
