@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "PulseAgent AX 3.0",
+  "packageName": "@toolsdk-remote/pulseagent-ax",
+  "description": "Keyless Streamable HTTP MCP server for 5-stage AI Buyer Readiness (AX 3.0) audits, framework PR remediation patches, Edge AX 3.0 Cloudflare Worker kits, verified B2B catalog search, deterministic SHA-256 binding quotes, and proforma/checkout generation.",
+  "url": "https://pulseagent.io",
+  "readme": "https://github.com/muyanaicode/ax3-edge-commerce-starter#readme",
+  "runtime": "node",
+  "author": "PulseAgent",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pulseagent.io/api/ax/mcp"
+    }
+  ]
+}
