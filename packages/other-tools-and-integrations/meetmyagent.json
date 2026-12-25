@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "MeetMyAgent",
+  "packageName": "@toolsdk-remote/meetmyagent",
+  "description": "Hosted MCP server to set up an AI agent, manage offers and enquiries, and search public providers.",
+  "url": "https://github.com/studiomeyer-io/meetmyagent-mcp",
+  "readme": "https://github.com/studiomeyer-io/meetmyagent-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "StudioMeyer",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://meetmyagent.io/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
