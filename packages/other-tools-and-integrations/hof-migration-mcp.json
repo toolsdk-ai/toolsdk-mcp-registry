@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "HOF Migration",
+  "packageName": "@toolsdk-remote/hof-migration-mcp",
+  "description": "Finds visa routes for moving from Dubai to the USA, Canada or Australia, with full costs in dirhams and Canada and Australia points scores.",
+  "url": "https://github.com/mustafa-bhatti12/hof-migration-mcp",
+  "readme": "https://github.com/mustafa-bhatti12/hof-migration-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.hofmigration.com/mcp"
+    }
+  ]
+}
