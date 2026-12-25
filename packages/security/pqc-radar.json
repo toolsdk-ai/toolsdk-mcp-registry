@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "PQC-Radar",
+  "packageName": "@toolsdk-remote/pqc-radar",
+  "description": "Wire-level Post-Quantum TLS 1.3 (RFC 8446 ML-KEM / NSA CNSA 2.0) and SSH KEXINIT auditor, Top-50 PQC census, and multi-host CI policy gate generator. All 3 read-only tools work without authentication (30 calls/hour per IP). Official MCP Registry: io.github.R7lab/pqc-radar. Open-source MIT CLI, local stdio MCP server, and GitHub Action.",
+  "url": "https://github.com/R7lab/pqc-radar",
+  "readme": "https://github.com/R7lab/pqc-radar#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "R7Lab",
+  "logo": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pqc.r7ai.xyz/api/mcp"
+    }
+  ]
+}
