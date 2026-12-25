@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "Castwren (PostPilot Cloud)",
+  "packageName": "@toolsdk-remote/castwren-postpilot-cloud",
+  "description": "Hosted 24/7 Streamable HTTP MCP server with 10 annotated tools for scheduling and multilingual content adaptation across 18 China and Global social platforms, enforcing Official Cloud OAuth for LinkedIn, $0 X external-link routing, and 24/7 static residential IP slots. Authenticates via OAuth 2.1 DCR + PKCE.",
+  "url": "https://cast.pulseagent.io",
+  "readme": "https://github.com/muyanaicode/castwren-cli#readme",
+  "logo": "https://cast.pulseagent.io/icon-512.png",
+  "runtime": "node",
+  "author": "PulseAgent",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cast.pulseagent.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read",
+          "mcp:write",
+          "offline_access"
+        ]
+      }
+    }
+  ]
+}

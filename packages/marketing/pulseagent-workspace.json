@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "PulseAgent Workspace",
+  "packageName": "@toolsdk-remote/pulseagent-workspace",
+  "description": "Official hosted Streamable HTTP MCP server for PulseAgent's B2B MarTech workspace covering GEO AI visibility tracking, enterprise knowledge retrieval, B2B buyer prospecting, AI sales SDR, and smart CRM workflows. Authenticates via OAuth 2.1 DCR and RFC 8628 Device Flow.",
+  "url": "https://console.pulseagent.io",
+  "readme": "https://console.pulseagent.io/api/agent/install.md",
+  "runtime": "node",
+  "author": "PulseAgent",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://console.pulseagent.io/api/agent/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
