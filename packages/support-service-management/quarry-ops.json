@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Quarry — Operations Tools",
+  "packageName": "@toolsdk-remote/quarry-ops",
+  "description": "Hosted pay-per-call MCP server with nine operations tools for service businesses: appointment slot find/hold/check/reschedule/cancel, contractor bid comparison, invoice rendering, route planning/costing, and contract clause risk scans. Prepaid credit packs, no subscription; a short wallet returns HTTP 402 with a top-up link. Tool calls require a Bearer API key emailed after a credit-pack purchase (the manifest tool is free). Slot inventory is sample/synthetic and labeled as such until live partner feeds connect. Official MCP Registry: io.github.ryansthunderbolt-del/quarry-mcp. $2.00 free demo credit once per email, no card needed, at https://157.151.211.193.sslip.io/demo.",
+  "url": "https://github.com/ryansthunderbolt-del/quarry-mcp",
+  "readme": "https://157.151.211.193.sslip.io/examples",
+  "runtime": "python",
+  "author": "ryansthunderbolt-del",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://157.151.211.193.sslip.io/mcp"
+    }
+  ]
+}
