@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "YC-Radar",
+  "packageName": "@toolsdk-remote/yc-radar",
+  "description": "Sub-3ms search across 6,425+ Y Combinator startups through W26/W27, cohort-level batch analytics, live founder LinkedIn/X profiles and bios, and salary/equity-banded open jobs via pure HTTP. All 3 read-only tools work without authentication (30 calls/hour per IP). Official MCP Registry: io.github.R7lab/yc-radar. Open-source MIT CLI and local multi-arch Docker stdio MCP server (ghcr.io/r7lab/yc-radar:1.0.0).",
+  "url": "https://github.com/R7lab/yc-radar",
+  "readme": "https://github.com/R7lab/yc-radar#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "R7Lab",
+  "logo": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/yc/api/mcp"
+    }
+  ]
+}
