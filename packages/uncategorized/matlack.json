@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Matlack",
+  "packageName": "@toolsdk-remote/matlack",
+  "description": "Prepare proposals and PDF signature requests, and check signing status. A person reviews and confirms each send in Matlack.",
+  "url": "https://matlack.io/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://matlack.io/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "matlack.read",
+          "matlack.draft"
+        ]
+      }
+    }
+  ]
+}
