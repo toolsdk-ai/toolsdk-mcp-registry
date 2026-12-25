@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "THE EYE Citation MCP",
+  "packageName": "the-eye-citation-mcp",
+  "description": "Zero-dependency MIT Python stdio MCP server for verifying academic DOIs, detecting retracted papers, auditing Markdown/BibTeX/LaTeX citations for author and year drift, and formatting APA 7th, IEEE, and BibTeX references against live Crossref and OpenAlex registries with no API key required.",
+  "url": "https://github.com/lewis-hue/the-eye-citation-mcp",
+  "readme": "https://github.com/lewis-hue/the-eye-citation-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "lewis-hue",
+  "env": {}
+}
