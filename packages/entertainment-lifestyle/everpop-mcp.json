@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Everpop",
+  "packageName": "@toolsdk-remote/everpop-mcp",
+  "description": "Remote Everpop MCP server: turn uploaded long videos and podcasts into captioned YouTube Shorts, Instagram Reels, and TikTok drafts, export FCPXML/EDL timelines, check public YouTube Shorts engagement, and pull 48h/7d YouTube Analytics receipts.",
+  "url": "https://everpop.app/agents",
+  "runtime": "node",
+  "license": "proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://everpop.app/api/mcp/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
