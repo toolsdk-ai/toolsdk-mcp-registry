@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "RunAIAPI MCP",
+  "packageName": "@toolsdk-remote/runaiapi-mcp",
+  "description": "Official remote Streamable HTTP MCP server for RunAIAPI, a unified AI API gateway covering Claude, Codex, DeepSeek, GLM, Qwen, image generation, and async video generation (Seedance, Kling, Vidu, Wan, Hailuo, HappyHorse). Exposes 6 tools: keyless list_models and estimate_video_cost, plus Bearer-authenticated chat_completion, generate_image, create_video_task, and get_video_task.",
+  "url": "https://runaiapi.com",
+  "readme": "https://runaiapi.com/mcp",
+  "runtime": "node",
+  "logo": "https://runaiapi.com/android-chrome-512x512.png",
+  "author": "RunAIAPI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://runaiapi.com/api/mcp"
+    }
+  ]
+}
