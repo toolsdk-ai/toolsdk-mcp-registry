@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "KPort",
+  "packageName": "@toolsdk-remote/kport",
+  "description": "Hosted, no-auth MCP server with 900+ read-only tools for Korea: weather and air quality, buses and trains, hospitals, pharmacies and ER beds, apartment transaction prices, Korean salary, severance and tax calculators, business-number checks, official English addresses, romanization and lunar calendar, plus a searchable directory of Korean official services and APIs.",
+  "url": "https://github.com/yoilku79-spec/kport",
+  "readme": "https://github.com/yoilku79-spec/kport#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/yoilku79-spec/kport/main/logo.png",
+  "author": "KPort",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kport.ai/mcp"
+    }
+  ]
+}
