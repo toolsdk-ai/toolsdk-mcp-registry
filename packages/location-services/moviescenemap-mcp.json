@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Movie Scene Map",
+  "packageName": "@toolsdk-remote/moviescenemap-mcp",
+  "description": "Hosted Movie Scene Map MCP server: where films and TV series were shot and where video games, anime and manga are set. 40,786 places and 44,035 productions built from Wikidata, with places read from Wikipedia or a published source labelled as such. Eight read only tools, no API key and no sign in.",
+  "url": "https://github.com/Flightmussy/moviescenemap-mcp",
+  "readme": "https://github.com/Flightmussy/moviescenemap-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Flightmussy",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moviescenemap.com/mcp"
+    }
+  ]
+}
