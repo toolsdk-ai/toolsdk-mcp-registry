@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Stuck Transactions",
+  "packageName": "@toolsdk-remote/stuck-transaction",
+  "description": "Find out why a Bitcoin, Ethereum, Solana or Tron transaction has not arrived, and what to do next without paying twice.",
+  "url": "https://github.com/marginsystems/stuck-transaction-mcp",
+  "readme": "https://github.com/marginsystems/stuck-transaction-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://hashlore.com/hashlore-android-chrome-512x512.png",
+  "author": "Hashlore",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hashlore.com/mcp"
+    }
+  ]
+}
