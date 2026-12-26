@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "VerifiedDose",
+  "packageName": "verifieddose-mcp",
+  "description": "Read-only US GLP-1 telehealth prices (semaglutide, tirzepatide, Wegovy, Zepbound), each read on the provider's own page and returned with its verification date and source page. No API key.",
+  "url": "https://github.com/verifieddose/verifieddose-mcp",
+  "readme": "https://github.com/verifieddose/verifieddose-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {}
+}
