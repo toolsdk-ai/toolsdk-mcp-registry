@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FirstSales",
+  "packageName": "@toolsdk-remote/firstsales-mcp",
+  "description": "Official FirstSales public server for cold email checks: validate addresses, look up domain DNS, DKIM and domain age, and score subject lines and email copy for spam. 12 read-only tools, no API key.",
+  "url": "https://firstsales.io/developers",
+  "readme": "https://firstsales.io/developers",
+  "runtime": "node",
+  "author": "FirstSales",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://firstsales.io/mcp"
+    }
+  ]
+}
