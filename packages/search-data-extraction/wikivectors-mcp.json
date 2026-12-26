@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "WikiVectors",
+  "packageName": "@toolsdk-remote/wikivectors-mcp",
+  "description": "Hosted Wikipedia MCP server for AI agents: semantic search, short cited answers, claim checking, structured infobox and table facts, page lookup, and an hourly change feed across current English Wikipedia. OAuth 2.1 + PKCE + DCR (1,000 free calls/month, then $1/1k prepaid).",
+  "url": "https://github.com/wikivectors/wikivectors-js",
+  "readme": "https://github.com/wikivectors/wikivectors-js#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://wikivectors.com/apple-touch-icon.png",
+  "author": "WikiVectors",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wikivectors.com/mcp/connect",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
