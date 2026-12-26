@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "TerryCalls (Remote)",
+  "packageName": "@toolsdk-remote/terrycalls-mcp",
+  "description": "Hosted, read-only MCP server for live Up or Down markets on Polymarket US and Kalshi across 12 markets: BTC, ETH, SOL, XRP, BNB, DOGE, HYPE and ZEC (5m/15m/1h), and gold, silver, crude oil and natural gas (15m/1h). Terry, its caller, makes live Bitcoin calls only; outside Bitcoin the markets carry a market signal on trial. Every Bitcoin call is listed afterwards with its official result. Authenticates with OAuth using a free TerryCalls account, or an API key in the X-API-Key header. Terry's calls are information, not financial advice. Not affiliated with Polymarket or Kalshi.",
+  "url": "https://github.com/mfk0402/terrycalls-mcp",
+  "readme": "https://terrycalls.com/developers?utm_source=toolsdk&utm_campaign=mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://terrycalls.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
