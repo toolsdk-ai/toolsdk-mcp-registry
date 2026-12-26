@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Custom AI Model VRAM Benchmark MCP",
+  "packageName": "@toolsdk-remote/custom-ai-model-vram-benchmark-mcp",
+  "description": "Zero-auth stateless Streamable HTTP MCP server with 4 read-only tools for custom AI model planning: estimate_custom_model (build, fine-tune or RAG, VRAM and timeline), calculate_gpu_vram (training and serving VRAM), query_measured_gpu_benchmarks (measured December 2026 NVIDIA training runs, including out-of-memory limits), and score_model_rfp (vendor contract checks).",
+  "url": "https://customaimodeldevelopment.com/measured-qlora-bf16-rag-gpu-benchmark-2026/",
+  "readme": "https://customaimodeldevelopment.com/measured-qlora-bf16-rag-gpu-benchmark-2026/",
+  "logo": "https://customaimodeldevelopment.com/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "Custom AI Model Development",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://customaimodeldevelopment.com/api/mcp"
+    }
+  ]
+}
