@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Launchpad Fees",
+  "packageName": "@toolsdk-remote/launchpad-fees",
+  "description": "Compare token launchpads such as pump.fun, Raydium LaunchLab and four.meme by launch cost, trading fees and graduation, read from the chain, and see how far a token is from graduating.",
+  "url": "https://github.com/marginsystems/launchpad-fees-mcp",
+  "readme": "https://github.com/marginsystems/launchpad-fees-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://alphamemeradar.com/android-chrome-512x512.png",
+  "author": "Alpha Meme Radar",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alphamemeradar.com/mcp"
+    }
+  ]
+}
