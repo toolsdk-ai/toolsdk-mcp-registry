@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "OpenGrid",
+  "packageName": "@toolsdk-remote/opengrid",
+  "description": "Hosted Streamable HTTP MCP server for non-custodial automated Solana grid trading on Jupiter, free Solana paper trading grid bots, and free Solana devnet paper leverage up to 500x. Private keys stay in the user's own AWS Policy Signer. Endpoint: https://mcp.opengrid.us/mcp.",
+  "url": "https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp",
+  "readme": "https://docs.opengrid.us/mcp-quickstart.html",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "OpenGrid",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.opengrid.us/mcp"
+    }
+  ]
+}
