@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Content Distributor by ZHITONG",
+  "packageName": "@toolsdk-remote/content-distributor-zhitong",
+  "description": "Hosted multi-platform social media publishing MCP server using official platform APIs. Draft, adapt per platform, schedule, and publish posts and videos across 15 networks (YouTube, TikTok drafts, Instagram, Facebook Pages, Threads, X, LinkedIn, Pinterest, Bluesky, Mastodon, Tumblr, Vimeo, Telegram, Telegraph, Discord) with dryRun validation and explicit confirmation.",
+  "url": "https://github.com/HUHANWEN09/zhitong-agent-plugins",
+  "readme": "https://github.com/HUHANWEN09/zhitong-agent-plugins#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.xingyuzhitong.com/api/agent/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
