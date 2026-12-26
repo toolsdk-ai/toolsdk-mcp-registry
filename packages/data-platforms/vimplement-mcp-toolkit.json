@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "vimplement MCP Toolkit",
+  "packageName": "@toolsdk-remote/vimplement-mcp-toolkit",
+  "description": "Hosted Streamable HTTP MCP server with 16 zero-auth tools for live official data: SEC EDGAR (Forms 4, 8-K, 13F, D), US Federal Register, OpenFDA drug shortages and 510(k)/recalls, CISA KEV/NVD CVEs, OFAC SDN sanctions and crypto wallets, SAM.gov, EU TED tenders, Norway Brreg, ATS job boards, Shopify catalogs, and prediction markets, with optional Base USDC x402 bulk access.",
+  "url": "https://github.com/bergvictor/vimplement-mcp-toolkit",
+  "readme": "https://github.com/bergvictor/vimplement-mcp-toolkit#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "bergvictor",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vimplement-tools.pages.dev/api/mcp"
+    }
+  ]
+}
