@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SignalCheckerHQ",
+  "packageName": "@toolsdk-remote/signalcheckerhq",
+  "description": "Read-only crypto checks on real exchange prices after fees: replay a pasted signal call, liquidation price, position size, how often each leverage was liquidated, and today's leverage ceiling. Tools: check_signal_call, liquidation_price, position_size, leverage_survival, leverage_ceiling, crash_check. Hosted Streamable HTTP endpoint, no account or API key. Never places trades.",
+  "url": "https://github.com/signalcheckerhq/mcp-server",
+  "readme": "https://github.com/signalcheckerhq/mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "signalcheckerhq",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://signalcheckerhq.org/mcp"
+    }
+  ]
+}
