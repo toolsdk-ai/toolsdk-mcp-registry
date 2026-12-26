@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "NeuLume OCR",
+  "packageName": "neulume-ocr-mcp",
+  "description": "Local stdio MCP server (11 tools) for OCR: extract burned-in subtitles from videos to SRT/WebVTT, search on-screen text by timestamp, and run batch OCR on up to 1,000 images or videos with JSONL/XLSX export. Run with `uvx neulume-ocr-mcp` (Python 3.11+, macOS/Linux). Requires a NeuLume API key; processing uses account credits.",
+  "url": "https://github.com/neulume/neulume-ocr-mcp",
+  "readme": "https://github.com/neulume/neulume-ocr-mcp#readme",
+  "author": "NeuLume",
+  "runtime": "python",
+  "env": {
+    "NEULUME_API_KEY": {
+      "description": "NeuLume OCR API key, created at https://ocr.neulume.ai/en/keys/. Alternatively set NEULUME_API_KEY_FILE to a local key file.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
