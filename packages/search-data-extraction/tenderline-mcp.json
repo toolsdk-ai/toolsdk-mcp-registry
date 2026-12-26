@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Tenderline.uk",
+  "packageName": "@toolsdk-remote/tenderline-mcp",
+  "description": "Hosted UK public procurement intelligence MCP server: search live UK tenders, inspect notice dossiers, research buyers and suppliers, look up CPV codes, and check sector competition statistics. Read-only OAuth 2.1 with PKCE and DCR.",
+  "url": "https://github.com/vividanalyticsuk/tenderline-ai-integrations",
+  "readme": "https://tenderline.uk/ai-assistant",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tenderline.uk/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
