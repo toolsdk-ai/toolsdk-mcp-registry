@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "GuGuData.io",
+  "packageName": "@toolsdk-remote/gugudata-io-mcp",
+  "description": "Official hosted Remote MCP server for GuGuData.io providing 145+ commercial and public-data APIs (US SEC EDGAR filings, global market & exchange calendars, web-to-Markdown, PDF extraction, compliance lookups, and developer utilities). Paid API subscription required; verified in the Official MCP Registry as io.gugudata/gugudata-io.",
+  "url": "https://gugudata.io/mcp/",
+  "readme": "https://docs.gugudata.io/",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "GuGuData",
+  "env": {
+    "GUGUDATA_APPKEY": {
+      "description": "GuGuData.io API key (appkey) for authenticated tool execution",
+      "required": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gugudata.io"
+    }
+  ]
+}
