@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "runtime": "node",
+  "packageName": "@toolsdk-remote/edi-supply-chain-bridge-mcp",
+  "name": "EDI Supply-Chain Bridge MCP",
+  "description": "Bi-directional ANSI X12 (850/855/856/810/997) and UN/EDIFACT EDI parser, retail chargeback auditor, and 856 ASN / 810 invoice compiler over Streamable HTTP.",
+  "url": "https://github.com/Maffiay/edi-supply-chain-bridge-mcp",
+  "readme": "https://github.com/Maffiay/edi-supply-chain-bridge-mcp#readme",
+  "license": "MIT",
+  "author": "Maffiay",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=recallradar-hq/edi-supply-chain-bridge",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
