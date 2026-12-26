@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Synastia Compatibility",
+  "packageName": "@toolsdk-remote/synastia-compatibility",
+  "description": "Compares two birth charts and returns a compatibility score, four dimensions and the three strongest aspects. Hosted, read-only, no authentication.",
+  "url": "https://github.com/lunonis/synastia-mcp",
+  "readme": "https://synastia.com/developers/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://synastia.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Lunonis Astrology",
+  "packageName": "@toolsdk-remote/lunonis-astrology",
+  "description": "Calculates natal charts, synastry between two people and birth-place search from an ephemeris. Hosted, read-only, no authentication.",
+  "url": "https://github.com/lunonis/lunonis-mcp",
+  "readme": "https://lunonis.com/developers/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lunonis.com/mcp"
+    }
+  ]
+}
