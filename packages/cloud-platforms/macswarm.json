@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "MacSwarm",
+  "packageName": "@toolsdk-remote/macswarm",
+  "description": "Hosted Macs with the Latest Xcode and iOS Simulators for Claude Code, Codex and other MCP clients. Start a macOS Pod, run shell commands, xcodebuild builds and tests, work with the iOS Simulator, check Pod status and Pod-hours, then stop the Pod. Needs a MacSwarm account; the Free plan includes 3 Pod-hours.",
+  "url": "https://macswarm.com/docs/run-claude-code-on-a-cloud-mac/",
+  "readme": "https://app.macswarm.com/install",
+  "runtime": "node",
+  "logo": "https://macswarm.com/assets/icon-512.png",
+  "author": "MacSwarm",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.macswarm.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
