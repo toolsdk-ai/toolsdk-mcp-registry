@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Gridline MCP Server",
+  "packageName": "@gridlinegpu/mcp",
+  "description": "Lets an AI agent train, evaluate and run a small model you own that continuously improves, through Gridline's OpenAI-compatible API.",
+  "url": "https://github.com/GridlineGPU/gridline-mcp",
+  "readme": "https://github.com/GridlineGPU/gridline-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "GRIDLINE_TOKEN": {
+      "description": "Gridline API key. Optional: without it the server offers a browser login.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
