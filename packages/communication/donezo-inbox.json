@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Donezo Inbox",
+  "packageName": "@toolsdk-remote/donezo-inbox",
+  "description": "Search and organize Gmail and Outlook messages, draft replies, and work in dedicated agent inboxes. Sending requires approval by default.",
+  "url": "https://donezoinbox.com/",
+  "readme": "https://donezoinbox.com/integrations/claude-and-codex/docs/",
+  "runtime": "node",
+  "author": "Donezo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://donezoinbox.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
