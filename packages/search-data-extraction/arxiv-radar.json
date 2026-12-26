@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "arXiv-Radar",
+  "packageName": "@toolsdk-remote/arxiv-radar",
+  "description": "Zero-key arXiv research paper search, automatic GitHub/HuggingFace/project link extraction, direct PDF/HTML5 URLs, venue/page comment parsing, daily category preprint feeds, and live Crossref DOI citation counts. All 3 read-only tools work without authentication (15 calls/hour per IP). Official MCP Registry: io.github.R7lab/arxiv-radar. Open-source MIT zero-dependency Python stdlib CLI and local multi-arch Docker stdio MCP server (ghcr.io/r7lab/arxiv-radar:1.0.0).",
+  "url": "https://github.com/R7lab/arxiv-radar",
+  "readme": "https://github.com/R7lab/arxiv-radar#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "R7Lab",
+  "logo": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/arxiv/api/mcp"
+    }
+  ]
+}
