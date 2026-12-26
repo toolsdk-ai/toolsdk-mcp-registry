@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "MorseKit",
+  "packageName": "@toolsdk-remote/morsekit",
+  "description": "Hosted, read-only Morse code server that translates text to Morse and back in nine alphabets (ITU Latin, Russian Cyrillic, Greek, Japanese Wabun, Arabic, Hebrew, Korean, Thai and the Chinese telegraph code), renders Morse as WAV audio at 5 to 40 WPM, shows code tables, explains Q codes, prosigns and CW abbreviations, and lists Morse messages found in video games; no authentication, 60 requests a minute per IP.",
+  "url": "https://morsekit.com",
+  "readme": "https://morsekit.com/mcp",
+  "runtime": "node",
+  "author": "MorseKit",
+  "logo": "https://morsekit.com/apple-touch-icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://morsekit.com/mcp"
+    }
+  ]
+}
