@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "Trustabl Forge",
+  "packageName": "@trustabl/agent-reliability-skills",
+  "description": "Generates a repository-specific pre-coding reliability skill (SKILL.md) for coding agents. Reads the repository's dependency manifests to detect which agent SDKs it uses, then builds the skill from Trustabl's detection rules for exactly those SDKs.",
+  "url": "https://github.com/trustabl/agent-reliability-skills",
+  "readme": "https://github.com/trustabl/agent-reliability-skills/blob/main/README.md",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "env": {}
+}
