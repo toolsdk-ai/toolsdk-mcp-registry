@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Pangolinfo Review Mining MCP",
+  "packageName": "pangolinfo-review-mining-mcp",
+  "description": "Review-mining MCP server for Amazon product reviews: complaint detection, sentiment trends and complaint topics, powered by Pangolinfo.",
+  "url": "https://github.com/pangolinfo/pangolinfo-review-mining-mcp",
+  "readme": "https://github.com/pangolinfo/pangolinfo-review-mining-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "PANGOLINFO_API_KEY": {
+      "description": "API key for the hosted Pangolinfo MCP server.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
