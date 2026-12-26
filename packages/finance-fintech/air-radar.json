@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Air Radar",
+  "packageName": "@toolsdk-remote/air-radar",
+  "description": "Hosted server for researching US-listed companies and the US economy from official public data: SEC filings and financials, insider trades, Treasury yields, ECB exchange rates, CFTC futures positioning and US economic indicators. Research needs no account or API key; a free account adds a watchlist and a decision journal.",
+  "url": "https://github.com/liamcheah/airradar-plugin",
+  "readme": "https://airradar.pro/mcp/public-data",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://airradar.pro/api/developer/mcp/public"
+    }
+  ]
+}
