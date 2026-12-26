@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "aivd.ai AI Video Models & Pricing",
+  "packageName": "@toolsdk-remote/aivd-ai-video",
+  "description": "Hosted, read-only remote MCP server for aivd.ai: live AI video model list (Seedance 2.6, Kling 4.5, Veo 3.1, Wan 3.0, HappyWan), exact per-clip credit and USD cost estimates, side-by-side model comparisons, and production workflow guides.",
+  "url": "https://github.com/uNreal404-Mac/aivd",
+  "readme": "https://aivd.ai/pricing.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "aivd.ai",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aivd.ai/api/mcp"
+    }
+  ]
+}
