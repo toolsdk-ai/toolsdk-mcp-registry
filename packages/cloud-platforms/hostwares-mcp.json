@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Hostwares",
+  "packageName": "@toolsdk-remote/hostwares-mcp",
+  "description": "Official hosted MCP server for Hostwares, a commercial hosting provider. Lets an AI client deploy sites from GitHub, read logs, manage environment variables, domains, managed databases, self-hosted Supabase instances and backups. Requires a paid Hostwares account; actions that cost money or remove data return an approval link.",
+  "url": "https://hostwares.com/mcp",
+  "readme": "https://hostwares.com/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.hostwares.com",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
