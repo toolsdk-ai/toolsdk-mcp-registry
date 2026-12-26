@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "Prompt Cache Radar",
+  "packageName": "ghcr.io/athrunchen/prompt-cache-radar",
+  "packageVersion": "1.1.0",
+  "description": "Zero-dependency local diagnostic proxy and read-only stdio MCP server inspecting Anthropic and OpenAI prompt cache hit rates, prefix drift, and estimated cache savings.",
+  "url": "https://github.com/AthrunChen/prompt-cache-radar",
+  "readme": "https://github.com/AthrunChen/prompt-cache-radar#readme",
+  "runtime": "docker",
+  "license": "MIT",
+  "author": "AthrunChen",
+  "binArgs": ["run", "--rm", "-i", "ghcr.io/athrunchen/prompt-cache-radar:latest"],
+  "env": {}
+}

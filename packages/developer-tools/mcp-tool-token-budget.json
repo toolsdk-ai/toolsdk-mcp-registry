@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "MCP Tool Token Budget",
+  "packageName": "ghcr.io/athrunchen/mcp-tool-token-budget",
+  "packageVersion": "1.1.0",
+  "description": "Zero-dependency CLI and read-only stdio MCP server auditing .mcp.json and MCP tool schemas for context-window token bloat, schema depth, and CI token budgets.",
+  "url": "https://github.com/AthrunChen/mcp-tool-token-budget",
+  "readme": "https://github.com/AthrunChen/mcp-tool-token-budget#readme",
+  "runtime": "docker",
+  "license": "MIT",
+  "author": "AthrunChen",
+  "binArgs": ["run", "--rm", "-i", "ghcr.io/athrunchen/mcp-tool-token-budget:latest"],
+  "env": {}
+}
