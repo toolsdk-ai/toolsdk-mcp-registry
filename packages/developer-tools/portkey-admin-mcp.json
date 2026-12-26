@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Portkey Admin MCP",
+  "packageName": "portkey-admin-mcp",
+  "description": "Manages Portkey prompts, configs, keys, analytics and governance through the Admin API.",
+  "url": "https://github.com/CodesWhat/portkey-admin-mcp",
+  "readme": "https://github.com/CodesWhat/portkey-admin-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "PORTKEY_API_KEY": {
+      "description": "Portkey API key.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
