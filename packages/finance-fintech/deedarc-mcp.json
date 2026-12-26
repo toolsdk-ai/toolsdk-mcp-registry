@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "DeedArc MCP Server",
+  "packageName": "@toolsdk-remote/deedarc-mcp",
+  "description": "Hosted Model Context Protocol server for UK bridging finance. Guests can request indicative quote reviews, contact guidance and scenario calculations. OAuth 2.1 borrower and lender connections expose role-scoped deals, files, questions, evidence checklists, status updates, proposal comparisons and support workflows. The live server provides 20 tools, with 3 public guest tools and protected borrower and lender operations.",
+  "readme": "https://deedarc.com/mcp/",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.deedarc.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
