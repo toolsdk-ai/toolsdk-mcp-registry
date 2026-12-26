@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Radar MCP",
+  "packageName": "@toolsdk-remote/radar-mcp",
+  "description": "Read-only token safety scans, deployer forensics, same-ticker checks and market feeds across 62 chains.",
+  "url": "https://github.com/RadarDexHQ/radar-mcp",
+  "readme": "https://github.com/RadarDexHQ/radar-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://radarscreener.xyz/api/mcp"
+    }
+  ]
+}
