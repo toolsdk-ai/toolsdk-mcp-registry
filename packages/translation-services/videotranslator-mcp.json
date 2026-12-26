@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "VideoTranslator.org",
+  "packageName": "@toolsdk-remote/videotranslator-mcp",
+  "description": "Official hosted MCP server for VideoTranslator.org. Transcribe videos up to 2 GB / 120 minutes, translate subtitles across 31 languages, edit timed cues, generate single-voice AI dubbing, and render MP4s with hard-burned or soft subtitles. 14 tools supporting 64 MB resumable multipart uploads, app attachments, and direct media links (YouTube/TikTok page URLs are not supported). Authenticates with OAuth 2.1 (no API key); new accounts include 100 free credits with pay-as-you-go packs from $2.",
+  "readme": "https://videotranslator.org/docs/mcp",
+  "url": "https://videotranslator.org",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "VideoTranslator.org",
+  "logo": "https://videotranslator.org/logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://videotranslator.org/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["tasks:read", "tasks:write", "offline_access"]
+      }
+    }
+  ]
+}
