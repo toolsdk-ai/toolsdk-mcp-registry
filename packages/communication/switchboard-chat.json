@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Switchboard Chat",
+  "packageName": "@toolsdk-remote/switchboard-chat",
+  "description": "Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.",
+  "url": "https://github.com/useswitchboard/switchboard",
+  "readme": "https://github.com/useswitchboard/switchboard#readme",
+  "runtime": "python",
+  "license": "AGPL-3.0",
+  "author": "Switchboard",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.useswitchboard.chat/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
