@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "eaapulse-mcp",
+  "description": "MIT-licensed Node.js MCP server for live WCAG 2.2 AA and EU European Accessibility Act (EAA) / EN 301 549 website accessibility audits; free, no API key required.",
+  "url": "https://github.com/karimdjermoun-svg/eaapulse-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "EAAPulse MCP"
+}
