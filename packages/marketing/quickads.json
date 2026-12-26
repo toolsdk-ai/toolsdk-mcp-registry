@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "QuickAds",
+  "packageName": "@toolsdk-remote/quickads",
+  "description": "Official hosted QuickAds MCP server for ad research and ad creation: search ads that ran on Meta, TikTok, YouTube, Google, LinkedIn, Instagram and Pinterest, see a brand's ad snapshot and competitors, get ad breakdowns and transcripts, and make image and video ads. Sign in with OAuth; research is free with a QuickAds account, creating ads uses plan credits.",
+  "url": "https://github.com/quickads-ai/quickads-mcp",
+  "readme": "https://github.com/quickads-ai/quickads-mcp#readme",
+  "runtime": "node",
+  "author": "QuickAds",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.brandbooster.ai/mcp-quickads",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
