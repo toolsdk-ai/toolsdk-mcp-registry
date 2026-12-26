@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "runtime": "node",
+  "packageName": "@toolsdk-remote/label-docuforge-mcp",
+  "name": "Label & DocuForge MCP",
+  "description": "Offline Zebra ZPL II to 4x6 PDF/PNG thermal label renderer, Mod-10 GS1-128/SSCC-18 3PL carton label generator, and batch AcroForm PDF filler over Streamable HTTP.",
+  "url": "https://github.com/Maffiay/label-docuforge-mcp",
+  "readme": "https://github.com/Maffiay/label-docuforge-mcp#readme",
+  "license": "MIT",
+  "author": "Maffiay",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=recallradar-hq/label-docuforge-zpl-pdf",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
