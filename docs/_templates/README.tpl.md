@@ -174,7 +174,7 @@ Use the public JSON endpoint above when you prefer to fetch the catalog directly
 - **Structured Registry** - <%= COUNT %> MCP servers organized by category, with reusable JSON configurations and tool metadata.
 - **Federated Discovery** - Search local private entries and the official MCP Registry.
 - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP endpoint.
-- **Sandbox Execution** - Isolated API tool execution with Sandock, Daytona, and E2B.
+- **Sandbox Execution** - Isolated API tool execution with Sandock, Daytona, E2B, and boxd.
 - **OAuth 2.1 Proxy** - Authorization flows for AI applications. [OAuth Integration](./docs/DEVELOPMENT.md#10--oauth-integration)
 - **Private & Self-Hosted** - Docker deployment, Meilisearch, and OpenAPI documentation.
 

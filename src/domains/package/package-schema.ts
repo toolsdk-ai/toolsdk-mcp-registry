@@ -14,12 +14,13 @@ export const packageNameQuerySchema = z.object({
       description: "Package name",
     }),
   sandboxProvider: z
-    .enum(["LOCAL", "DAYTONA", "SANDOCK", "E2B"])
+    .enum(["LOCAL", "DAYTONA", "SANDOCK", "E2B", "BOXD"])
     .optional()
     .openapi({
       param: { name: "sandboxProvider", in: "query" },
       example: "LOCAL",
-      description: "Optional sandbox provider to override default (LOCAL, DAYTONA, SANDOCK, E2B)",
+      description:
+        "Optional sandbox provider to override default (LOCAL, DAYTONA, SANDOCK, E2B, BOXD)",
     }),
 });
 
@@ -41,9 +42,10 @@ export const ToolExecuteSchema = z
     toolKey: z.string().openapi({ example: "read_file" }),
     inputData: z.record(z.unknown()).openapi({ example: { path: "/tmp/test.txt" } }),
     envs: z.record(z.string()).optional(),
-    sandboxProvider: z.enum(["LOCAL", "DAYTONA", "SANDOCK", "E2B"]).optional().openapi({
+    sandboxProvider: z.enum(["LOCAL", "DAYTONA", "SANDOCK", "E2B", "BOXD"]).optional().openapi({
       example: "LOCAL",
-      description: "Optional sandbox provider to override default (LOCAL, DAYTONA, SANDOCK, E2B)",
+      description:
+        "Optional sandbox provider to override default (LOCAL, DAYTONA, SANDOCK, E2B, BOXD)",
     }),
     accessToken: z
       .string()

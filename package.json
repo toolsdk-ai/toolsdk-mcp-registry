@@ -102,6 +102,7 @@
     "@baruchiro/paperless-mcp": "0.0.2",
     "@binalyze/air-mcp": "12.2.0",
     "@bnb-chain/mcp": "1.4.0",
+    "@boxd-sh/sdk": "^0.3.7",
     "@brave/brave-search-mcp-server": "2.0.62",
     "@browserbasehq/mcp-server-browserbase": "2.4.1",
     "@browserstack/mcp-server": "1.2.1",
