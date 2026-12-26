@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "World Train Map",
+  "packageName": "@toolsdk-remote/worldtrainmap",
+  "description": "Hosted World Train Map MCP server: 1,602 passenger train routes that run today in 120 countries, each with its distance, fastest journey time, top speed, operator and opening year, plus the night trains of a city and journey times between European cities. Names in English, German or Japanese. Seven read only tools, no API key and no sign in.",
+  "url": "https://github.com/Flightmussy/trainrouter-atlas",
+  "readme": "https://github.com/Flightmussy/trainrouter-atlas/tree/main/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Flightmussy",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://worldtrainmap.com/mcp"
+    }
+  ]
+}
