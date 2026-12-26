@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Makio",
+  "packageName": "@toolsdk-remote/makio",
+  "description": "Quotes, designs and orders 3D prints in Chile. Measures STL, 3MF, OBJ and STEP files, builds parts from dimensions, configures catalog models, generates terrain reliefs of places in Chile and prepares an order with delivery cost. Prices in CLP; tool responses in Spanish. No authentication.",
+  "url": "https://github.com/MarceloFarrMintii/makio-plugin",
+  "readme": "https://makio.cl/desarrolladores",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://makio.cl/mcp"
+    }
+  ]
+}
