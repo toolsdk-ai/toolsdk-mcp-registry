@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "ISO 8583 & EMV Field 55 BER-TLV Decoder + PCI-DSS Masking MCP",
+  "packageName": "@toolsdk-remote/chinatsushita-iso8583-emv-pci-decoder",
+  "description": "100% offline deterministic ISO 8583:1987/1993/2003 & EMV Book 3 Field 55 BER-TLV (TVR, AIP, ARQC, CVM, AID) payment decoder and validator with PCI-DSS safe-by-default PAN, Track 2 & PIN masking.",
+  "url": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers",
+  "readme": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers/blob/main/servers/iso8583-emv-pci-decoder/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "logo": "https://api.apify.com/v2/key-value-stores/k5VbCRJeChaQaw6kZ/records/icon.jpg",
+  "author": "CHInatsuShita",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=chinatsushita/iso8583-emv-pci-decoder",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "PDF Digital Signature, Tamper Forensics & PDF/A Compliance MCP",
+  "packageName": "@toolsdk-remote/chinatsushita-pdf-signature-tamper-verifier",
+  "description": "Verify PAdES/eIDAS/PKCS#7 PDF digital signatures, detect ByteRange tampering & Shadow Attacks, scan compressed ObjStm streams for JavaScript/active threats, and run PDF/A archival preflight.",
+  "url": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers",
+  "readme": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers/blob/main/servers/pdf-signature-tamper-verifier/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "logo": "https://api.apify.com/v2/key-value-stores/MqWZNTtffECldwFkY/records/icon.jpg",
+  "author": "CHInatsuShita",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=chinatsushita/pdf-signature-tamper-verifier",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
