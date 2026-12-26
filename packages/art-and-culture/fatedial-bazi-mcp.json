@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "FateDial BaZi MCP Server",
+  "packageName": "fatedial-bazi-mcp",
+  "description": "Six deterministic Chinese calendar tools over stdio JSON-RPC 2.0: Four Pillars (BaZi) chart, life K-line, Ziwei Doushu, Chinese almanac, compatibility, and 2027 Tai Sui lookup.",
+  "url": "https://github.com/zsthimself/fatedial-bazi-mcp",
+  "readme": "https://github.com/zsthimself/fatedial-bazi-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {}
+}
