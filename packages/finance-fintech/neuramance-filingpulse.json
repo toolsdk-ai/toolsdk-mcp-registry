@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance FilingPulse",
+  "packageName": "@toolsdk-remote/neuramance-filingpulse",
+  "description": "Hosted Streamable HTTP MCP server for US public-domain regulatory and market intelligence: live SEC EDGAR 8-K/10-Q/10-K filings, FINRA Reg SHO daily short volume ratios for any US ticker, and a forward Brier-calibrated swing signal leaderboard. Five read-only tools, free tier (15 req/min, no signup or API key required) with optional Pro Bearer tier (300 req/min).",
+  "url": "https://github.com/neuramance/filingpulse-mcp",
+  "readme": "https://github.com/neuramance/filingpulse-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filingpulse.neuramance.com/mcp"
+    }
+  ]
+}
