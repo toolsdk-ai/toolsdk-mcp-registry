@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Appcanto MCP",
+  "packageName": "@toolsdk-remote/appcanto-mcp",
+  "description": "Remote MCP server for mobile app developers: query App Store Connect, Google Play, AdMob, AdSense, and GA4 revenue, installs, subscriptions, payouts, ASO keyword ranks, and user reviews across 21 tools.",
+  "url": "https://github.com/Younkyum/appcanto-mcp",
+  "readme": "https://github.com/Younkyum/appcanto-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://appcanto.com/icon-192.png",
+  "author": "Appcanto",
+  "env": {
+    "APPCANTO_API_KEY": {
+      "description": "Personal Bearer token (act_...) generated in Appcanto Settings > Integrations",
+      "required": true,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.appcanto.com/mcp"
+    }
+  ]
+}
