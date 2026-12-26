@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Titanward",
+  "packageName": "@toolsdk-remote/titanward-mcp",
+  "description": "European zero-secret cybersecurity MCP server (10 read-only tools, no API key): passive TLS/P-256/PQC/DMARC posture previews, Mosca post-quantum horizon math, EU NIS2/NIST/CNSA 2.0 compliance checks, in-memory lockfile/collector evaluation, rollback-safe config diffs, CISA KEV briefs, and CT shadow-subdomain discovery.",
+  "url": "https://titanward.eu/agents",
+  "runtime": "node",
+  "license": "proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://titanward.eu/api/mcp"
+    }
+  ]
+}
