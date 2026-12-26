@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Viper402",
+  "packageName": "viper402-mcp",
+  "description": "Pre-trade safety for Solana trading agents over x402: token preflight (SAFE/CAUTION/BLOCK), holder concentration, fail-closed pre-sign tx simulation, safety-gated Jupiter swap building.",
+  "url": "https://github.com/viper402dev/viper402",
+  "readme": "https://github.com/viper402dev/viper402#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "VIPER402_API_URL": {
+      "description": "Viper402 API base URL (default https://api.viper402.dev)",
+      "required": false
+    },
+    "SOLANA_PRIVATE_KEY": {
+      "description": "Optional agent wallet key used to pay per call in USDC via x402; without it the server uses the 15/day free tier",
+      "required": false,
+      "secret": true
+    },
+    "VIPER402_MAX_PRICE_USDC": {
+      "description": "Optional per-call spend cap in USDC (default 0.05)",
+      "required": false
+    }
+  }
+}
