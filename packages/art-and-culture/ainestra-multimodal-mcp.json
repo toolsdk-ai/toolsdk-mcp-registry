@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Ainestra Multimodal MCP",
+  "packageName": "ghcr.io/athrunchen/ainestra-multimodal-mcp",
+  "packageVersion": "1.3.0",
+  "description": "Zero-dependency stdio MCP server exposing 10 tools for video (Seedance, Veo, Kling, MiniMax), 4K/8K image, Suno/FlowMusic audio, 3D mesh generation, task polling, and public pricing quotes via Ainestra Cloud.",
+  "url": "https://github.com/AthrunChen/ainestra-multimodal-mcp",
+  "readme": "https://github.com/AthrunChen/ainestra-multimodal-mcp#readme",
+  "runtime": "docker",
+  "license": "MIT",
+  "author": "AthrunChen",
+  "binArgs": ["run", "--rm", "-i", "ghcr.io/athrunchen/ainestra-multimodal-mcp:latest"],
+  "env": {
+    "AINESTRA_API_KEY": {
+      "description": "Ainestra Cloud API key (required for generation and polling tools; get_public_pricing works without a key).",
+      "required": false,
+      "secret": true
+    },
+    "AINESTRA_BASE_URL": {
+      "description": "Optional base URL override for the Ainestra Cloud API.",
+      "required": false,
+      "default": "https://api.ainestracloud.com"
+    }
+  }
+}
