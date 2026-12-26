@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Luroa Documentary Video MCP",
+  "packageName": "@toolsdk-remote/luroa-documentary-video-mcp",
+  "description": "Hosted Luroa AI Studio Streamable HTTP MCP server and documentary shot-list workbench for unlimited GPT Image 2.6/2.5 (1K/2K/4K) stills and MiniMax H3 (480p/768p, 4-15s native synchronized audio) video on paid plans.",
+  "url": "https://github.com/ck1387/luroa-documentary-video-mcp",
+  "readme": "https://github.com/ck1387/luroa-documentary-video-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "LUROA_API_KEY": {
+      "description": "Personal Bearer sk-... API key from https://luroa.ai/settings/apikeys (active paid subscription required for generation; public tools/list discovery needs no key).",
+      "required": false
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://luroa.ai/api/mcp"
+    }
+  ]
+}
