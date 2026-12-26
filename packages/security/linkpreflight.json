@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "LinkPreflight",
+  "packageName": "@toolsdk-remote/linkpreflight",
+  "description": "Checks whether a URL is safe, live, and what it is before an agent clicks, cites, or fetches it: HTTP status, redirect chain and final URL, dead or parked domains, phishing and abuse flags, content type, and whether /llms.txt exists. One preflight(url) tool over remote Streamable HTTP. Free tier of 200 checks a day without an API key.",
+  "url": "https://github.com/linkpreflight/linkpreflight",
+  "readme": "https://github.com/linkpreflight/linkpreflight#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://linkpreflight.dev/mcp"
+    }
+  ]
+}
