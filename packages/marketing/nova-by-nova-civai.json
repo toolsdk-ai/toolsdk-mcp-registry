@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Nova by CIVAI",
+  "packageName": "@toolsdk-remote/nova-by-nova-civai",
+  "description": "Connects to the hosted Nova MCP endpoint, one connector for every Nova feature: agents, chats, leads, outreach, ads, products and payments. Tool discovery is open; tool calls need a Nova account and use paid Nova credits.",
+  "url": "https://github.com/civai-technologies/nova-mcp-by-nova-civai",
+  "readme": "https://github.com/civai-technologies/nova-mcp-by-nova-civai#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "CIVAI TECHNOLOGIES",
+  "logo": "https://nova.civai.co/images/app-icon-1024.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nova.civai.co/mcp/agents/nova",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["openid", "email", "mcp:access"]
+      }
+    }
+  ]
+}
