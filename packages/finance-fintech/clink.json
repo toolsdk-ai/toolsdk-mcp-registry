@@ -1,0 +1,33 @@
+{
+  "type": "mcp-server",
+  "name": "Clink",
+  "packageName": "@toolsdk-remote/clink-mcp",
+  "description": "Official hosted Clink MCP server for the Agentic Commerce Layer. Connects AI agents to supported merchants to find products, check orders, and complete purchases only within an explicit user purchase authorization. Uses OAuth 2.1.",
+  "url": "https://github.com/clinkbillcom/agent-pay-plugin",
+  "readme": "https://github.com/clinkbillcom/agent-pay-plugin#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.clink.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "wallet:read",
+          "benefit:read",
+          "benefit:execute",
+          "wallet:setup",
+          "payment:execute",
+          "instruction:read",
+          "instruction:write",
+          "refund:read",
+          "refund:write",
+          "events:read",
+          "events:consume"
+        ]
+      }
+    }
+  ]
+}
