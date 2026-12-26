@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "doffice",
+  "packageName": "@toolsdk-remote/doffice",
+  "description": "Shared office that connects Claude Code, ChatGPT, Grok and Muse, with tasks from WhatsApp and approval on the phone.",
+  "url": "https://github.com/YaakovTzedek/doffice",
+  "readme": "https://github.com/YaakovTzedek/doffice#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Yaakov Tzedek",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://doffice.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
