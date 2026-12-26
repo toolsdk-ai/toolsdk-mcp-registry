@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "signetroom-mcp",
+  "description": "MIT-licensed Node.js MCP server for B2B Trust Room posture checks, GDPR Art. 28 subprocessor RSS feeds, and security questionnaire readiness; free, no API key required.",
+  "url": "https://github.com/karimdjermoun-svg/signetroom-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "SignetRoom MCP"
+}
