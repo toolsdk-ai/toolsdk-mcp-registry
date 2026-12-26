@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "GetAScraper China Jobs and Company Data",
+  "packageName": "@toolsdk-remote/getascraper-china-jobs-company-data",
+  "description": "China jobs and company records from Apify Actors by getascraper, called through the hosted Apify MCP server. A combined feed over nine Chinese job boards, single-board tools for Zhaopin, 51job and Liepin, and Tianyancha company lookups (owners, shareholders, legal representative, status). Sign in with your own Apify account; Actor runs are billed to that account.",
+  "url": "https://apify.com/getascraper/china-jobs-feed",
+  "readme": "https://apify.com/getascraper/china-jobs-feed",
+  "runtime": "node",
+  "author": "getascraper",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=getascraper/china-jobs-feed,getascraper/zhaopin-jobs-scraper,getascraper/51job-scraper,getascraper/liepin-scraper,getascraper/tianyancha-company-scraper",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

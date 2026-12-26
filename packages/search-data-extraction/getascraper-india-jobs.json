@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "GetAScraper India Jobs",
+  "packageName": "@toolsdk-remote/getascraper-india-jobs",
+  "description": "India job listings from Apify Actors by getascraper, called through the hosted Apify MCP server. Combined feed across Naukri, Foundit, Internshala, Instahyre, Apna and other boards, plus single-board tools for Instahyre, CutShort, Internshala and Apna. Sign in with your own Apify account; Actor runs are billed to that account.",
+  "url": "https://apify.com/getascraper/india-job-inventory-feed",
+  "readme": "https://apify.com/getascraper/india-job-inventory-feed",
+  "runtime": "node",
+  "author": "getascraper",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=getascraper/india-job-inventory-feed,getascraper/instahyre-jobs-scraper,getascraper/cutshort-scraper,getascraper/internshala-scraper,getascraper/apna-co-scraper",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
