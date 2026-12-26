@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "verisbom-mcp",
+  "description": "MIT-licensed Node.js MCP server for CycloneDX 1.5/1.6 and SPDX 2.3 SBOM validation, NTIA Minimum Elements, EU CRA readiness, and FDA 524B checks; free, no API key required.",
+  "url": "https://github.com/karimdjermoun-svg/verisbom-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "VeriSBOM MCP"
+}
