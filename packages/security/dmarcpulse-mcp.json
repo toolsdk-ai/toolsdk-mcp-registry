@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "dmarcpulse-mcp",
+  "description": "MIT-licensed Node.js MCP server for live SPF, DKIM, DMARC, BIMI, and MTA-STS domain diagnostics and Google/Yahoo/Microsoft bulk-sender compliance; free, no API key required.",
+  "url": "https://github.com/karimdjermoun-svg/dmarcpulse-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "DMARCPulse MCP"
+}
