@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Stepthrough AI Tools Directory",
+  "packageName": "@toolsdk-remote/stepthrough-ai-tools-directory",
+  "description": "Submit an AI tool for a free, hand-reviewed listing in the Stepthrough AI tools directory, check its listing status and get the category names. No auth.",
+  "url": "https://github.com/rbreen983/stepthrough-mcp",
+  "readme": "https://github.com/rbreen983/stepthrough-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Stepthrough",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"
+    }
+  ]
+}
