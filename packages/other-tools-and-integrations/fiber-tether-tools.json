@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "OPTYRON Fiber Tether Tools",
+  "packageName": "@toolsdk-remote/fiber-tether-tools",
+  "description": "Hosted calculators and product data for a fiber optic link to a ground robot, pipe crawler or ROV: link budget, cable pull, fiber length, battery range, transceiver matching and loss readings. No sign-in.",
+  "url": "https://github.com/zbl1998-sdjn/rov-fiber-tether-tools",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.fiberopticlinks.com/api/mcp"
+    }
+  ]
+}
