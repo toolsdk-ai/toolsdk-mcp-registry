@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Bump Tools",
+  "packageName": "@toolsdk-remote/bump-tools",
+  "description": "36 free deterministic non-AI audio mastering, EBU R128 LUFS loudness metering, pre-release Track Report, Cover Art Studio, Stem Prep, DistroKid/TuneCore royalty CSV auditing, Spotify bot forensics, smart-link CAPI, TagLock beat watermarking, MixTranslate acoustics, ZeroWUP STFT repair, DJ Rekordbox/Traktor XML migration, guitar RigPhysics, SerialBench, DAW PluginCapsule, BPM/Key, MIDI, and promo clip tools for independent musicians. Hosted Streamable HTTP endpoint (Official MCP Registry: fm.bump.tools/bump-tools); initialize and tools/list open without auth, tools/call authenticated via OAuth 2.1 (free Bump.fm Artist Account).",
+  "readme": "https://tools.bump.fm/mcp",
+  "url": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Bump.fm",
+  "logo": "https://raw.githubusercontent.com/BumpIntoPresent/bump-tools-mcp/main/assets/icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tools.bump.fm/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:tools"
+        ]
+      }
+    }
+  ]
+}
