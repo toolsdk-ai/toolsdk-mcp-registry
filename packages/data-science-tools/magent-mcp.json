@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Magent",
+  "packageName": "@toolsdk-remote/magent",
+  "description": "842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC medical code lookup via hosted Streamable HTTP MCP ($0.005 USDC/call on Base via x402). Not a medical device.",
+  "url": "https://magentlab.com/docs/mcp",
+  "runtime": "node",
+  "license": "Proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.magentlab.com/mcp"
+    }
+  ]
+}
