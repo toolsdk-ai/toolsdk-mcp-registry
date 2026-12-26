@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Enverge",
+  "packageName": "@toolsdk-remote/enverge-mcp",
+  "description": "Hosted Enverge MCP server: list your SSH keys and GPU instances, check an instance's live status, and create or delete NVIDIA DGX Spark, RTX Pro 6000 or Mac Studio M5 Ultra instances, reached over SSH and billed by the minute. OAuth 2.1 sign-in with your Enverge account, or an API key.",
+  "url": "https://github.com/Enverge-Labs/enverge-mcp",
+  "readme": "https://github.com/Enverge-Labs/enverge-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.enverge.ai/api/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
