@@ -1,0 +1,22 @@
+{
+  "package_name": "@toolsdk-remote/guest-posting-sites",
+  "name": "Guest Posting Sites",
+  "description": "Search guest posting sites by niche, domain authority, traffic, price, and link type, with details and order links for each site.",
+  "mcpServers": {
+    "guest-posting-sites": {
+      "type": "streamable-http",
+      "url": "https://guest-posting-sites-mcp.ashfaqahmadakashm.workers.dev/mcp"
+    }
+  },
+  "homepage": "https://guestposting-yambroz.pages.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashfaqahmadakashm/mcp-servers"
+  },
+  "license": "MIT",
+  "categories": ["marketing"],
+  "tags": ["guest-posting", "seo", "link-building", "marketing"],
+  "auth": {
+    "type": "none"
+  }
+}
