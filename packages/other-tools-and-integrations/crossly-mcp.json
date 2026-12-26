@@ -1,0 +1,31 @@
+{
+  "type": "mcp-server",
+  "name": "Crossly",
+  "packageName": "@crossly/mcp",
+  "description": "Crossly is a crosslisting tool for resellers. This server exposes the Crossly seller API as MCP tools: create listings and crosspost them to eBay, Poshmark, Mercari, Depop, Grailed, Etsy and other marketplaces, and manage inventory, orders, offers, buyer messages and analytics. Requires a Crossly personal access token.",
+  "url": "https://github.com/crossly-dev/crossly-mcp",
+  "readme": "https://github.com/crossly-dev/crossly-mcp/tree/main/seller#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "crossly-dev",
+  "env": {
+    "CROSSLY_PAT": {
+      "description": "Crossly personal access token (crossly_pat_...). Its scopes determine what the tools can do.",
+      "required": true,
+      "secret": true
+    },
+    "CROSSLY_API_BASE_URL": {
+      "description": "Crossly API base URL, without a trailing slash. Override for self-hosted or staging environments.",
+      "required": false,
+      "default": "https://crossly.net/api"
+    },
+    "CROSSLY_STOREFRONT_ID": {
+      "description": "Store that store-scoped tools act on when a call names none. Defaults to the account's default store.",
+      "required": false
+    },
+    "CROSSLY_TOOLSETS": {
+      "description": "Comma-separated toolsets to serve, for example core or listings,orders. All tools are served when unset.",
+      "required": false
+    }
+  }
+}
