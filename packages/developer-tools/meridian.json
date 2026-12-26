@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:antofallea/meridian",
+  "name": "MERIDIAN",
+  "description": "Local zero-third-party-dep Python AI kernel combining 12 exact symbolic & formal-verification engines (ROBDD logic, causal counterfactuals, credal bounds, epistemic/temporal verification, and a live Lean 4 proof bridge with 92 verified theorems) behind a 17-tool stdio MCP server.",
+  "url": "https://github.com/antofallea/meridian",
+  "readme": "https://github.com/antofallea/meridian#readme",
+  "author": "antofallea",
+  "runtime": "python",
+  "license": "mit",
+  "env": {}
+}
