@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "github:xiaomo945/saas-pricing-ai-credit-monitor-mcp",
+  "description": "MIT Node.js MCP server monitoring B2B SaaS pricing pages, AI credit traps, auto-renewal clauses, and llms.txt changes across developer vendors.",
+  "url": "https://github.com/xiaomo945/saas-pricing-ai-credit-monitor-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "SaaS Pricing & AI Credit Monitor MCP"
+}
