@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "runtime": "node",
+  "packageName": "@toolsdk-remote/us-cpsc-fda-recall-mcp",
+  "name": "US FDA & CPSC Recall Monitor MCP",
+  "description": "Live US FDA (openFDA food, drug, medical device) and CPSC product recall screening with UPC/EAN matching and 100-SKU batch compliance checks over Streamable HTTP.",
+  "url": "https://github.com/Maffiay/us-cpsc-fda-recall-mcp",
+  "readme": "https://github.com/Maffiay/us-cpsc-fda-recall-mcp#readme",
+  "license": "MIT",
+  "author": "Maffiay",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=recallradar-hq/recall-radar-us-gov-monitor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
