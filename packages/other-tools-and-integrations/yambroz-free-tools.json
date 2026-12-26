@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "Yambroz Free Tools",
+  "packageName": "@toolsdk-remote/yambroz-free-tools",
+  "description": "Search free online tools for text, images, PDFs, SEO, calculators, and converters, with categories and direct links to each tool. No auth required.",
+  "url": "https://yambroz.pages.dev/tools/",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yambroz-free-tools-mcp.ashfaqahmadakashm.workers.dev/mcp"
+    }
+  ]
+}

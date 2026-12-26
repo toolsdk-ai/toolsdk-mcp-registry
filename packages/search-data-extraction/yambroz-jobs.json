@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "Yambroz Jobs",
+  "packageName": "@toolsdk-remote/yambroz-jobs",
+  "description": "Search the latest jobs worldwide by keyword and country, with job details and apply links to the original postings. No auth required.",
+  "url": "https://yambroz.pages.dev/",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yambroz-jobs-mcp.ashfaqahmadakashm.workers.dev/mcp"
+    }
+  ]
+}
