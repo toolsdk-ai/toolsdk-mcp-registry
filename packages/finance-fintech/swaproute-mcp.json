@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "swaproute-mcp",
+  "description": "Non-custodial cross-chain swap quotes and unsigned transactions the user signs in their own wallet (EVM, Solana, TON, Sui). No private keys, no KYC, 0.25% fee shown before signing. Browser swap: https://botshelfvampire.com/swaproute/ . Crypto payment links and QR: https://botshelfvampire.com/swaproute-pay/?lang=en",
+  "url": "https://github.com/BotShelfVampire/swaproute-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "name": "SwapRoute MCP"
+}
