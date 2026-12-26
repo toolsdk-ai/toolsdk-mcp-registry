@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "Guest Posting Sites",
+  "packageName": "@toolsdk-remote/guest-posting-sites",
+  "description": "Search guest posting sites by niche, domain authority, traffic, price, and link type, with details and order links for each site. No auth required.",
+  "url": "https://guestposting-yambroz.pages.dev/",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://guest-posting-sites-mcp.ashfaqahmadakashm.workers.dev/mcp"
+    }
+  ]
+}
