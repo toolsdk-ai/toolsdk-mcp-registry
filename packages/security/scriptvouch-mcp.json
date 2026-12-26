@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "scriptvouch-mcp",
+  "description": "MIT-licensed Node.js MCP server for PCI DSS 4.0.1 (Req 6.4.3 & 11.6.1) third-party script inventory, CSP Report-Only generation, and SRI guidance; free, no API key required.",
+  "url": "https://github.com/karimdjermoun-svg/scriptvouch-mcp",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "ScriptVouch MCP"
+}
