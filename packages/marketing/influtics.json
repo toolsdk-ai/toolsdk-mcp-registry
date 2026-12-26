@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Influtics",
+  "packageName": "@toolsdk-remote/influtics",
+  "description": "Influencer marketing MCP server: track videos and creator profiles across 11 social platforms, with real-time and historical analytics including daily increments, campaigns and shared reports.",
+  "url": "https://github.com/Influtics/influtics-plugin",
+  "readme": "https://github.com/Influtics/influtics-plugin#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.influtics.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:tools"]
+      }
+    }
+  ]
+}
