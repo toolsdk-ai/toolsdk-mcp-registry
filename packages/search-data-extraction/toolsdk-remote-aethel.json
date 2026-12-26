@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "Aethel company interviews",
   "packageName": "@toolsdk-remote/aethel",
-  "description": "Hosted read-only MCP server: what 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. No sign-in and no account. Tools: list_company_interviews, get_company_interview, compare_across_companies, about_practice.",
+  "description": "Hosted read-only MCP server. For whoever is hiring: turns a job and up to three questions into a link that opens Aethel's interview form with both filled in; nothing is created or sent. For applicants: what 140 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. No sign-in and no account. Tools: prepare_applicant_interview, list_company_interviews, get_company_interview, compare_across_companies, about_practice.",
   "readme": "https://aethel.pro/mcp",
   "url": "https://aethel.pro/mcp",
   "runtime": "node",
