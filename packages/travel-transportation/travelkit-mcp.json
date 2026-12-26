@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "TravelKit.dev MCP",
+  "packageName": "@toolsdk-remote/travelkit-mcp",
+  "description": "Keyless open-source travel developer MCP server: 18 read-only tools (545-record travel API/MCP catalog, IATA/ICAO airports & Haversine distances, ACRISS/IATA/board codes, EU261/UK261/US DOT/SHY-YOLCU passenger rights, RFC 5545 .ics itinerary export) plus 50 MIT travel agent skills. Independent open-source developer hub (not an OTA).",
+  "url": "https://github.com/travelkitdev/mcp",
+  "readme": "https://travelkit.dev/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://travelkit.dev/icon.svg",
+  "author": "TravelKit.dev",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.travelkit.dev/mcp"
+    }
+  ]
+}
