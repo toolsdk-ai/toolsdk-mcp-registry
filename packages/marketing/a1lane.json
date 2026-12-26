@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "A1 Lane",
+  "packageName": "@toolsdk-remote/a1lane",
+  "description": "Official hosted remote MCP server for scheduling and publishing social posts and video across 12 platforms, plus 6 community connectors, with post-publish delivery receipts and workspace approvals. Sign in with your A1 Lane account through OAuth 2.1 + PKCE.",
+  "url": "https://a1lane.ai/mcp",
+  "readme": "https://github.com/a1lane/a1lane-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://a1lane.ai/mcp/v1",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
