@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Liebreich EU Compliance & XRechnung",
+  "packageName": "@toolsdk-remote/liebreich-eu-compliance",
+  "description": "Hosted Streamable HTTP MCP server (MIT) with 13 tools for German XRechnung 3.0.2 (UBL/CII) and ZUGFeRD 2.3 / Factur-X (EN 16931 / KoSIT) validation, EU VAT/LEI lookup, WCAG 2.2 / GDPR, and NIS2/DORA checks. No API key required for free-tier requests; also supports a local stdio bridge via npx -y liebreich-mcp-compliance mcp.",
+  "url": "https://github.com/Liebreich-Software/liebreich-mcp-compliance",
+  "readme": "https://github.com/Liebreich-Software/liebreich-mcp-compliance#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://liebreichsoftware.com/mcp"
+    }
+  ]
+}
