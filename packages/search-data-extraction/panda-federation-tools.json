@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Panda Federation Tools",
+  "packageName": "panda-federation-tools",
+  "description": "Local Python MCP server with 48 public-data tools in four focused servers: research papers (Crossref, OpenAlex, PubMed), US federal funding (Grants.gov, USAspending, SAM.gov), B2B leads (state business registries, NPI, H-1B LCA data) and web security (DNS, RDAP, email-domain checks). Each tool runs an Apify Actor on the user's own Apify account. Install with `uvx panda-federation-tools`, or start one focused server such as `uvx --from panda-federation-tools panda-research-tools`.",
+  "url": "https://github.com/pandadad0214/panda-federation-tools",
+  "readme": "https://pandafederation.com/mcp.html",
+  "author": "pandadad0214",
+  "license": "MIT",
+  "runtime": "python",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token for the user's own Apify account. Each tool runs an Apify Actor on that account.",
+      "required": true,
+      "secret": true
+    }
+  }
+}
