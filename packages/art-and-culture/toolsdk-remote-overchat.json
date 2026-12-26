@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Overchat",
+  "packageName": "@toolsdk-remote/overchat",
+  "description": "Generates and edits AI images and videos with 60 models through the hosted Overchat MCP endpoint. Sign-in uses OAuth.",
+  "readme": "https://overchat.ai/mcp",
+  "logo": "https://cdn.prod.website-files.com/673728fe79d73c09073776cb/67375314778c5748e79cfb70_Header%20Icon%20Container.png",
+  "author": "Overchat",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.overchat.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
