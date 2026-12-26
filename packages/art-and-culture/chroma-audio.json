@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Chroma Audio",
+  "packageName": "@toolsdk-remote/chroma-audio",
+  "description": "Public read-only remote MCP server for Chroma Audio: search 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins, recommend mixing chains, calculate bundle quotes, and verify SHA-256 download checksums with zero auth required.",
+  "url": "https://haidood.github.io/chroma-release/",
+  "readme": "https://github.com/haidood/chroma-audio-mcp#readme",
+  "license": "MIT",
+  "author": "Chroma Audio",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+    }
+  ]
+}
