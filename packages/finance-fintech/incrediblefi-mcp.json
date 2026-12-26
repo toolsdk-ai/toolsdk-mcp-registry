@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "IncredibleFi",
+  "packageName": "@toolsdk-remote/incrediblefi-mcp",
+  "description": "Bilingual (EN/ES) U.S. personal loan marketplace and consumer lending directory covering 204 verified lenders, 50-state statutory rate caps, official .gov regulator lookups, and loan calculators. IncredibleFi connects borrowers with loan options and is not a lender.",
+  "url": "https://www.incrediblefi.com",
+  "readme": "https://www.incrediblefi.com/llms.txt",
+  "runtime": "node",
+  "author": "Acqscale Inc.",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.incrediblefi.com/mcp"
+    }
+  ]
+}
