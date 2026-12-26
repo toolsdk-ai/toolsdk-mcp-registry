@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Upwatchly",
+  "packageName": "@toolsdk-remote/upwatchly",
+  "description": "Check uptime monitors, review incidents and manage maintenance windows and status pages through Upwatchly.",
+  "readme": "https://upwatchly.com/mcp/",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.upwatchly.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
