@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "Thermal Engineering MCP",
+  "packageName": "ghcr.io/ltt2003m-hash/thermal-engineering-mcp",
+  "description": "Zero-dependency STDIO MCP server maintained by MAZELU Heat Exchange for DN25-DN300 5-standard flange lookup and 1:1 mm AutoCAD R12 DXF generation, bare-core coil quote weight auditing, Verhoff-Banchero 09CrCuSb ND steel sulfuric acid dew-point checks, and MOQ-1 no-drawing coil RFQ building.",
+  "url": "https://github.com/ltt2003m-hash/thermal-engineering-mcp",
+  "readme": "https://ltt2003m-hash.github.io/thermal-engineering-mcp/",
+  "runtime": "docker",
+  "license": "MIT",
+  "author": "MAZELU Heat Exchange Engineering",
+  "packageVersion": "1.0.0",
+  "binArgs": ["run", "--rm", "-i", "ghcr.io/ltt2003m-hash/thermal-engineering-mcp:1.0.0"],
+  "env": {}
+}
