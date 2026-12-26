@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Alertadata",
+  "packageName": "@toolsdk-remote/alertadata-mcp",
+  "description": "Remote Streamable HTTP MCP server for structured public data: job postings taken directly from employer career pages, public tenders and contract awards from official procurement portals, and the official economic calendar, central bank rates, indicators, yield curves and FX reference rates. Five preview tools (list datasets, describe a dataset, list free samples, sample rows and get a sample) need no token. Count and search tools for the full datasets, plus run status and row paging, use the user's own Apify token sent as an Authorization Bearer header (not modelled in this registry). Listed in the official MCP Registry as com.alertadata/alertadata.",
+  "url": "https://github.com/alertadata/alertadata-mcp",
+  "readme": "https://github.com/alertadata/alertadata-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Alertadata",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alertadata.com/mcp"
+    }
+  ]
+}
