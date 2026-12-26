@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "SaaSLister",
+  "packageName": "@toolsdk-remote/saaslister",
+  "description": "Hosted server for submitting a website, SaaS, AI tool or MCP server to directories with the user's own AI. 5 tools: suggest directories, check a directory, save listing text, record results and show progress. The AI fills in the forms in its own browser; the server supplies the directory list and tracks which listings go live. Sign in with Google. First 10 submissions free, then a one-time payment.",
+  "url": "https://github.com/ninecatlife/saaslister-mcp",
+  "readme": "https://github.com/ninecatlife/saaslister-mcp#readme",
+  "runtime": "python",
+  "logo": "https://saaslister.co/static/logo-512.png",
+  "author": "SaaSLister",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://saaslister.co/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
