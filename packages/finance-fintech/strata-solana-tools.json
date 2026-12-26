@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Strata Solana Tools",
+  "packageName": "@toolsdk-remote/strata-solana-tools",
+  "description": "Solana token due diligence for AI agents: mint and freeze authority, Token-2022 extensions, top-10 holder share, a 0-100 risk score, DEX market data, wallet portfolios and text readability. Hosted Streamable HTTP endpoint, no account or API key.",
+  "url": "https://github.com/qhuanwrites/strata-mcp",
+  "readme": "https://github.com/qhuanwrites/strata-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "qhuanwrites",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://strataagent.pythonanywhere.com/mcp"
+    }
+  ]
+}
