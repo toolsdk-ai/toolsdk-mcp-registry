@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "name": "CRAShield \u2014 EU Cyber Resilience Act SBOM & Compliance MCP",
+  "packageName": "crashield",
+  "description": "Zero-dependency MCP server and deterministic EU CRA (Regulation 2024/2847) compliance auditor. Generates CycloneDX 1.5 SBOMs, queries Google OSV.dev for live CVEs, and scores 20 EU CRA requirements including ENISA 24h reporting.",
+  "url": "https://github.com/iix-ai/crashield",
+  "readme": "https://github.com/iix-ai/crashield/blob/main/README.md",
+  "runtime": "python",
+  "license": "MIT"
+}
