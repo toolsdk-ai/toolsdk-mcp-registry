@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "packageName": "@madhavsharmaofficial/design-guard-mcp",
+  "description": "Deterministic AST design-system governance linter, codemod migration CLI, and closed-loop UI component generator across React, Next.js, React Native, Svelte, Vue, SwiftUI, Jetpack Compose, and Flutter.",
+  "url": "https://github.com/madhav669/design-guard",
+  "runtime": "node",
+  "license": "mit",
+  "env": {},
+  "name": "Design Guard MCP"
+}
