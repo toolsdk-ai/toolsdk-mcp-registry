@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Nest by SCALES",
+  "packageName": "@toolsdk-remote/nest-scales-mcp",
+  "description": "Official hosted MCP server for Nest, a personal organizer. Shows this week's goals and what is due, adds, updates and completes tasks, runs focus sessions, keeps track of promises made to people, and looks up contact notes before a call. It never sends messages. Needs a free Nest account and signs in with OAuth 2.1. Contact tools are not available on encrypted accounts. In beta. Not related to Google Nest.",
+  "url": "https://nest.scales.baby/",
+  "readme": "https://nest.scales.baby/docs/",
+  "runtime": "node",
+  "logo": "https://nest.scales.baby/icon.png",
+  "author": "SCALES Ventures Pte. Ltd.",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nest.scales.baby/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
