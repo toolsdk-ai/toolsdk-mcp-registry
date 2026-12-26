@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Browser.lol",
+  "packageName": "@toolsdk-remote/browserlol",
+  "description": "A real cloud browser for your AI agent: it opens pages, clicks, types and fills in forms in an isolated session while you watch in a live view and take over at any time, for example to sign in. Official hosted server (Streamable HTTP) with OAuth 2.1 sign-in. Browser.lol account required; what an agent can do depends on the plan.",
+  "url": "https://github.com/BrowserProject/browserlol-mcp",
+  "readme": "https://browser.lol/en/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://browser.lol/img/favicon/android-chrome-512x512.png",
+  "author": "Browser.lol",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.browser.lol/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
