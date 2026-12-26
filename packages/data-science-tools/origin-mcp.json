@@ -1,0 +1,10 @@
+{
+  "type": "mcp-server",
+  "name": "Origin MCP",
+  "packageName": "origin-mcp",
+  "description": "Import CSV or Excel data, fit curves and export scientific plots from editable Origin projects. Requires Windows, Python 3.10+, licensed Origin or OriginPro and the local Origin MCP Bridge running in Origin.",
+  "url": "https://github.com/Ge-Shun/origin-mcp",
+  "readme": "https://github.com/Ge-Shun/origin-mcp#readme",
+  "runtime": "python",
+  "license": "MIT"
+}
