@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Podcast-Radar",
+  "packageName": "@toolsdk-remote/podcast-radar",
+  "description": "Zero-key Apple Podcasts directory search, SSRF/XXE-hardened live RSS 2.0 / Atom 1.0 episode extraction (MP3/M4A audio, Podcasting 2.0 VTT/SRT transcripts, clean show notes), and verified host/owner outreach email leads. All 3 read-only tools work without authentication (15 calls/hour per IP). Official MCP Registry: io.github.R7lab/podcast-radar. Open-source MIT zero-dependency Python stdlib CLI and local multi-arch Docker stdio MCP server (ghcr.io/r7lab/podcast-radar:1.0.0).",
+  "url": "https://github.com/R7lab/podcast-radar",
+  "readme": "https://github.com/R7lab/podcast-radar#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "R7Lab",
+  "logo": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/podcast/api/mcp"
+    }
+  ]
+}
