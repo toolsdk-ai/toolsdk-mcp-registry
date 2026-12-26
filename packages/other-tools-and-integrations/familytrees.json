@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Family Trees",
+  "packageName": "@toolsdk-remote/familytrees",
+  "description": "Research your own family tree with your AI assistant. It reads the tree, finds ancestors with missing parents, and proposes people, facts, transcribed and translated records, and family history chapters with sources. Nothing changes the tree until you accept it. Tools: research_guide, get_family, find_gaps, review_status, propose_person, propose_fact, add_document, propose_chapter.",
+  "url": "https://github.com/williamhsu/familytrees-mcp",
+  "readme": "https://github.com/williamhsu/familytrees-mcp/blob/main/README.md",
+  "logo": "https://raw.githubusercontent.com/williamhsu/familytrees-mcp/main/logo.png",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "Family Trees",
+  "env": {},
+  "remotes": [
+    {
+      "auth": {
+        "type": "oauth2"
+      },
+      "type": "streamable-http",
+      "url": "https://familytreesapp.com/mcp"
+    }
+  ]
+}
