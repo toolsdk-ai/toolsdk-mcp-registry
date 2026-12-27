@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "IPtorch Patent Search",
+  "packageName": "iptorch-mcp",
+  "description": "Free key-free Streamable HTTP MCP server for full-text search across 7.2M US (1976+) and EP (Dec 1978+) mechanical patents with verbatim passage quotes and optional pay-per-run claim charts.",
+  "url": "https://iptorch.com/free-patent-search-connector",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "IPtorch",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://iptorch.com/mcp/open"
+    }
+  ]
+}
