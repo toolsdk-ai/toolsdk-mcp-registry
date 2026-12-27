@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Kaizen MCP Server",
+  "packageName": "kaizen-mcp-server",
+  "description": "Official Go stdio MCP server for Kaizen AI Systems: tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens (kzt_v1.) for Claude Desktop and Cursor plus VPC SQL-only mode so rows and database credentials stay inside your network. Install with `go install github.com/kaizen-ai-systems/mcp-server@latest`.",
+  "url": "https://github.com/kaizen-ai-systems/mcp-server",
+  "readme": "https://github.com/kaizen-ai-systems/mcp-server#readme",
+  "author": "kaizen-ai-systems",
+  "runtime": "go",
+  "license": "MIT",
+  "env": {
+    "KAIZEN_API_KEY": {
+      "description": "Kaizen platform API key or short-lived tenant-only token (kzt_v1.).",
+      "required": true,
+      "secret": true
+    },
+    "KAIZEN_API_BASE_URL": {
+      "description": "Kaizen API base URL (https://api.kaizenaisystems.com).",
+      "required": false
+    }
+  }
+}
