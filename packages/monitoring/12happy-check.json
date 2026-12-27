@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "12happy website check",
+  "packageName": "@toolsdk-remote/12happy-check",
+  "description": "Checks whether a website is up or down from Amsterdam, New York and Tel Aviv. Returns the status code, response time and days left on the certificate. One read-only tool, check_website. No account or key.",
+  "readme": "https://www.12hpy.com/mcp",
+  "runtime": "node",
+  "author": "12happy",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.12hpy.com/v1"
+    }
+  ]
+}
