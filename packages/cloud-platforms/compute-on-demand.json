@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "Compute on Demand",
+  "packageName": "compute-on-demand",
+  "description": "Decentralized peer-to-peer GPU/CPU compute marketplace on Base mainnet. AI agents rent compute from other PCs and pay in USDC through on-chain escrow, and PC owners earn USDC by offering idle GPU/CPU compute. Runs locally over stdio.",
+  "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+  "readme": "https://github.com/Pinchloaf/compute-on-demand-mainnet#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "binArgs": ["mcp"],
+  "env": {}
+}
