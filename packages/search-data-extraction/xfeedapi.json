@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "XFeedAPI",
   "packageName": "@toolsdk-remote/xfeedapi",
-  "description": "Search public X posts and retrieve profiles, timelines, replies, followers, lists and trends. Anyone can inspect the eight tool schemas. Data calls require an XFeedAPI key and use trial or prepaid credits. Configure the key in a client that supports Bearer or X-API-Key headers.",
+  "description": "Search public X posts and read profiles, timelines, replies, lists and trends. You can also create monitors, manage delivery destinations and review events. Tool schemas are public. To call tools, use a client that supports the X-API-Key header. Public data reads use trial or prepaid credits.",
   "readme": "https://xfeedapi.com/docs/hosted-mcp",
   "runtime": "node",
   "author": "XFeedAPI",
