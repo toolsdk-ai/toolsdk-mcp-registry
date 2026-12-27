@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Oyen Homes",
+  "packageName": "@toolsdk-remote/oyen-homes",
+  "description": "Hosted server for Oyen Homes, a new real estate marketplace. Owners and agents turn notes into listing drafts, add photos, publish, reprice and answer enquiries. Buyers and renters search and compare homes, save them, set email alerts and contact sellers. Free account with OAuth sign-in. Many places have no homes listed yet.",
+  "url": "https://github.com/oyenhomes/oyen-homes-plugin",
+  "readme": "https://oyenhomes.com/assistants",
+  "runtime": "node",
+  "license": "Proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.oyenhomes.com/mcp"
+    }
+  ]
+}
