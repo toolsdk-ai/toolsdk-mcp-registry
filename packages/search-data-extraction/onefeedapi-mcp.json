@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "OneFeedAPI",
+  "packageName": "@toolsdk-remote/onefeedapi-mcp",
+  "description": "Find RedNote, Douyin and WeChat data tools and inspect parameters and prices without a key. Live queries require separate bearer authentication and credits.",
+  "url": "https://github.com/onefeedapi/onefeedapi-mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://onefeedapi.com/mcp"
+    }
+  ]
+}
