@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "name": "Amonit",
+  "packageName": "@toolsdk-remote/amonit",
+  "description": "On-call alerting: see who is on call, read open alerts, acknowledge or resolve them, add notes and create overrides in Amonit. Requires an Amonit account (OAuth sign-in).",
+  "url": "https://github.com/amonitdev/amonit-mcp-plugins",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.amonit.dev/mcp", "auth": { "type": "oauth2" } }
+  ]
+}
