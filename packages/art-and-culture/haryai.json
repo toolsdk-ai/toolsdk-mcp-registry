@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "HaryAI",
+  "packageName": "@toolsdk-remote/haryai",
+  "description": "Makes images and videos with Seedance, Kling, Wan, Seedream, Nano Banana and GPT-Image models through one hosted server. Lists models and prices, gives a free quote, and charges the signed-in account's prepaid balance only for what it makes. HaryAI is a third-party service that resells these models.",
+  "url": "https://github.com/haryai-com/mcp",
+  "readme": "https://github.com/haryai-com/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/haryai-com/mcp/main/assets/logo.png",
+  "author": "HaryAI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://haryai.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
