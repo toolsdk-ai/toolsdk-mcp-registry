@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "biomee B2B Domain Lead Enricher & ATS Jobs",
+  "packageName": "@toolsdk-remote/biomee-b2b-data",
+  "description": "Hosted Apify MCP server for pure-HTTP B2B domain email finding, live DNS MX/SPF/DMARC verification, 40+ tech stack detection, hiring/pricing signals ($0 on 404/parked domains), and Greenhouse/Lever/Ashby/SmartRecruiters ATS job extraction.",
+  "url": "https://github.com/biome-venture/apify-b2b-workflows",
+  "readme": "https://github.com/biome-venture/apify-b2b-workflows#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "biome-venture",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token for your Apify account (passed via Authorization: Bearer header).",
+      "required": true,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=biomee/b2b-domain-lead-enricher,biomee/ats-expansion-jobs-api"
+    }
+  ]
+}
