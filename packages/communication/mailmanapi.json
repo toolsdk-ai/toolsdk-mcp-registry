@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "MailmanAPI",
+  "packageName": "@toolsdk-remote/mailmanapi",
+  "description": "Mail real US letters, Certified Mail (with or without a return receipt), Priority Mail and postcards. Quotes, address checks and drafts are free, with no account or key. The agent gives the person a private link to read every page and pay; only then is the letter printed and handed to USPS. Status and USPS tracking afterwards.",
+  "url": "https://github.com/mailmanapi/postal-mail-mcp",
+  "readme": "https://github.com/mailmanapi/postal-mail-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "mailmanapi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mailmanapi.com/mcp"
+    }
+  ]
+}
