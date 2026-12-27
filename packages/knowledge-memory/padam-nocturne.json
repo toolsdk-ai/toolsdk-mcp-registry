@@ -3,7 +3,7 @@
   "name": "PADAM NOCTURNE",
   "packageName": "padam-nocturne",
   "packageVersion": "0.9.7",
-  "description": "Local memory for AI agents in a single SQLite file: a guard that is on from the first start and checks every field of a tool call, prompt-injection quarantine, secret masking before writes, document ingestion (PDF, DOCX, HTML, Markdown, code), hybrid FTS5 + local vector search, and optional AES-256-GCM Arweave anchoring. Free for personal use, study and non-commercial research; commercial use is paid.",
+  "description": "Local memory for AI agents in a single SQLite file: a guard that is on from the first start and checks every field of a tool call, prompt-injection quarantine, secret masking before writes, document ingestion (PDF, DOCX, HTML, Markdown, code), hybrid FTS5 + local vector search, and optional AES-256-GCM Arweave anchoring. Free for personal use, study, non-commercial academic research and security research; commercial use is paid.",
   "url": "https://github.com/MaksimGalatin/padam-nocturne",
   "readme": "https://github.com/MaksimGalatin/padam-nocturne#readme",
   "author": "Maksim Galatin (CODE Eternal LLC)",
