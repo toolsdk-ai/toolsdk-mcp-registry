@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "TopVacaturebank",
+  "packageName": "@toolsdk-remote/topvacaturebank",
+  "description": "Official hosted server for TopVacaturebank, a job board for the Netherlands. Search current vacancies by job and place, read the full text, compare average monthly salaries, read job descriptions and look up employers. Can also set up an email search alert, which starts only after the user confirms it by email. No sign-in; job titles and vacancy texts are mostly in Dutch.",
+  "url": "https://www.topvacaturebank.nl/developers/mcp",
+  "readme": "https://www.topvacaturebank.nl/developers/mcp",
+  "runtime": "node",
+  "logo": "https://www.topvacaturebank.nl/favicons/apple-touch-icon.png",
+  "author": "TopVacaturebank",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.topvacaturebank.nl/mcp"
+    }
+  ]
+}
