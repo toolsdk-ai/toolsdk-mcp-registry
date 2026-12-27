@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "RaiseKit: Find Investors",
+  "packageName": "@toolsdk-remote/raisekit-find-investors",
+  "description": "Fundraising CRM for founders raising investment: find and match investors, keep the fundraising pipeline current, prep investor meetings, and draft follow-ups the founder approves. OAuth sign-in.",
+  "url": "https://github.com/pareen/raisekit-claude-plugin",
+  "readme": "https://raisekit.co/mcp",
+  "runtime": "node",
+  "license": "ISC",
+  "author": "RaiseKit",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://raisekit.co/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
