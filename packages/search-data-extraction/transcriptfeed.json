@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "TranscriptFeed",
+  "packageName": "@toolsdk-remote/transcriptfeed",
+  "description": "Retrieve YouTube transcripts in JSON, Markdown, SRT, or text with language fallbacks, noise stripping, and chapter-aware RAG chunks, plus batch extraction, metadata, playlists, search, comments, and 0-credit RSS polling. Tool schemas are public; data calls require a TranscriptFeed API key via Authorization: Bearer or X-API-Key. Offers 100 free trial credits (90 days, no card) and non-expiring PAYG packs from $0.90/1K.",
+  "readme": "https://transcriptfeed.com/mcp-guide",
+  "url": "https://github.com/transcriptfeed/transcriptfeed-mcp",
+  "runtime": "node",
+  "author": "TranscriptFeed",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://transcriptfeed.com/mcp"
+    }
+  ]
+}
