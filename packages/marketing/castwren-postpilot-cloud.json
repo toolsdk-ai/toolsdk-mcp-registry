@@ -15,11 +15,7 @@
       "url": "https://cast.pulseagent.io/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "mcp:read",
-          "mcp:write",
-          "offline_access"
-        ]
+        "scopes": ["mcp:read", "mcp:write", "offline_access"]
       }
     }
   ]
