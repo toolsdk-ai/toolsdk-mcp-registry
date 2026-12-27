@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance EdgeTape",
+  "packageName": "@toolsdk-remote/neuramance-edgetape",
+  "description": "Live prediction-market and catalyst terminal aggregating Kalshi active liquidity incentive pools, Polymarket 24h volume and CLOB orderbook imbalance, and SEC/FINRA catalysts. Hosted Streamable HTTP endpoint; free snapshot requires no sign-in or API key.",
+  "url": "https://edgetape.neuramance.com/",
+  "readme": "https://edgetape.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edgetape.neuramance.com/mcp"
+    }
+  ]
+}

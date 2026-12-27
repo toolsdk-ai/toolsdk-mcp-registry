@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance TaxPacket",
+  "packageName": "@toolsdk-remote/neuramance-taxpacket",
+  "description": "Deterministic US county property tax appeal estimator and Uniform and Equal equity comp calculator backed by official county appraisal district rolls. Hosted Streamable HTTP endpoint; free preview requires no sign-in or API key.",
+  "url": "https://taxpacket.neuramance.com/",
+  "readme": "https://taxpacket.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://taxpacket.neuramance.com/mcp"
+    }
+  ]
+}
