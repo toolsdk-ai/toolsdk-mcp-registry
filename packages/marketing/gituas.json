@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Gituas",
+  "packageName": "@toolsdk-remote/gituas",
+  "description": "Hosted social media MCP server: read and reply to comments and messages, and publish posts on Facebook Pages, Instagram, TikTok, YouTube, WhatsApp and Telegram. Free plan included.",
+  "url": "https://github.com/zorino96/gituas-mcp",
+  "readme": "https://gituas.com/en/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://gituas.com/icon.png",
+  "author": "Gituas",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gituas.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
