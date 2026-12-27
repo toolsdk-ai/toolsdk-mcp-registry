@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Humanizer PRO",
+  "packageName": "@toolsdk-remote/humanizer-pro",
+  "description": "Rewrite text you may edit, check how AI-like it reads, and see your word balance. Hosted Streamable HTTP server with OAuth sign-in; rewrites use words from the user's account.",
+  "url": "https://github.com/khadinakbarlabs/humanizer-pro-mcp",
+  "readme": "https://texthumanizer.pro/mcp-docs",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Khadin Akbar",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://texthumanizer.pro/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
