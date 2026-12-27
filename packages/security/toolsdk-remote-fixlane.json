@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Fixlane Security",
+  "packageName": "@toolsdk-remote/fixlane",
+  "description": "Hosted Fixlane Security MCP server: 5 read-only tools (no auth, no API key) checking installed developer software and CVEs against known exploited security incidents and returning reviewed step-by-step fix procedures.",
+  "url": "https://github.com/lightsmite/fixlane-plugin",
+  "readme": "https://github.com/lightsmite/fixlane-plugin#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "lightsmite",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fixlane.poparecon.com/mcp"
+    }
+  ]
+}
