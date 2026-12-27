@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "FieldGrid",
+  "packageName": "@toolsdk-remote/fieldgrid",
+  "description": "Key-free remote MCP server with 18 live read-only public web data tools: Apple App Store & Google Play metadata/reviews/search, Shopify stores & Shopify App Store, Chrome Web Store extensions/reviews, Greenhouse/Lever/Ashby ATS jobs, Y Combinator directory, Hacker News stories & Who is Hiring, and Bluesky search.",
+  "url": "https://fieldgrid-mcp.pages.dev",
+  "readme": "https://github.com/fieldgridapi/fieldgrid-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "FieldGrid",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fg-api.viewcourier.com/mcp"
+    }
+  ]
+}
