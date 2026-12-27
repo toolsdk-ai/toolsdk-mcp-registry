@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "LocaFact Render MCP",
+  "packageName": "@toolsdk-remote/locafact-render",
+  "description": "Hosted deterministic SVG-to-PNG rendering and OpenGraph auditing MCP server on Cloudflare Edge. Lists 14 commercial templates (OpenGraph, certificates, product cards, job cards, changelogs), renders repeatable PNGs without headless browsers, and inspects live URL metadata. Free previews work with no API key or sign-in.",
+  "url": "https://github.com/applecore2002-sketch/locafact-render-mcp",
+  "readme": "https://github.com/applecore2002-sketch/locafact-render-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "applecore2002-sketch",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://locafact.com/mcp"
+    }
+  ]
+}
