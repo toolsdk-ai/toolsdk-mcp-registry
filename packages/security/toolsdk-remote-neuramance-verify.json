@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance Verify",
+  "packageName": "@toolsdk-remote/neuramance-verify",
+  "description": "Unified federal compliance verification oracle covering OFAC SDN & BIS CSL sanctions, HHS OIG LEIE & CMS NPI exclusions, exact-cent SEC Inline-XBRL, FDA openFDA NDC/recalls/510(k), and Federal Register/CFR citations with canonical SHA-256 receipts. Five read-only tools; free tier requires no sign-in or API key.",
+  "url": "https://verify.neuramance.com/",
+  "readme": "https://verify.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://verify.neuramance.com/mcp"
+    }
+  ]
+}
