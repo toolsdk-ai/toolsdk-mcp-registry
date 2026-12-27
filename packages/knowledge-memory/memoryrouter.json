@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "MemoryRouter",
+  "packageName": "@toolsdk-remote/memoryrouter",
+  "description": "One memory for every AI. MemoryRouter keeps a personal vault that ChatGPT, Claude, Codex, Cursor and other MCP clients read and write over OAuth 2.1, so a preference or decision saved in one chat can be recalled in another. Search memories by meaning, save new ones, and consolidate them into higher-level reflections. Free plan, no card required.",
+  "readme": "https://docs.memoryrouter.ai/mcp",
+  "url": "https://memoryrouter.ai",
+  "runtime": "node",
+  "author": "MemoryRouter",
+  "logo": "https://memoryrouter.ai/logo-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.memoryrouter.ai/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["memories:read", "memories:write", "memories:reflect"]
+      }
+    }
+  ]
+}
