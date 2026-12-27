@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "ScratchDB",
+  "packageName": "@toolsdk-remote/scratchdb",
+  "description": "Search and compare developer and AI tools by checked pricing, GitHub stars and npm downloads, and find alternatives and new launches. Free, read-only, no account or API key.",
+  "url": "https://scratchdb.com",
+  "readme": "https://scratchdb.com/mcp/",
+  "runtime": "node",
+  "author": "ScratchDB",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://scratchdb.com/mcp/"
+    }
+  ]
+}
