@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "runtime": "node",
+  "packageName": "@toolsdk-remote/outbound-armor-b2b-domain-kyb-mcp",
+  "name": "OutboundArmor B2B Domain KYB MCP",
+  "description": "Bulk B2B email syntax verification, Mimecast and Proofpoint SEG detection, 100+ DNS SaaS stack fingerprints, DMARC, RDAP domain age, and TLS OV/EV checks over Streamable HTTP.",
+  "url": "https://github.com/Maffiay/outbound-armor-b2b-domain-kyb-mcp",
+  "readme": "https://github.com/Maffiay/outbound-armor-b2b-domain-kyb-mcp#readme",
+  "license": "MIT",
+  "author": "Maffiay",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=recallradar-hq/outbound-armor-domain-kyb-probe",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
