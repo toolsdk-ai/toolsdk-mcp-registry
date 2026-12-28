@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Outpublished",
+  "packageName": "@toolsdk-remote/outpublished",
+  "description": "Compares your website with your competitors' websites: content gaps, new competitor pages, content briefs, page drafts and Google Search Console results. OAuth sign-in and an Outpublished account required, 7 day free trial.",
+  "url": "https://outpublished.com",
+  "readme": "https://outpublished.com/ai-assistants",
+  "runtime": "node",
+  "author": "Outpublished",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://outpublished.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
