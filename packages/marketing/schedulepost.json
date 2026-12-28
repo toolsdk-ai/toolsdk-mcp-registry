@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "SchedulePost",
+  "packageName": "@toolsdk-remote/schedulepost",
+  "description": "Hosted server to schedule, queue and publish short videos and photo posts to your own TikTok, YouTube, Instagram, Facebook and Telegram channels, and read results and analytics.",
+  "url": "https://github.com/aeither/schedulepost-skills",
+  "readme": "https://github.com/aeither/schedulepost-skills#readme",
+  "runtime": "node",
+  "author": "Fulin Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://schedulepost.fulinlabs.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
