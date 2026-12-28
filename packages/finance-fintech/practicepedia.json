@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "PracticePedia",
+  "packageName": "@toolsdk-remote/practicepedia",
+  "description": "Free remote MCP server for US tax, audit and accounting research. Returns primary-source passages and citations from published US sources. No account or API key required.",
+  "url": "https://github.com/nagax-k/practicepedia",
+  "readme": "https://github.com/nagax-k/practicepedia#readme",
+  "runtime": "node",
+  "license": "AGPL-3.0-only",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://practicepedia.ai/mcp"
+    }
+  ]
+}
