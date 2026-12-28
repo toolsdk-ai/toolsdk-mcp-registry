@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Northfield Software Compliance & FinOps MCP",
+  "packageName": "@toolsdk-remote/northfield-compliance",
+  "description": "Zero-auth Streamable HTTP MCP server (https://northfieldsoftware.co.uk/mcp) and companion stdio bridge (npx github:maanisingh/northfield-compliance-skills) with 22 read-only tools for UK/EU packaging EPR & PPWR Article 24, PCI DSS v4.0.1 Req. 6.4.3/11.6.1 CSP checks, DORA/NIS2/EU CRA deadlines, EU AI Act conformity, Stripe/Shopify/Wix/Atlassian compliance, and a 100,015-domain UK/EU storefront benchmark.",
+  "url": "https://github.com/maanisingh/northfield-compliance-skills",
+  "readme": "https://github.com/maanisingh/northfield-compliance-skills#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Northfield Software LTD",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://northfieldsoftware.co.uk/mcp"
+    }
+  ]
+}
