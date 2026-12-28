@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "AskMySocials",
+  "packageName": "@toolsdk-remote/askmysocials",
+  "description": "Connects Claude, ChatGPT and other AI apps to your LinkedIn, X, Reddit, Threads and Substack accounts. Your AI can search, post, comment, reply, send messages and read analytics for you. Hosted service; an AskMySocials account is needed.",
+  "url": "https://www.askmysocials.com/?utm_source=toolsdk&utm_medium=directory",
+  "logo": "https://www.askmysocials.com/icon.svg",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.askmysocials.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
