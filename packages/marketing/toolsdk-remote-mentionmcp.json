@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "MentionMCP",
+  "packageName": "@toolsdk-remote/mentionmcp",
+  "description": "Remote MCP server for social listening and lead radar: AI agents monitor public brand mentions, competitor complaints, app and B2B reviews, and AI search visibility across public sources such as Hacker News, GitHub, Bluesky, YouTube, Dev.to, app stores, G2, Capterra, Trustpilot and RSS.",
+  "url": "https://mentionmcp.com",
+  "readme": "https://mentionmcp.com/llms.txt",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mentionmcp.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
