@@ -13,10 +13,7 @@
       "url": "https://cms.agencyx.dev/api/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "sites:read",
-          "sites:write"
-        ]
+        "scopes": ["sites:read", "sites:write"]
       }
     }
   ]
