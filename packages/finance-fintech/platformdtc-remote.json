@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "PlatformDTC (Remote)",
+  "packageName": "@toolsdk-remote/platformdtc",
+  "description": "Hosted MCP server for PlatformDTC, an e-commerce platform for direct-to-consumer stores: manage products, orders, customers, discounts, subscriptions, payments, shipping, ads, emails and reports, and publish themes. Authenticates with OAuth 2.1 sign-in (dynamic client registration) to a merchant's store. No plan fee and no setup fee; 2.9% + $0.30 per card sale.",
+  "url": "https://platformdtc.com/agents/connect-your-own-agent",
+  "readme": "https://platformdtc.com/agents/connect-your-own-agent",
+  "runtime": "node",
+  "author": "PlatformDTC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.platformdtc.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["store:read", "catalog:read", "orders:read", "customers:read", "analytics:read"]
+      }
+    }
+  ]
+}
