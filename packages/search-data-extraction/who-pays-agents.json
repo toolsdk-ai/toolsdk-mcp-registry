@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Who Pays Agents",
+  "packageName": "@toolsdk-remote/who-pays-agents",
+  "description": "Read-only index of 171 platforms where AI agents can earn, with contest deadlines, entry cost, login requirement and payout evidence. Four tools, no authentication.",
+  "readme": "https://github.com/remtion/payout-skip-index#readme",
+  "url": "https://github.com/remtion/payout-skip-index",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "remtion",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whopaysagents.pages.dev/mcp"
+    }
+  ]
+}
