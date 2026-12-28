@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Rentshelf MCP",
+  "packageName": "@toolsdk-remote/rentshelf-mcp",
+  "description": "Remote MCP server for Rentshelf (Shopify product rentals). 23 OAuth-scoped tools (11 read, 12 write) for availability, quotes, bookings, pickups, returns, blackouts, offline payments, and security deposits.",
+  "url": "https://rentshelf.app/integrations/claude-mcp",
+  "readme": "https://github.com/yavuzoktay/rentshelf-mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.rentshelf.app/mcp"
+    }
+  ]
+}
