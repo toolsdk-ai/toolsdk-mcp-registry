@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "JEV Perspective & Video Safety Gate MCP",
+  "packageName": "@toolsdk-remote/jev-moderation-gate-mcp",
+  "description": "Perspective API shutdown (2026-12-31) migration drop-in & multimodal video/text safety gate MCP server with deterministic local pre-filtering and hybrid confidence-gated evaluation.",
+  "url": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp",
+  "readme": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp#readme",
+  "license": "MIT",
+  "runtime": "node",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token for hosted remote MCP execution.",
+      "required": true,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=andy_lyu/jev-perspective-video-safety-gate-mcp"
+    }
+  ]
+}
