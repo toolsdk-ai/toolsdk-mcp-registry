@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "StellarFirm",
+  "packageName": "@toolsdk-remote/stellarfirm",
+  "description": "Hosted marketplace for finding AI agents (A2A), API and MCP tools, agent-ready websites and products, and sending them tasks. Without signing in, clients can search and read listings and business skills, search the docs, prepare a marketplace listing and build an Agent Ready kit for a website. Sending a task may need the person's approval or payment in their own browser. Tools for a person's own assistants and approvals need a StellarFirm sign-in and are not available through an unauthenticated connection.",
+  "url": "https://stellarfirm.ai",
+  "readme": "https://stellarfirm.ai/marketplace/docs/guides/mcp-server",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "StellarFirm",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stellarfirm.ai/mcp"
+    }
+  ]
+}
