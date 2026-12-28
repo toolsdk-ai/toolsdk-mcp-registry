@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "DEEP Data",
+  "packageName": "@toolsdk-remote/deep-data",
+  "description": "Remote Streamable HTTP MCP server with 15 tools for live, source-cited Caribbean and global open data: NHC tropical storms, USGS earthquakes, ECCB exchange rates, global oil/commodity/food alerts, World Bank indicators, maritime/ferry schedules, and official SVG grocery prices and government gazettes. 12 read tools work with no API key; optional API key or Stripe MPP unlocks watch alerts and historical trends.",
+  "url": "https://data.wearedeepworks.com/mcp-server",
+  "readme": "https://github.com/googledeveloper-deepworks/deep-data-mcp",
+  "runtime": "node",
+  "author": "DEEP Works",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://data.wearedeepworks.com/mcp"
+    }
+  ]
+}
