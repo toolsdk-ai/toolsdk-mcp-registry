@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Crewforce",
+  "packageName": "@toolsdk-remote/crewforce",
+  "description": "Manage team leave, check who is off, track holiday allowances, review burnout risk, and approve time-off requests in Crewforce.",
+  "url": "https://crewforce.app/features/mcp",
+  "readme": "https://crewforce.app/docs/mcp.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Crewforce",
+  "logo": "https://crewforce.app/web-app-manifest-192x192.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.crewforce.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["crewforce:read", "crewforce:write"]
+      }
+    }
+  ]
+}
