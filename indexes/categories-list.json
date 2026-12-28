@@ -704,7 +704,9 @@
       "bf16-mcp-server",
       "github:antofallea/nexus-ai",
       "sealedin-mcp",
-      "x-apikey-mcp"
+      "x-apikey-mcp",
+      "@toolsdk-remote/nucmesh-gateway",
+      "@toolsdk-remote/zambo"
     ]
   },
   "art-and-culture": {
@@ -945,7 +947,9 @@
       "@toolsdk-remote/voicefinder-mcp",
       "bazi-brief-mcp",
       "fatedial-bazi-mcp",
-      "ghcr.io/athrunchen/ainestra-multimodal-mcp"
+      "ghcr.io/athrunchen/ainestra-multimodal-mcp",
+      "@toolsdk-remote/haryai",
+      "@toolsdk-remote/openbroll"
     ]
   },
   "browser-automation": {
@@ -1330,7 +1334,9 @@
       "@toolsdk-remote/tiiny-host",
       "cloudbillchart-mcp",
       "eu-data-act-portability-mcp",
-      "wrangler-local-mcp"
+      "wrangler-local-mcp",
+      "compute-on-demand",
+      "motsell-vps-catalog-mcp"
     ]
   },
   "code-execution": {
@@ -1934,7 +1940,12 @@
       "@toolsdk-remote/spur",
       "@toolsdk-remote/switchboard-chat",
       "@toolsdk-remote/usps-proof-mcp",
-      "mailpeel-mcp"
+      "mailpeel-mcp",
+      "@toolsdk-remote/consc-app",
+      "@toolsdk-remote/doffice",
+      "@toolsdk-remote/donezo-inbox",
+      "@toolsdk-remote/gramcrew",
+      "@toolsdk-remote/mailmanapi"
     ]
   },
   "customer-data-platforms": {
@@ -1979,7 +1990,8 @@
       "@toolsdk-remote/domain-contact-tech-enricher",
       "@toolsdk-remote/neurlead-crm-mcp",
       "@toolsdk-remote/supacrm",
-      "@toolsdk-remote/lotscrm"
+      "@toolsdk-remote/lotscrm",
+      "@toolsdk-remote/raisekit-find-investors"
     ]
   },
   "databases": {
@@ -2215,7 +2227,8 @@
       "@bytebase/bytebase-mcp",
       "@toolsdk-remote/myjoyu",
       "akko-mcp-trino",
-      "github:xiaomo945/supabase-postgres-rls-linter-mcp"
+      "github:xiaomo945/supabase-postgres-rls-linter-mcp",
+      "ghcr.io/kaizen-ai-systems/mcp-server"
     ]
   },
   "data-platforms": {
@@ -2336,7 +2349,11 @@
       "@toolsdk-remote/gugudata-ai-mcp",
       "@toolsdk-remote/gugudata-io-mcp",
       "@toolsdk-remote/trtcompare",
-      "bestpricechart-mcp"
+      "bestpricechart-mcp",
+      "@toolsdk-remote/fieldgrid",
+      "@toolsdk-remote/neuramance-buildoutpulse",
+      "@toolsdk-remote/neuramance-erate",
+      "@toolsdk-remote/vimplement-mcp-toolkit"
     ]
   },
   "developer-tools": {
@@ -2864,7 +2881,13 @@
       "portkey-admin-mcp",
       "takhrij",
       "uistax",
-      "x402-earnings-api"
+      "x402-earnings-api",
+      "@toolsdk-remote/faba-mcp",
+      "@toolsdk-remote/ipvolt-proxy-toolkit",
+      "@toolsdk-remote/locafact-render",
+      "@toolsdk-remote/neuramance-accesstag",
+      "@toolsdk-remote/scratchdb",
+      "@toolsdk-remote/snapp"
     ]
   },
   "data-science-tools": {
@@ -3177,7 +3200,8 @@
       "@toolsdk-remote/nubbo",
       "@toolsdk-remote/htf-linkedin-profile-evidence-review",
       "@toolsdk-remote/htf-sheet-keyed-reconciliation",
-      "@toolsdk-remote/htf-sheet-transfer-review"
+      "@toolsdk-remote/htf-sheet-transfer-review",
+      "@toolsdk-remote/uglo"
     ]
   },
   "finance-fintech": {
@@ -3732,7 +3756,20 @@
       "securepayapi",
       "siftingio-mcp",
       "swaproute-mcp",
-      "viper402-mcp"
+      "viper402-mcp",
+      "@toolsdk-remote/finops-studio",
+      "@toolsdk-remote/neuramance-edgetape",
+      "@toolsdk-remote/neuramance-filingpulse",
+      "@toolsdk-remote/neuramance-insidertape",
+      "@toolsdk-remote/neuramance-taxpacket",
+      "@toolsdk-remote/opengrid",
+      "@toolsdk-remote/platformdtc",
+      "@toolsdk-remote/polymarket-kalshi-arbitrage-mcp",
+      "@toolsdk-remote/practicepedia",
+      "@toolsdk-remote/trifecta-signals",
+      "@toolsdk-remote/vatnumberapi",
+      "@toolsdk-remote/ygift",
+      "klinepic-mcp-server"
     ]
   },
   "gaming": {
@@ -4114,7 +4151,9 @@
       "github:antofallea/relational-identity-structure",
       "memhole",
       "neocore-memory",
-      "the-eye-citation-mcp"
+      "the-eye-citation-mcp",
+      "@toolsdk-remote/graf-mcp",
+      "@toolsdk-remote/memoryrouter"
     ]
   },
   "location-services": {
@@ -4638,7 +4677,22 @@
       "makersmcp",
       "posttab-mcp",
       "seedtopic-mcp",
-      "supaseo-mcp"
+      "supaseo-mcp",
+      "@toolsdk-remote/agentseo-guard",
+      "@toolsdk-remote/askmysocials",
+      "@toolsdk-remote/castwren-postpilot-cloud",
+      "@toolsdk-remote/gituas",
+      "@toolsdk-remote/gsc-wizard",
+      "@toolsdk-remote/mentionmcp",
+      "@toolsdk-remote/morse-feed",
+      "@toolsdk-remote/outbound-armor-b2b-domain-kyb-mcp",
+      "@toolsdk-remote/outpublished",
+      "@toolsdk-remote/pulseagent-ax",
+      "@toolsdk-remote/pulseagent-workspace",
+      "@toolsdk-remote/schedulepost",
+      "@toolsdk-remote/stepthrough-saas-directory",
+      "@toolsdk-remote/videofy",
+      "threadfox-lite"
     ]
   },
   "monitoring": {
@@ -4745,7 +4799,9 @@
       "@toolsdk-remote/traceroot",
       "@toolsdk-remote/upwatchly",
       "ghcr.io/athrunchen/prompt-cache-radar",
-      "github:xiaomo945/saas-pricing-ai-credit-monitor-mcp"
+      "github:xiaomo945/saas-pricing-ai-credit-monitor-mcp",
+      "@toolsdk-remote/12happy-check",
+      "@toolsdk-remote/amonit"
     ]
   },
   "search-data-extraction": {
@@ -5670,7 +5726,17 @@
       "pangolinfo-amazon-data-mcp",
       "pangolinfo-amazon-reviews-mcp",
       "pangolinfo-review-mining-mcp",
-      "verifieddose-mcp"
+      "verifieddose-mcp",
+      "@toolsdk-remote/biomee-b2b-data",
+      "@toolsdk-remote/jobrona",
+      "@toolsdk-remote/neuramance-directats",
+      "@toolsdk-remote/onefeedapi-mcp",
+      "@toolsdk-remote/seltz-mcp",
+      "@toolsdk-remote/skip-the-rest",
+      "@toolsdk-remote/transcriptfeed",
+      "@toolsdk-remote/upvotepulse",
+      "@toolsdk-remote/who-pays-agents",
+      "@toolsdk-remote/zapit"
     ]
   },
   "security": {
@@ -5909,7 +5975,11 @@
       "scriptvouch-mcp",
       "signetroom-mcp",
       "sophon-mcp",
-      "verisbom-mcp"
+      "verisbom-mcp",
+      "@toolsdk-remote/ext-radar",
+      "@toolsdk-remote/fixlane",
+      "@toolsdk-remote/neuramance-verify",
+      "@toolsdk-remote/northfield-compliance"
     ]
   },
   "sports": {
@@ -6078,7 +6148,8 @@
       "@babelize/mcp",
       "@toolsdk-remote/anylocale",
       "@toolsdk-remote/korean-romanize",
-      "@toolsdk-remote/videotranslator-mcp"
+      "@toolsdk-remote/videotranslator-mcp",
+      "@toolsdk-remote/morsekit"
     ]
   },
   "travel-transportation": {
@@ -7296,7 +7367,16 @@
       "@toolsdk-remote/weddingqr",
       "@toolsdk-remote/yambroz-free-tools",
       "ghcr.io/ltt2003m-hash/thermal-engineering-mcp",
-      "github:xiaomo945/eu-ppwr-box-empty-space-mcp"
+      "github:xiaomo945/eu-ppwr-box-empty-space-mcp",
+      "@crossly/mcp",
+      "@toolsdk-remote/aivoicedb",
+      "@toolsdk-remote/edi-supply-chain-bridge-mcp",
+      "@toolsdk-remote/humanizer-pro",
+      "@toolsdk-remote/jobblynt",
+      "@toolsdk-remote/label-docuforge-mcp",
+      "@toolsdk-remote/oyen-homes",
+      "@toolsdk-remote/topvacaturebank",
+      "@toolsdk-remote/us-cpsc-fda-recall-mcp"
     ]
   }
 }

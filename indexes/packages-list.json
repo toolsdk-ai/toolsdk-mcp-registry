@@ -66504,5 +66504,325 @@
   "x402-earnings-api": {
     "path": "developer-tools/x402-earnings-api.json",
     "category": "developer-tools"
+  },
+  "@crossly/mcp": {
+    "path": "other-tools-and-integrations/crossly-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/12happy-check": {
+    "path": "monitoring/12happy-check.json",
+    "category": "monitoring"
+  },
+  "@toolsdk-remote/agentseo-guard": {
+    "path": "marketing/toolsdk-remote-agentseo-guard.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/aivoicedb": {
+    "path": "other-tools-and-integrations/toolsdk-remote-aivoicedb.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/amonit": {
+    "path": "monitoring/amonit-mcp.json",
+    "category": "monitoring"
+  },
+  "@toolsdk-remote/askmysocials": {
+    "path": "marketing/askmysocials.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/biomee-b2b-data": {
+    "path": "search-data-extraction/toolsdk-remote-biomee-b2b-data.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/castwren-postpilot-cloud": {
+    "path": "marketing/castwren-postpilot-cloud.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/consc-app": {
+    "path": "communication/toolsdk-remote-consc-app.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/doffice": {
+    "path": "communication/doffice.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/donezo-inbox": {
+    "path": "communication/donezo-inbox.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/edi-supply-chain-bridge-mcp": {
+    "path": "other-tools-and-integrations/edi-supply-chain-bridge-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/ext-radar": {
+    "path": "security/ext-radar.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/faba-mcp": {
+    "path": "developer-tools/toolsdk-remote-faba.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/fieldgrid": {
+    "path": "data-platforms/fieldgrid.json",
+    "category": "data-platforms"
+  },
+  "@toolsdk-remote/finops-studio": {
+    "path": "finance-fintech/finops-studio.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/fixlane": {
+    "path": "security/toolsdk-remote-fixlane.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/gituas": {
+    "path": "marketing/gituas.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/graf-mcp": {
+    "path": "knowledge-memory/graf-mcp.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/gramcrew": {
+    "path": "communication/gramcrew.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/gsc-wizard": {
+    "path": "marketing/gsc-wizard.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/haryai": {
+    "path": "art-and-culture/haryai.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/humanizer-pro": {
+    "path": "other-tools-and-integrations/humanizer-pro.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/ipvolt-proxy-toolkit": {
+    "path": "developer-tools/ipvolt-proxy-toolkit.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/jobblynt": {
+    "path": "other-tools-and-integrations/jobblynt.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/jobrona": {
+    "path": "search-data-extraction/toolsdk-remote-jobrona.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/label-docuforge-mcp": {
+    "path": "other-tools-and-integrations/label-docuforge-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/locafact-render": {
+    "path": "developer-tools/toolsdk-remote-locafact-render.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/mailmanapi": {
+    "path": "communication/mailmanapi.json",
+    "category": "communication"
+  },
+  "@toolsdk-remote/memoryrouter": {
+    "path": "knowledge-memory/memoryrouter.json",
+    "category": "knowledge-memory"
+  },
+  "@toolsdk-remote/mentionmcp": {
+    "path": "marketing/toolsdk-remote-mentionmcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/morse-feed": {
+    "path": "marketing/toolsdk-remote-morse-feed.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/morsekit": {
+    "path": "translation-services/morsekit.json",
+    "category": "translation-services"
+  },
+  "@toolsdk-remote/neuramance-accesstag": {
+    "path": "developer-tools/toolsdk-remote-neuramance-accesstag.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/neuramance-buildoutpulse": {
+    "path": "data-platforms/toolsdk-remote-neuramance-buildoutpulse.json",
+    "category": "data-platforms"
+  },
+  "@toolsdk-remote/neuramance-directats": {
+    "path": "search-data-extraction/toolsdk-remote-neuramance-directats.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/neuramance-edgetape": {
+    "path": "finance-fintech/toolsdk-remote-neuramance-edgetape.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/neuramance-erate": {
+    "path": "data-platforms/toolsdk-remote-neuramance-erate.json",
+    "category": "data-platforms"
+  },
+  "@toolsdk-remote/neuramance-filingpulse": {
+    "path": "finance-fintech/neuramance-filingpulse.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/neuramance-insidertape": {
+    "path": "finance-fintech/toolsdk-remote-neuramance-insidertape.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/neuramance-taxpacket": {
+    "path": "finance-fintech/toolsdk-remote-neuramance-taxpacket.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/neuramance-verify": {
+    "path": "security/toolsdk-remote-neuramance-verify.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/northfield-compliance": {
+    "path": "security/northfield-compliance.json",
+    "category": "security"
+  },
+  "@toolsdk-remote/nucmesh-gateway": {
+    "path": "aggregators/nucmesh-gateway.json",
+    "category": "aggregators"
+  },
+  "@toolsdk-remote/onefeedapi-mcp": {
+    "path": "search-data-extraction/onefeedapi-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/openbroll": {
+    "path": "art-and-culture/openbroll.json",
+    "category": "art-and-culture"
+  },
+  "@toolsdk-remote/opengrid": {
+    "path": "finance-fintech/toolsdk-remote-opengrid.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/outbound-armor-b2b-domain-kyb-mcp": {
+    "path": "marketing/outbound-armor-b2b-domain-kyb-mcp.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/outpublished": {
+    "path": "marketing/outpublished.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/oyen-homes": {
+    "path": "other-tools-and-integrations/oyen-homes.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/platformdtc": {
+    "path": "finance-fintech/platformdtc-remote.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/polymarket-kalshi-arbitrage-mcp": {
+    "path": "finance-fintech/polymarket-kalshi-arbitrage-mcp.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/practicepedia": {
+    "path": "finance-fintech/practicepedia.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/pulseagent-ax": {
+    "path": "marketing/pulseagent-ax.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/pulseagent-workspace": {
+    "path": "marketing/pulseagent-workspace.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/raisekit-find-investors": {
+    "path": "customer-data-platforms/raisekit-find-investors.json",
+    "category": "customer-data-platforms"
+  },
+  "@toolsdk-remote/schedulepost": {
+    "path": "marketing/schedulepost.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/scratchdb": {
+    "path": "developer-tools/scratchdb.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/seltz-mcp": {
+    "path": "search-data-extraction/seltz-mcp.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/skip-the-rest": {
+    "path": "search-data-extraction/skip-the-rest.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/snapp": {
+    "path": "developer-tools/toolsdk-remote-snapp.json",
+    "category": "developer-tools"
+  },
+  "@toolsdk-remote/stepthrough-saas-directory": {
+    "path": "marketing/stepthrough-saas-directory.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/topvacaturebank": {
+    "path": "other-tools-and-integrations/topvacaturebank.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/transcriptfeed": {
+    "path": "search-data-extraction/transcriptfeed.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/trifecta-signals": {
+    "path": "finance-fintech/trifecta-signals.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/uglo": {
+    "path": "file-systems/uglo.json",
+    "category": "file-systems"
+  },
+  "@toolsdk-remote/upvotepulse": {
+    "path": "search-data-extraction/upvotepulse.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/us-cpsc-fda-recall-mcp": {
+    "path": "other-tools-and-integrations/us-cpsc-fda-recall-mcp.json",
+    "category": "other-tools-and-integrations"
+  },
+  "@toolsdk-remote/vatnumberapi": {
+    "path": "finance-fintech/toolsdk-remote-vatnumberapi.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/videofy": {
+    "path": "marketing/videofy.json",
+    "category": "marketing"
+  },
+  "@toolsdk-remote/vimplement-mcp-toolkit": {
+    "path": "data-platforms/vimplement-mcp-toolkit.json",
+    "category": "data-platforms"
+  },
+  "@toolsdk-remote/who-pays-agents": {
+    "path": "search-data-extraction/who-pays-agents.json",
+    "category": "search-data-extraction"
+  },
+  "@toolsdk-remote/ygift": {
+    "path": "finance-fintech/toolsdk-remote-ygift.json",
+    "category": "finance-fintech"
+  },
+  "@toolsdk-remote/zambo": {
+    "path": "aggregators/zambo.json",
+    "category": "aggregators"
+  },
+  "@toolsdk-remote/zapit": {
+    "path": "search-data-extraction/zapit.json",
+    "category": "search-data-extraction"
+  },
+  "compute-on-demand": {
+    "path": "cloud-platforms/compute-on-demand.json",
+    "category": "cloud-platforms"
+  },
+  "ghcr.io/kaizen-ai-systems/mcp-server": {
+    "path": "databases/kaizen-mcp-server.json",
+    "category": "databases"
+  },
+  "klinepic-mcp-server": {
+    "path": "finance-fintech/klinepic-mcp-server.json",
+    "category": "finance-fintech"
+  },
+  "motsell-vps-catalog-mcp": {
+    "path": "cloud-platforms/motsell-vps-catalog-mcp.json",
+    "category": "cloud-platforms"
+  },
+  "threadfox-lite": {
+    "path": "marketing/threadfox-lite.json",
+    "category": "marketing"
   }
 }
