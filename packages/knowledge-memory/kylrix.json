@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Kylrix",
+  "packageName": "@toolsdk-remote/kylrix",
+  "description": "Local-first workspace memory, goals, ideas, forms, chats, and encrypted vault for AI agents over MCP. Hosted OAuth or self-hosted.",
+  "readme": "https://github.com/Kylrix/kylrix#readme",
+  "url": "https://github.com/Kylrix/kylrix",
+  "runtime": "node",
+  "license": "AGPL-3.0-only",
+  "author": "Kylrix",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kylrix.tech/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
