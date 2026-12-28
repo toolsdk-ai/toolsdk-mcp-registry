@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "YGift (GiftChecker)",
+  "packageName": "@toolsdk-remote/ygift",
+  "description": "Hosted YGift (GiftChecker) MCP server: 16 read-only tools (no auth, no API key) for Telegram collectible gift price estimates in Stars, TON, and USD, rarity, floor price history, market movers, recent sales, and cheapest live listings.",
+  "url": "https://github.com/lightsmite/giftchecker-mcp",
+  "readme": "https://github.com/lightsmite/giftchecker-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "lightsmite",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ygift.app/mcp"
+    }
+  ]
+}

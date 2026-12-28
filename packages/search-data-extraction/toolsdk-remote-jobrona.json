@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Jobrona",
+  "packageName": "@toolsdk-remote/jobrona",
+  "description": "Hosted Jobrona MCP server: search 8M+ live direct-ATS jobs, match pasted resumes, and check salary benchmarks with 5 public read-only tools (no sign-in), plus 39 OAuth 2.1 tools to manage matches, applications, and employer replies.",
+  "url": "https://github.com/lightsmite/jobrona-mcp",
+  "readme": "https://github.com/lightsmite/jobrona-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "lightsmite",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.jobrona.com/mcp"
+    }
+  ]
+}
