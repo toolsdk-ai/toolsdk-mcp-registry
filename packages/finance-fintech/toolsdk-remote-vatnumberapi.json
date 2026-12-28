@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "VAT Number API",
+  "packageName": "@toolsdk-remote/vatnumberapi",
+  "description": "Hosted VAT number validation MCP server: live EU VIES registry status for the 27 member states plus Northern Ireland, with the registered company name and address when the member state returns them, and format and checksum checks for FR, GB, XI, NO, CH and AU. One read only tool, check_vat. No key for the free daily quota, optional Bearer key for the paid plan.",
+  "url": "https://github.com/ricco020/vatnumberapi-mcp",
+  "readme": "https://github.com/ricco020/vatnumberapi-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ricco020",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vatnumberapi.com/mcp"
+    }
+  ]
+}
