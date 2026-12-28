@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "PostRoute",
+  "packageName": "@toolsdk-remote/postroute",
+  "description": "Prepare, review and schedule posts for X, LinkedIn personal profiles and Bluesky using OAuth 2.1. Check drafts before publishing and retrieve delivery receipts. Approval requires a separate opt-in scope.",
+  "readme": "https://postroute.app/docs",
+  "runtime": "node",
+  "author": "PostRoute",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.postroute.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "accounts:read",
+          "actions:read",
+          "actions:write",
+          "receipts:read",
+          "costs:read"
+        ]
+      }
+    }
+  ]
+}
