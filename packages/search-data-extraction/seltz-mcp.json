@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Seltz",
+  "packageName": "@toolsdk-remote/seltz-mcp",
+  "description": "Fast, accurate web search and page fetching for AI agents. Search returns real-time results with source URLs and snippets, and fetch returns up to 5 pages per call as Markdown. Hosted by Seltz, sign in with OAuth.",
+  "url": "https://github.com/seltz-ai/seltz-mcp",
+  "readme": "https://docs.seltz.ai/mcp-server",
+  "runtime": "node",
+  "author": "Seltz",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.seltz.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
