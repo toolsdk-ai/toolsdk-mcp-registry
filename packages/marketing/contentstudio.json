@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "ContentStudio",
+  "packageName": "@toolsdk-remote/contentstudio-mcp",
+  "description": "Schedule and publish social media posts, with approvals, inbox, analytics, and AI images and videos.",
+  "url": "https://contentstudio.io",
+  "readme": "https://docs.contentstudio.io",
+  "runtime": "node",
+  "author": "ContentStudio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.contentstudio.io/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
