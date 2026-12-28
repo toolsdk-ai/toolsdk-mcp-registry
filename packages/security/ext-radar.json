@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "EXT-Radar",
+  "packageName": "@toolsdk-remote/ext-radar",
+  "description": "Chrome Extension Manifest V3 (MV3) binary CRX3 manifest.json security auditor, 0-100 deterministic risk scorer, broad host access (<all_urls>) & high-risk permission detector, 311.6M-install Top-30 census, and multi-extension enterprise CI policy gate generator. All 3 read-only tools work without authentication (30 calls/hour per IP). Official MCP Registry: io.github.R7lab/ext-radar. Open-source MIT CLI, local Docker stdio MCP server (ghcr.io/r7lab/ext-radar:1.0.0), and GitHub Action.",
+  "url": "https://github.com/R7lab/ext-radar",
+  "readme": "https://github.com/R7lab/ext-radar#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "R7Lab",
+  "logo": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/ext/api/mcp"
+    }
+  ]
+}
