@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "GRAF",
+  "packageName": "@toolsdk-remote/graf-mcp",
+  "description": "Official read-only remote MCP server for GRAF meeting summaries, action items, speaker-attributed transcripts, and cross-meeting search.",
+  "url": "https://github.com/yshishenya/graf-mcp-plugin",
+  "readme": "https://rec.2brain.pro/help/mcp",
+  "logo": "https://rec.2brain.pro/media/directory/graf-app-icon-dark-512.png",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rec.2brain.pro/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
