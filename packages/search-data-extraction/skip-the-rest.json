@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Skip The Rest",
+  "packageName": "@toolsdk-remote/skip-the-rest",
+  "description": "Finds online software for small teams by need, number of people and budget. Works out what a tool costs for that team, compares tools side by side and lists what changed. Each price and fact comes with the maker's own page. Hosted, no key needed.",
+  "url": "https://skiptherest.com/api",
+  "readme": "https://skiptherest.com/api",
+  "author": "Skip The Rest",
+  "logo": "https://skiptherest.com/static/look/icon-512.png",
+  "runtime": "node",
+  "license": "unknown",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://skiptherest.com/mcp"
+    }
+  ]
+}
