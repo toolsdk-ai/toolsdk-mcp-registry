@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "AIVoiceDB",
+  "packageName": "@toolsdk-remote/aivoicedb",
+  "description": "Hosted, read-only MCP server that looks up ElevenLabs voice IDs, scans pasted code or workflows for expiring ones, finds replacements for the Default voices that expire on December 31, 2026, and compares 16 Voice Library voices by measured speaking rate. Seven tools. No API key or sign-in, and it does not generate speech. Independent, not affiliated with ElevenLabs. AIVoiceDB creates and promotes some listed voices and may earn rewards when people use them.",
+  "url": "https://aivoicedb.com/mcp",
+  "readme": "https://aivoicedb.com/mcp",
+  "runtime": "node",
+  "author": "aivoicedb",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aivoicedb.com/mcp"
+    }
+  ]
+}
