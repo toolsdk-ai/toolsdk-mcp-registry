@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Morse Feed",
+  "packageName": "@toolsdk-remote/morse-feed",
+  "description": "Remote MCP server that lets AI agents draft, cross-post and schedule posts to 10 social networks plus X, and read and reply to comments through a Social Inbox. Bots are draft-only by default; scheduling and replies require the owner's explicit permission.",
+  "url": "https://morsefeed.com/mcp-social-media-posting",
+  "readme": "https://github.com/smocke20-lab/morse-feed-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://morsefeed.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
