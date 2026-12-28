@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "FinOps Studio — 12 Banking, Payroll & E-Invoice MCP Tools",
+  "packageName": "@toolsdk-remote/finops-studio",
+  "description": "Deterministic banking, payroll, treasury & EU e-invoicing MCP server (12 tools: US 94-char NACHA ACH, Positive Pay, Corporate BAI2 parser, 2026 SEPA XML pain.001/008/002, EU Peppol/XRechnung/Factur-X e-invoices, German DATEV EXTF, Australian ABA, UK BACS 18, Canadian CPA-005, Spanish Norma 43 & Fedwire pacs.008) with exact IBAN MOD-97 and ABA MOD-10 validation. Free 2-row zero-auth validation/preview on hosted Streamable HTTP endpoint; Glama Grade A.",
+  "url": "https://github.com/Geornaden/finops-studio",
+  "readme": "https://github.com/Geornaden/finops-studio#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Geornaden",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finops-rapidapi-edge.ria-rader.workers.dev/public-mcp"
+    }
+  ]
+}
