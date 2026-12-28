@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Analogues Market Research",
+  "packageName": "@toolsdk-remote/analogues-market-research",
+  "description": "Read-only end-of-day US market research MCP server from Analogues (Crentsil Khan Enterprises Ltd, UK 17568794). Provides 4 unauthenticated tools: latest US market regime and all 11 sector regimes, modelled dealer gamma flip/walls/pin/max pain for SPX/SPY/QQQ/IWM, end-of-day stock snapshots, and ticker search across 168 US stocks and ETFs. Official MCP Registry ID: com.analogues/market-research. Hosted Streamable HTTP endpoint; free public tier with no account or API key required. Analogues is a research and education tool and does not provide investment advice.",
+  "url": "https://analogues.com/ai-connector/",
+  "readme": "https://analogues.com/ai-connector/",
+  "runtime": "python",
+  "license": "Proprietary",
+  "author": "Analogues (Crentsil Khan Enterprises Ltd)",
+  "logo": "https://analogues.com/apple-touch-icon.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://analogues.com/app/api/mcp/public"
+    }
+  ]
+}
