@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Uglo",
+  "packageName": "@toolsdk-remote/uglo",
+  "description": "One remote MCP server for 20 cloud storage services: search, read, upload, move and copy files across OneDrive, Google Drive, SharePoint, Dropbox, Box, Google Cloud Storage, Azure Blob, Baidu Netdisk, Aliyun Drive, Quark, S3-compatible storage and WebDAV. Supports cross-drive search and copy, sharing links, quotas and agent governance with scoped policies, approvals and audit logs.",
+  "url": "https://uglohub.com/en/",
+  "readme": "https://uglohub.com/docs/quickstart",
+  "runtime": "node",
+  "logo": "https://uglohub.com/uglo-app-icon.png",
+  "author": "Uglo",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.uglohub.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp", "mcp:read", "mcp:write", "offline_access"]
+      }
+    }
+  ]
+}
