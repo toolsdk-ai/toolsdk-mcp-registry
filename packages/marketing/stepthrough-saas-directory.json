@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Stepthrough SaaS Directory",
+  "packageName": "@toolsdk-remote/stepthrough-saas-directory",
+  "description": "Submit business software (SaaS) for a free, hand-reviewed listing in the Stepthrough SaaS directory, check whether a product is listed and get the category names. No auth.",
+  "url": "https://github.com/rbreen983/stepthrough-saas-mcp",
+  "readme": "https://github.com/rbreen983/stepthrough-saas-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Stepthrough",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/saas-mcp"
+    }
+  ]
+}
