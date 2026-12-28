@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "LaunchYay",
+  "packageName": "@toolsdk-remote/launchyay",
+  "description": "Hosted MCP server of LaunchYay, a launch platform where founders launch together every Tuesday. An assistant starts a launch from the product's website, fills in the page with its owner, hands it in, checks the badge and reads how the launch is doing. It asks before it changes or hands in anything. Sign in with your own LaunchYay account (OAuth 2.1).",
+  "url": "https://github.com/LaunchYay/launchyay-mcp",
+  "readme": "https://launchyay.com/assistants",
+  "author": "LaunchYay",
+  "logo": "https://raw.githubusercontent.com/LaunchYay/launchyay-mcp/main/icon.png",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://launchyay.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "launches"
+        ]
+      }
+    }
+  ]
+}
