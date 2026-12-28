@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance InsiderTape",
+  "packageName": "@toolsdk-remote/neuramance-insidertape",
+  "description": "Live SEC EDGAR Form 4 insider cluster buys, 13D/13G activist stakes, and Form 144 sales with transaction-level citations. Two read-only tools. Hosted Streamable HTTP endpoint; free preview requires no sign-in or API key, optional Pro Bearer tier.",
+  "url": "https://insidertape.neuramance.com/",
+  "readme": "https://insidertape.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://insidertape.neuramance.com/mcp"
+    }
+  ]
+}

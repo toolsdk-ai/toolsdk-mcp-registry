@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance DirectATS",
+  "packageName": "@toolsdk-remote/neuramance-directats",
+  "description": "Direct-hire public ATS job feed indexed directly from verified Greenhouse, Ashby, Lever, and SmartRecruiters employer boards with zero recruiter spam. Hosted Streamable HTTP endpoint; free preview requires no sign-in or API key.",
+  "url": "https://directats.neuramance.com/",
+  "readme": "https://directats.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://directats.neuramance.com/mcp"
+    }
+  ]
+}

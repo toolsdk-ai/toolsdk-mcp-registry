@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance AccessTag",
+  "packageName": "@toolsdk-remote/neuramance-accesstag",
+  "description": "Machine-checked ISO 14289-1 and WCAG 2.1 AA PDF/UA accessibility compliance verifier for DOJ ADA Title II. Two read-only tools returning 10-clause verdicts and SHA-256 receipts. Hosted Streamable HTTP endpoint; free tier requires no sign-in or API key.",
+  "url": "https://github.com/NeuramanceHQ/accesstag-ada-pdf-action",
+  "readme": "https://accesstag.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://accesstag.neuramance.com/mcp"
+    }
+  ]
+}

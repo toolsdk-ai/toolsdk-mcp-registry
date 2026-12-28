@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance E-Rate Shredder",
+  "packageName": "@toolsdk-remote/neuramance-erate",
+  "description": "Live USAC FCC Form 470 K-12 school and library E-Rate RFP filings with state summaries, service categories, and filing deadlines. Hosted Streamable HTTP endpoint; free preview requires no sign-in or API key.",
+  "url": "https://erate.neuramance.com/",
+  "readme": "https://erate.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://erate.neuramance.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Neuramance BuildoutPulse",
+  "packageName": "@toolsdk-remote/neuramance-buildoutpulse",
+  "description": "Live US commercial construction permits and hospitality liquor license filings sourced from official municipal open-data registries across major US metros. Hosted Streamable HTTP endpoint; free preview requires no sign-in or API key.",
+  "url": "https://buildoutpulse.neuramance.com/",
+  "readme": "https://buildoutpulse.neuramance.com/llms.txt",
+  "runtime": "node",
+  "author": "neuramance",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://buildoutpulse.neuramance.com/mcp"
+    }
+  ]
+}
