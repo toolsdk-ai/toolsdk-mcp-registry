@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Trifecta Signals",
+  "packageName": "@toolsdk-remote/trifecta-signals",
+  "description": "Hosted, read-only MCP server for US market data from Trifecta Signals: CBOE put/call ratios, a fear gauge, a market oscillator, the McClellan oscillator, VIX, CPI inflation, Federal Reserve liquidity readings, a credit health score, a 44-statistic US consumer health dataset, per-ticker Sharpe ratio lookups, and a published signal track-record statistic. No authentication.",
+  "url": "https://github.com/trifectasignals/public-api",
+  "readme": "https://github.com/trifectasignals/public-api#readme",
+  "runtime": "node",
+  "license": "Proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trifectasignals.com/mcp"
+    }
+  ]
+}
