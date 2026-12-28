@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "UpvotePulse",
+  "packageName": "@toolsdk-remote/upvotepulse",
+  "description": "Read-only public Reddit data MCP exposing seven typed tools: subreddit listings, keyword search, single post lookup, nested comment trees, author overview, author activity, and saved monitor events. Discovery works unauthenticated; tool calls require an UPVOTEPULSE_API_KEY Bearer token (recurring Free Developer tier available). Unaffiliated with Reddit, Inc.",
+  "readme": "https://upvotepulse.com/mcp/",
+  "runtime": "node",
+  "author": "UpvotePulse",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://upvotepulse.com/mcp"
+    }
+  ]
+}
