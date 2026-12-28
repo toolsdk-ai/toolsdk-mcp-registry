@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "GramCrew",
+  "packageName": "@toolsdk-remote/gramcrew",
+  "description": "Multi-account Telegram MCP connector that lets AI tools such as Claude and ChatGPT read the chats you pick and draft replies.",
+  "url": "https://gramcrew.com/docs",
+  "readme": "https://gramcrew.com/docs",
+  "runtime": "node",
+  "author": "GramCrew",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.gramcrew.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
