@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "zapit",
+  "packageName": "@toolsdk-remote/zapit",
+  "description": "Ukrainian IT job market for AI agents: live vacancies, salaries and in-demand skills. One tool, ask_zapit(question), answers in plain English or Ukrainian with links to the postings. Sign in with Google over OAuth 2.1, no API keys. Free: 3 questions a day.",
+  "url": "https://zapit.work/en/agents",
+  "readme": "https://zapit.work/en/agents",
+  "logo": "https://zapit.work/apple-touch-icon.png",
+  "runtime": "node",
+  "author": "zapit.work",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zapit.work/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
