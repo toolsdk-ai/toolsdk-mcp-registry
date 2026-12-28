@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Snapp",
+  "packageName": "@toolsdk-remote/snapp",
+  "description": "Hosted MCP server for Snapp: build native iOS and Android apps (React Native and Expo), websites and games from a description, check build status, change an app in plain words, share it, restore an earlier version and read its App Store and Google Play status. OAuth 2.1, works with a free Snapp account.",
+  "url": "https://github.com/savaskalkan/snapp-mcp",
+  "readme": "https://snappai.co/connect",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://snappai.co/logo-512.png",
+  "author": "Sincapp Mobi LTD",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://snappai.co/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
