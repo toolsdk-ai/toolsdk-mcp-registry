@@ -1,0 +1,33 @@
+{
+  "type": "mcp-server",
+  "name": "Kaizen MCP Server",
+  "packageName": "ghcr.io/kaizen-ai-systems/mcp-server",
+  "packageVersion": "0.27.1",
+  "description": "Official Kaizen MCP server (MIT, multi-arch distroless OCI image, Official MCP Registry: io.github.kaizen-ai-systems/mcp-server) for tenant-isolated PostgreSQL and MySQL reporting with short-lived tenant-only tokens (kzt_v1.) for Claude Desktop and Cursor plus VPC SQL-only mode so rows and database credentials stay inside your network.",
+  "url": "https://github.com/kaizen-ai-systems/mcp-server",
+  "readme": "https://github.com/kaizen-ai-systems/mcp-server#readme",
+  "author": "kaizen-ai-systems",
+  "runtime": "docker",
+  "license": "MIT",
+  "binArgs": [
+    "run",
+    "--rm",
+    "-i",
+    "-e",
+    "KAIZEN_API_KEY",
+    "-e",
+    "KAIZEN_API_BASE_URL",
+    "ghcr.io/kaizen-ai-systems/mcp-server:0.27.1"
+  ],
+  "env": {
+    "KAIZEN_API_KEY": {
+      "description": "Kaizen platform API key or short-lived tenant-only token (kzt_v1.).",
+      "required": true,
+      "secret": true
+    },
+    "KAIZEN_API_BASE_URL": {
+      "description": "Kaizen API base URL (defaults to https://api.kaizenaisystems.com).",
+      "required": false
+    }
+  }
+}
