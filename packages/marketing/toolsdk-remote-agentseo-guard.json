@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AgentSEO Guard MCP",
+  "packageName": "@toolsdk-remote/agentseo-guard",
+  "description": "Hosted browserless static-HTML SEO auditing and reversible Git diff patch MCP server. Four tools (audit_page_seo, propose_seo_diff, approve_and_export_patch, revert_seo_patch) check title, meta description, canonical, OpenGraph, JSON-LD, and H1 structure and emit reviewable unified diffs with no API key or sign-in.",
+  "url": "https://github.com/applecore2002-sketch/agentseo-guard-mcp",
+  "readme": "https://github.com/applecore2002-sketch/agentseo-guard-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "applecore2002-sketch",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentseo-guard.applecore-mcp.workers.dev/mcp"
+    }
+  ]
+}
