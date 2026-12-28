@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "runtime": "node",
+  "packageName": "@toolsdk-remote/polymarket-kalshi-arbitrage-mcp",
+  "name": "Polymarket & Kalshi Arbitrage MCP",
+  "description": "Real-time Polymarket and Kalshi prediction market odds, 24h movers, orderbook liquidity snapshots, and fee-adjusted cross-venue arbitrage spreads over Streamable HTTP.",
+  "url": "https://github.com/Maffiay/polymarket-kalshi-arbitrage-mcp",
+  "readme": "https://github.com/Maffiay/polymarket-kalshi-arbitrage-mcp#readme",
+  "license": "MIT",
+  "author": "Maffiay",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
