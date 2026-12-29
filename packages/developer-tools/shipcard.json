@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "shipcard",
+  "packageName": "@otterolie/shipcard",
+  "description": "Checks how links to a website look when shared, and whether search engines and AI assistants can read it, then names the source files to fix.",
+  "url": "https://github.com/otterolie/shipcard",
+  "readme": "https://github.com/otterolie/shipcard#readme",
+  "runtime": "node",
+  "binArgs": [
+    "mcp"
+  ],
+  "license": "MIT",
+  "env": {}
+}
