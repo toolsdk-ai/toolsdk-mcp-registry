@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "AgencyX",
+  "packageName": "@toolsdk-remote/agencyx",
+  "description": "Edit hosted websites built on AgencyX: pages, blog posts, menus, forms and SEO settings, with draft screenshots, private preview links, publishing and version restore. Actions follow the signed-in user's role.",
+  "url": "https://agencyx.dev/developers",
+  "readme": "https://agencyx.dev/developers",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cms.agencyx.dev/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["sites:read", "sites:write"]
+      }
+    }
+  ]
+}
