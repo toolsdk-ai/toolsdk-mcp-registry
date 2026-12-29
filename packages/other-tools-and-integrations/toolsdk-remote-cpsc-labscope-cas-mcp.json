@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "CPSC Lab Scope & CAS Multi-Reg MCP",
+  "packageName": "@toolsdk-remote/cpsc-labscope-cas-mcp",
+  "description": "CPSC eFiling accredited laboratory scope verification and multi-region CAS chemical compliance screening (EU REACH SVHC, California Prop 65, US EPA TSCA 6(h) PBT) with optional PubChem enrichment.",
+  "url": "https://github.com/ldc861117/industrial-compliance-lab-cas-mcp",
+  "readme": "https://github.com/ldc861117/industrial-compliance-lab-cas-mcp#readme",
+  "license": "MIT",
+  "runtime": "node",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token for hosted remote MCP execution.",
+      "required": true,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=andy_lyu/cpsc-efiling-labscope-cas-multireg-mcp"
+    }
+  ]
+}
