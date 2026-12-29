@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "wenxianji-leads-mcp",
+  "packageName": "@toolsdk-remote/wenxianji-leads-mcp",
+  "description": "Compliant China B2B company intelligence and 7-sector public org chart remote MCP server with 6 real-publication-date business signals, batch roster matching, and cloud lead collections (12 tools, 1 taxonomy resource, 5 prompts). Supports OAuth 2.0 (RFC 9728 / 8414 / 7591 / PKCE S256) and Personal MCP API Keys; strictly zero personal phone numbers or personal emails.",
+  "url": "https://wenshijian.cn/mcp-hub",
+  "readme": "https://wenshijian.cn/docs/mcp",
+  "logo": "https://wenshijian.cn/assets/logo-square.png",
+  "runtime": "node",
+  "author": "WenXianJi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wenshijian.cn/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
