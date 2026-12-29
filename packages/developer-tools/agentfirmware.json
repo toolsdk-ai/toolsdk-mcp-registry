@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "AgentFirmware",
+  "packageName": "@toolsdk-remote/agentfirmware",
+  "description": "One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.",
+  "url": "https://github.com/SweetKenneth/agentfirmware-mcp",
+  "readme": "https://github.com/SweetKenneth/agentfirmware-mcp#readme",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agentfirmware.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
