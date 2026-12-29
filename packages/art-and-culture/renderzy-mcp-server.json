@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Renderzy MCP Server",
+  "packageName": "renderzy-mcp-server",
+  "description": "Zero-dependency Node.js 18+ stdio MCP server for Renderzy AI video and image generation (MiniMax H3, HappyWan 48kHz native audio, Wan 3.0 US/EU open, Qwen Image 2.1/3.0, Seedream 5.5 transparent RGBA PNG, and MiniMax H3 Image). Exposes 4 tools: live pricing lookup, model listing, generation submission, and async job status polling. One-time non-expiring credits starting at $3.99 with 100% auto-refund on failed renders.",
+  "url": "https://github.com/victorjones2027/renderzy-mcp-server",
+  "readme": "https://renderzy.com/docs/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Renderzy",
+  "env": {
+    "RENDERZY_API_KEY": {
+      "description": "API key from https://renderzy.com/account/#api-keys (not required for pricing/model listing tools)",
+      "required": false
+    }
+  }
+}
