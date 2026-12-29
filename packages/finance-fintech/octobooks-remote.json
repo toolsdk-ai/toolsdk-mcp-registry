@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Octobooks (Remote)",
+  "packageName": "@toolsdk-remote/octobooks",
+  "description": "Hosted MCP endpoint of Octobooks, accounting software for companies and sole traders in the UK, Germany and Austria. Lets an AI client read the books, propose and post entries under the rules the user sets, and upload receipts. Authenticates with OAuth 2.1; scopes read, propose and upload.",
+  "readme": "https://octobooks.ai/help/connect-claude.html",
+  "runtime": "node",
+  "author": "Octobooks Ltd",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.octobooks.ai/octobooks/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read", "propose", "upload"]
+      }
+    }
+  ]
+}
