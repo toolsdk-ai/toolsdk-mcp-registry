@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Pilot by Braike",
+  "packageName": "@toolsdk-remote/pilot-by-braike",
+  "description": "Hosted MCP server for paid media. Reads campaigns, spend and results from 16 ad platforms (Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads and others), GA4 and Search Console, and finds wasted spend and budget pacing issues. Free read-only plan for one ad account.",
+  "url": "https://github.com/BRAIKERS/pilot-mcp",
+  "readme": "https://pilot.braike.com/en/docs/cli",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Braike",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.pilot.braike.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
