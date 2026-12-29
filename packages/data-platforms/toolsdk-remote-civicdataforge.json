@@ -3,8 +3,8 @@
   "name": "CivicDataForge",
   "packageName": "@toolsdk-remote/civicdataforge",
   "description": "US government records (short-term rental permits, lodging licenses, property violations, healthcare exclusions, EPA ECHO) and Norwegian company data. Hosted Streamable HTTP endpoint; free tier needs no sign-in.",
-  "readme": "https://github.com/equinoxaifinance-rgb/civicdataforge-mcp#readme",
-  "url": "https://github.com/equinoxaifinance-rgb/civicdataforge-mcp",
+  "readme": "https://github.com/steel-lantern/civicdataforge-mcp#readme",
+  "url": "https://github.com/steel-lantern/civicdataforge-mcp",
   "runtime": "node",
   "license": "MIT",
   "author": "Steel Lantern",
@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://civicdataforge.pages.dev/mcp"
+      "url": "https://civicdataforge.steellantern.com/mcp"
     }
   ]
 }
