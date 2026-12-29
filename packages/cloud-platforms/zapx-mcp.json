@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "ZapX MCP by ZAP-Hosting",
+  "packageName": "@toolsdk-remote/zapx-mcp",
+  "description": "Hosted remote MCP server from ZAP-Hosting to manage game servers, VPS, dedicated servers, TeamSpeak servers, Discord bots and domains: status, start/stop/restart, console and logs, configs and files, backups and restore, DNS records, and plan changes with a price preview. OAuth sign-in with a ZAP-Hosting account and permissions per connection. Console, files, backups and the tools for dedicated servers, domains and Discord bots need a ZapX Pass.",
+  "url": "https://zap-hosting.com/en/mcp",
+  "readme": "https://zap-hosting.com/en/mcp",
+  "runtime": "node",
+  "logo": "https://zap-hosting.com/icons/icon-512x512.png",
+  "author": "ZAP-Hosting",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zap-hosting.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
