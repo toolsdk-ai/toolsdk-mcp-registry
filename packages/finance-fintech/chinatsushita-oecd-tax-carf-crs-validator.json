@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "OECD CARF, CRS, FATCA, CbCR & DAC7 Tax XML Validator MCP",
+  "packageName": "@toolsdk-remote/chinatsushita-oecd-tax-carf-crs-validator",
+  "description": "100% offline deterministic XSD and OECD/IRS/EU business-rule tax XML preflight validator for OECD CARF 1.5/EU DAC8, CRS 2.0/3.0, IRS FATCA 2.0.1, CbCR 2.0, and DAC7/DPI 1.0 with two-stage XXE rejection and safe-by-default TIN/GIIN/AccountNumber PII masking.",
+  "url": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers",
+  "readme": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers/blob/main/servers/oecd-tax-carf-crs-validator/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "logo": "https://api.apify.com/v2/key-value-stores/x3spOWDnixi1GRcyl/records/icon.jpg",
+  "author": "CHInatsuShita",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=chinatsushita/oecd-tax-carf-crs-validator",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

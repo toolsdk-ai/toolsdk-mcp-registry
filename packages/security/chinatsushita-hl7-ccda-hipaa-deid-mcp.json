@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "HL7 C-CDA R2.1 Parser, USCDI v3/v4 & HIPAA Safe Harbor MCP",
+  "packageName": "@toolsdk-remote/chinatsushita-hl7-ccda-hipaa-deid-mcp",
+  "description": "100% offline deterministic HL7 C-CDA R2.1 clinical XML parser, ONC USCDI v3/v4 conformance and OID auditor, and HIPAA Safe Harbor (45 CFR § 164.514(b)(2)) 18-identifier de-identifier across structured XML and narrative text blocks with safe-by-default PHI masking.",
+  "url": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers",
+  "readme": "https://github.com/CHInatsuShita/apify-compliance-mcp-servers/blob/main/servers/hl7-ccda-hipaa-deid-mcp/README.md",
+  "runtime": "python",
+  "license": "MIT",
+  "logo": "https://api.apify.com/v2/key-value-stores/Ic4RWxWVKnslyhHfl/records/icon.jpg",
+  "author": "CHInatsuShita",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=chinatsushita/hl7-ccda-hipaa-deid-mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
