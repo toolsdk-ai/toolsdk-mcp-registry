@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "FluxChain MCP",
+  "packageName": "@toolsdk-remote/fluxchain-mcp",
+  "description": "Compare freight routes, estimate transport emissions and landed costs, and check Incoterms. Public examples need no account. Some operations require a separate access grant.",
+  "url": "https://github.com/fluxwardconsulting/fluxchain-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fluxchain.fluxward.com/mcp"
+    }
+  ]
+}
