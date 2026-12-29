@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "CiteCheck & x402 Web Intel MCP",
+  "packageName": "@toolsdk-remote/citecheck-poly-mcp",
+  "description": "Zero-API-key hosted Streamable HTTP MCP server exposing Crossref/OpenAlex academic DOI verification, Hong Kong SAR Government tenders (DATA.GOV.HK), read-only Polymarket spread analytics, SSRF-safe Web-to-Markdown extraction ($0.004 Base USDC via x402 v2), and live DNS/TLS/HTTP security header recon ($0.002 Base USDC).",
+  "url": "https://github.com/chuktaiwai/citecheck-poly-mcp",
+  "readme": "https://chuktaiwai.com/x402-web/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "chuktaiwai",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vps.chuktaiwai.com/mcp"
+    }
+  ]
+}
