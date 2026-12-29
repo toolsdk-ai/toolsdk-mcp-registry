@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Maako",
+  "packageName": "@toolsdk-remote/maako",
+  "description": "Set up free live leaderboards, fair teams, tournament brackets, trivia and name draws from chat.",
+  "url": "https://maako.app/agents/",
+  "runtime": "node",
+  "author": "Woest",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maako.app/mcp/"
+    }
+  ]
+}
