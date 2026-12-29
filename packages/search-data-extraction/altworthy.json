@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "Altworthy",
+  "packageName": "@toolsdk-remote/altworthy",
+  "description": "Find alternatives to Big Tech apps and compare software ownership, licensing and pricing with dated sources. Public lookups require no credentials.",
+  "url": "https://github.com/robertkeus/altworthy-mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://altworthy.com/mcp"
+    }
+  ]
+}
