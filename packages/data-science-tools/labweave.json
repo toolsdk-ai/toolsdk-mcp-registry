@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Labweave",
+  "packageName": "@toolsdk-remote/labweave",
+  "description": "Free keyless remote MCP server for AI-accelerated research and wet-lab validation: search 356 commercial biotech CROs, 3,931 US/EU university core facility prices, 10,295 lab instrument purchase benchmarks, and 2,098 journal APCs. No account or API key required.",
+  "url": "https://labweave.co/assistants",
+  "readme": "https://github.com/founden-bot/labweave-mcp#readme",
+  "logo": "https://raw.githubusercontent.com/founden-bot/labweave-mcp/main/docs/logo-400x400.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Labweave",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://labweave.co/api/mcp"
+    }
+  ]
+}
