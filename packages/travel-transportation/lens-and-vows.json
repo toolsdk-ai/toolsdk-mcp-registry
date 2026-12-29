@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Lens & Vows",
+  "packageName": "@toolsdk-remote/lens-and-vows",
+  "description": "Find wedding photographers in 28 countries who are free on a date, read their packages, compare what photographers cost from country to country, and see how couples from abroad marry legally in each one. Hosted, 6 read-only tools, no sign-in.",
+  "url": "https://lensandvows.com/mcp",
+  "readme": "https://lensandvows.com/mcp",
+  "logo": "https://lensandvows.com/apple-icon.png",
+  "author": "Lens & Vows",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lensandvows.com/api/mcp"
+    }
+  ]
+}
