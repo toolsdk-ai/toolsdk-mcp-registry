@@ -7,9 +7,7 @@
   "readme": "https://boxfork.dev/reference/mcp-and-tools/",
   "runtime": "go",
   "license": "apache-2.0",
-  "binArgs": [
-    "mcp"
-  ],
+  "binArgs": ["mcp"],
   "env": {
     "BOXFORK_URL": {
       "description": "Address of the boxfork daemon (defaults to http://127.0.0.1:7070).",
