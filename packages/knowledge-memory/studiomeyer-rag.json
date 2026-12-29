@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "StudioMeyer RAG",
   "packageName": "@toolsdk-remote/studiomeyer-rag",
-  "description": "Hosted document search for AI agents. Search text, PDFs and images, and cite the exact passage, document version and PDF page.",
+  "description": "Ask your AI questions about your documents. StudioMeyer RAG searches whole documents and shows the original passage behind each answer.",
   "url": "https://github.com/studiomeyer-io/studiomeyer-rag",
   "readme": "https://github.com/studiomeyer-io/studiomeyer-rag#readme",
   "runtime": "node",

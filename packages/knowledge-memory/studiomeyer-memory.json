@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "StudioMeyer Memory",
   "packageName": "@toolsdk-remote/studiomeyer-memory",
-  "description": "Hosted persistent memory for AI agents with semantic search, knowledge graph, and session history.",
+  "description": "A brain for your AI. Connects your projects, people and decisions and catches contradictions across ChatGPT, Claude and more.",
   "url": "https://github.com/studiomeyer-io/studiomeyer-memory",
   "readme": "https://github.com/studiomeyer-io/studiomeyer-memory#readme",
   "runtime": "node",
