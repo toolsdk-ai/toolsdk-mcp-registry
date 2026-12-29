@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "packageName": "neuramance-verify-mcp",
+  "name": "Neuramance Verify MCP Bridge",
+  "description": "Zero-dependency read-only npx/uvx stdio MCP bridge unifying 10 deterministic compliance and public-record verification tools across OFAC/BIS sanctions, HHS OIG LEIE/NPI, exact-cent SEC XBRL, FDA openFDA, Federal Register/CFR, ADA Title II PDF/UA, and US property-tax rolls.",
+  "url": "https://github.com/NeuramanceHQ/neuramance-verify-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "VERIFY_API_KEY": {
+      "description": "Optional Bearer API key for higher Verify rate limits (free keyless tier works without a key).",
+      "required": false
+    },
+    "NEURAMANCE_API_KEY": {
+      "description": "Optional shared Bearer API key fallback across Verify, AccessTag, and TaxPacket.",
+      "required": false
+    }
+  }
+}
