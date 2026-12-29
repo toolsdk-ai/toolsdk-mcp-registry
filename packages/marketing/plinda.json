@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "plinda",
+  "packageName": "@toolsdk-remote/plinda",
+  "description": "AI Visibility (GEO/AEO) monitoring across 9 AI engines (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok, Meta AI, Google AI Overviews, Google AI Mode). Remote Streamable HTTP MCP server with 59 tools and 3 open-source skills.",
+  "url": "https://plinda.com",
+  "readme": "https://app.plinda.com/docs/mcp",
+  "runtime": "node",
+  "author": "Manu Arraya (https://x.com/manuarraya)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.plinda.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
