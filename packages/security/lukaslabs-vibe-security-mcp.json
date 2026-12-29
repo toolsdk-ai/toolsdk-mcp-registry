@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Lukas Labs Vibe-Security & Supabase RLS Auditor MCP",
+  "packageName": "@toolsdk-remote/lukaslabs-vibe-security-mcp",
+  "description": "Read-only, zero-PII security auditor for AI-generated web apps and Supabase projects hosted on Apify MCP (Streamable HTTP with OAuth 2.1, plus MIT stdio bridge and free zero-signup browser playground at lukaslabs.top/playground?tab=rls): redacted client-bundle secret scanning, read-only PostgREST RLS exposure probes with copy-paste SQL fixes, static CWE/SQL migration checks, and AI slopsquatting dependency verification. Requires an Apify account (free tier includes $5/mo credits; Pay-Per-Event usage applies).",
+  "url": "https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp",
+  "readme": "https://lukaslabs.top/playground?tab=rls",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Lukas Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=lukaslabs/vibe-security-rls-auditor",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
