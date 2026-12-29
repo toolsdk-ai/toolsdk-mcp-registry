@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "LiveShoply MCP",
+  "packageName": "@toolsdk-remote/liveshoply-mcp",
+  "description": "Public read-only hosted MCP server for LiveShoply (Shopify live shopping & shoppable videos): query current USD plans, calculate monthly viewer minutes, compare 24 Shopify live shopping apps, and search official FAQs.",
+  "url": "https://liveshoply.app/blog/liveshoply-remote-mcp-server-for-ai-assistants/",
+  "readme": "https://docs.liveshoply.app",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://liveshoply.app/mcp"
+    }
+  ]
+}
