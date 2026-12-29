@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "CoDesignFlo",
+  "packageName": "@codesignflo/cli",
+  "description": "Keeps Figma in sync with your Storybook and sends designers' Figma edits to your coding agent as exact changes (properties, layers, text, tokens). Each sync checks the code against the design. Teams connect it to their own self-hosted CoDesignFlo server.",
+  "url": "https://github.com/orkestralai/codesignflo",
+  "readme": "https://github.com/orkestralai/codesignflo#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://codesignflo.com/icon-512.png",
+  "author": "OrkestralAI",
+  "binArgs": ["mcp"],
+  "env": {}
+}
