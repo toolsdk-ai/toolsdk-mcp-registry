@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "rankinpublic",
+  "packageName": "@toolsdk-remote/rankinpublic",
+  "description": "Zero-auth remote Streamable HTTP MCP server for AI agents to submit SaaS products, AI tools, and startups to RankInPublic (DR 55) and verify free dofollow backlinks in one call.",
+  "url": "https://github.com/sonnet35/rankinpublic-agents",
+  "readme": "https://rankinpublic.xyz/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://rankinpublic.xyz/logo.png",
+  "author": "sonnet35",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rankinpublic.xyz/api/mcp"
+    }
+  ]
+}
