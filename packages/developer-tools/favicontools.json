@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Favicon Tools",
+  "packageName": "@toolsdk-remote/favicontools",
+  "description": "Free hosted MCP server that checks a live website's favicon and app-icon coverage and generates a complete ICO, PNG, Apple touch and PWA icon kit from an image, URL, text or emoji. No account or API key.",
+  "url": "https://favicontools.com/mcp",
+  "readme": "https://github.com/mewc/favicontools-plugin#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://favicontools.com/android-icon-192x192.png",
+  "author": "favicontools",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://favicontools.com/api/mcp"
+    }
+  ]
+}
