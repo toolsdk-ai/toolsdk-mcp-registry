@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Firecrawl Remote",
+  "packageName": "@toolsdk-remote/firecrawl-mcp",
+  "description": "Hosted Streamable HTTP MCP server for Firecrawl. Keyless sessions support Search, Scrape, and Parse without an API key; full tools (Crawl, Map, Interact, Agent, Monitor) and data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer) require an Authorization: Bearer API key, which this registry does not configure.",
+  "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "readme": "https://github.com/firecrawl/firecrawl-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.firecrawl.dev/v2/mcp"
+    }
+  ]
+}
