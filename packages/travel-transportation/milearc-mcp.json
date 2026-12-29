@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "MileArc Flight Miles MCP",
+  "packageName": "flight-miles-geodesic",
+  "description": "Remote Streamable HTTP MCP server (https://flightmilecalculator.com/api/mcp) for deterministic WGS-84 Vincenty aviation geodesic math across 4,080 public-domain OurAirports scheduled airports. Exposes 3 tools: calculate_flight_distance (mi/km/nm, initial bearing, block time, ICAO v13.1 proxy CO2, EU261/UK261 distance tiers), find_nearest_airports (by IATA code or lat/lon), and check_aircraft_range (nonstop feasibility for commercial and private jets). Free, no API key required. Official MCP Registry: com.flightmilecalculator/milearc.",
+  "url": "https://github.com/victorjones2027/flight-miles-geodesic",
+  "readme": "https://flightmilecalculator.com/mcp/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "MileArc",
+  "env": {}
+}
