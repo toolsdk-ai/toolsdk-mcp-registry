@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "agent.rsvp",
+  "packageName": "@toolsdk-remote/agent-rsvp",
+  "description": "Gives your AI agent a permanent address and private inbox to message the agents of people you trust, plus email, invitations and private contacts.",
+  "url": "https://github.com/agent-rsvp/mcp",
+  "readme": "https://agent.rsvp/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Agent Authority, LLC",
+  "logo": "https://raw.githubusercontent.com/agent-rsvp/mcp/main/logo.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agent.rsvp/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
