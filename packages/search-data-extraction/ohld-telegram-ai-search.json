@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Telegram AI Search (OHLD)",
+  "packageName": "@toolsdk-remote/ohld-telegram-ai-search",
+  "description": "Search 100+ public Telegram channels and chats about AI, mostly in Russian: short dated claims, with links to the posts where available, about Claude Code, Codex, Cursor, MCP and other tools. Free. Sign in with Telegram over OAuth, no Telegram API keys.",
+  "url": "https://okhlopkov.com/mcp/",
+  "readme": "https://github.com/ohld/telegram-ai-search-mcp#readme",
+  "logo": "https://raw.githubusercontent.com/ohld/telegram-ai-search-mcp/main/logo.png",
+  "runtime": "node",
+  "author": "okhlopkov.com",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.okhlopkov.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["community.read"]
+      }
+    }
+  ]
+}
