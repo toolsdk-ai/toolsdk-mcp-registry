@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "MarketScope MCP",
+  "packageName": "@toolsdk-remote/marketscope-mcp",
+  "description": "Remote Streamable HTTP MCP server querying 259k digital products (Gumroad, AppSumo, Shopify, etc.), 31.6k commercial SaaS pricing pages, 5.3M Apple App Store apps, 2.57M Google Play apps, and 310k Chrome extensions. Unauthenticated free tier supports all 6 tools (10 calls/day, up to 5 rows/call, core fields); optional Pro API key unlocks 50 rows/call, revenue estimates, pricing evidence, tech stack, and 1-star review mining.",
+  "url": "https://github.com/WooodHead/marketscope-mcp",
+  "readme": "https://github.com/WooodHead/marketscope-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "WooodHead",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://marketscope.windseed.app/mcp"
+    }
+  ]
+}
