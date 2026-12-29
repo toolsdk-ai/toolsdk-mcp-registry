@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "MiniPerf",
+  "packageName": "@maxoperf/miniperf",
+  "description": "Local MCP server for writing, validating, running and debugging API, browser and load tests in YAML. Starts read-only; writes and local runs need startup flags and approval.",
+  "url": "https://github.com/MaxoPerf/miniperf",
+  "readme": "https://github.com/MaxoPerf/miniperf/blob/main/docs/assistants.md",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "binArgs": ["mcp"],
+  "env": {}
+}
