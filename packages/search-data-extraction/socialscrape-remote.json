@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "SocialScrape (Remote)",
+  "packageName": "@toolsdk-remote/socialscrape",
+  "description": "Connects to the hosted SocialScrape MCP endpoint: profiles, posts, comments, search results, ad libraries and transcripts from 29 social platforms, including TikTok, Instagram, YouTube, Facebook, X, LinkedIn and Reddit, in one JSON format. Requires signing in with a SocialScrape account (100 free credits at sign-up).",
+  "url": "https://github.com/SocialScraper/socialscrape-mcp",
+  "readme": "https://socialscrape.dev/docs/mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.socialscrape.dev/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ]
+      }
+    }
+  ]
+}
