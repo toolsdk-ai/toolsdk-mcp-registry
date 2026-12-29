@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Mirtung SEO, Media & PR Outreach MCP",
+  "packageName": "mirtung-seo-media-mcp",
+  "description": "5-in-1 MCP server for SEO, AI Search (GEO/llms.txt) audits, Google News publisher URL decoding without headless browsers, Apple Podcasts & RSS host directories, multi-platform autocomplete keyword research, and live DNS MX/SPF/DMARC B2B email verification via Mirtung Labs Apify Actors.",
+  "url": "https://github.com/miltung/mirtung-seo-media-mcp",
+  "readme": "https://github.com/miltung/mirtung-seo-media-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mirtung Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token (works with Apify's free monthly usage tier).",
+      "required": true,
+      "secret": true
+    }
+  }
+}

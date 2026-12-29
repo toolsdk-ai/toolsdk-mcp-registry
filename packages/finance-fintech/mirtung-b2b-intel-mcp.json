@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Mirtung B2B & Research Intel MCP",
+  "packageName": "mirtung-b2b-intel-mcp",
+  "description": "5-in-1 MCP server for B2B intelligence, SEC EDGAR filings (Form D, 10-K, 10-Q, 8-K, Form 4, 13F-HR), academic papers (OpenAlex, arXiv, PubMed), Eventbrite/Meetup events, Chrome Web Store developer leads, and Hacker News hiring threads via Mirtung Labs Apify Actors.",
+  "url": "https://github.com/miltung/mirtung-b2b-intel-mcp",
+  "readme": "https://github.com/miltung/mirtung-b2b-intel-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mirtung Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token (works with Apify's free monthly usage tier).",
+      "required": true,
+      "secret": true
+    }
+  }
+}

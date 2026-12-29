@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Mirtung Growth & Sales Intel MCP",
+  "packageName": "mirtung-growth-sales-mcp",
+  "description": "5-in-1 MCP server for GTM, startup recruiting, and e-commerce intelligence covering Y Combinator startups, ATS job boards (Greenhouse, Ashby, Lever), company website tech stacks and MX-verified contacts, Shopify product/inventory catalogs, and Apple App Store reviews via Mirtung Labs Apify Actors.",
+  "url": "https://github.com/miltung/mirtung-growth-sales-mcp",
+  "readme": "https://github.com/miltung/mirtung-growth-sales-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Mirtung Labs",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token (works with Apify's free monthly usage tier).",
+      "required": true,
+      "secret": true
+    }
+  }
+}
