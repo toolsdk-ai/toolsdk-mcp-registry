@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Paidwork Ads",
+  "packageName": "@toolsdk-remote/paidwork-ads-mcp",
+  "description": "Official hosted Paidwork Ads MCP server: an agent creates campaigns in which real people visit a site, sign up, install an app, compare AI answers or label data, then reads the accepted results. OAuth sign-in with permissions and spending limits set by the account owner; free test mode, live campaigns spend a prepaid balance.",
+  "url": "https://github.com/Paidwork-com/paidwork-ads-mcp",
+  "readme": "https://ads.paidwork.com/developers",
+  "runtime": "node",
+  "logo": "https://zrcdn.net/static/meta/apple-icon-180x180.png",
+  "author": "Paidwork",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ads.paidwork.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
