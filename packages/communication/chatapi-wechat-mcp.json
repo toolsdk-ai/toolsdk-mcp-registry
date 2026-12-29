@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "ChatAPI WeChat",
+  "packageName": "@toolsdk-remote/chatapi-wechat-mcp",
+  "description": "Open-source Personal WeChat MCP server (29 tools, 2 resources) and hosted Streamable HTTP connector for reading and sending WeChat messages, summarizing group chats, group @mentions, quote replies, HD images and files, contacts, QR login lifecycle, and HMAC-signed webhooks.",
+  "url": "https://github.com/chatapi-site/wechat-mcp",
+  "readme": "https://github.com/chatapi-site/wechat-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "ChatAPI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chatapi.site/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write", "mcp:events"]
+      }
+    }
+  ]
+}
