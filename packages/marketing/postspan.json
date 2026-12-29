@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "PostSpan",
+  "packageName": "@toolsdk-remote/postspan",
+  "description": "Run your social media from an AI assistant: draft posts in the voice saved for each account, plan them on a calendar, publish on time and read back what worked. Hosted remote server with OAuth sign-in; needs a paid PostSpan account.",
+  "url": "https://github.com/Agent-X-AI/postspan-skills",
+  "readme": "https://postspan.io/docs/claude",
+  "runtime": "node",
+  "author": "PostSpan",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.postspan.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write"]
+      }
+    }
+  ]
+}
