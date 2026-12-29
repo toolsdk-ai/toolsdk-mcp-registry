@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "AI/ML API",
+  "packageName": "@toolsdk-remote/aimlapi",
+  "description": "Search the AI/ML API model catalog, run chat models, generate images and video, and transcribe audio. Model calls may incur charges on your AI/ML API account.",
+  "url": "https://github.com/aimlapi/mcp",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aimlapi.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
