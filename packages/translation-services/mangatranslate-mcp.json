@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "MangaTranslate MCP",
+  "packageName": "mangatranslate-mcp",
+  "description": "Zero-dependency MCP CLI and stdio-to-Streamable-HTTP bridge for the 13-tool MangaTranslate AI manga, manhwa, and comic translator server (OCR, 100+ languages, bubble typesetting, and Document v5 editing).",
+  "url": "https://github.com/MangaTranslate/mangatranslate-mcp",
+  "readme": "https://github.com/MangaTranslate/mangatranslate-mcp#readme",
+  "logo": "https://www.mangatranslate.com/static/default/images/logo.png",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "MangaTranslate.com (Ficory LLC)",
+  "env": {
+    "MANGA_API_KEY": {
+      "description": "Personal API Token from https://www.mangatranslate.com/dashboard/api-keys/ (optional for public discovery tools; required for upload and translation tools).",
+      "required": false,
+      "secret": true
+    }
+  }
+}
