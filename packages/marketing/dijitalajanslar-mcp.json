@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "DAX (Dijital Ajanslar) MCP",
+  "packageName": "@toolsdk-remote/dijitalajanslar-mcp",
+  "description": "Search and compare digital agencies in Turkey by service and city, and prepare a project request.",
+  "url": "https://www.dijitalajanslar.com/mcp/",
+  "readme": "https://github.com/Edvido/dijitalajanslar-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "author": "EDVİDO BİLİŞİM YAZILIM VE E-TİCARET AŞ",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dijitalajanslar.com/mcp"
+    }
+  ]
+}
