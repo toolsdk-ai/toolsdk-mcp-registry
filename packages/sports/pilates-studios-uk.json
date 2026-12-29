@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Pilates Studios UK",
+  "packageName": "@toolsdk-remote/pilates-studios-uk",
+  "description": "Pilates studio directory for the United Kingdom (pilatesstudios.uk): search studios by city, district, outward postcode, pilates type or name, read addresses, opening hours and contact details, check typical class prices in a city, and prepare a request to a studio as a link. Searching needs no account and is free.",
+  "url": "https://github.com/pilatesrehberi/pilates-mcp",
+  "readme": "https://pilatesstudios.uk/mcp",
+  "runtime": "node",
+  "logo": "https://pilatesstudios.uk/brand/icon-192.png",
+  "author": "Pilates Rehberi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pilatesstudios.uk/mcp"
+    }
+  ]
+}
