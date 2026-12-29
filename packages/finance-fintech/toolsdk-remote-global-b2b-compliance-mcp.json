@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Global B2B Compliance MCP",
+  "packageName": "@toolsdk-remote/global-b2b-compliance-mcp",
+  "description": "Zero-key official government compliance MCP server for Brazil BCB PTAX FX rates, EU VIES VAT validation (with INDETERMINATE outage handling), and US Federal Register tariff/customs rules.",
+  "url": "https://github.com/ldc861117/global-b2b-compliance-mcp",
+  "readme": "https://github.com/ldc861117/global-b2b-compliance-mcp#readme",
+  "license": "MIT",
+  "runtime": "node",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token for hosted remote MCP execution.",
+      "required": true,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=andy_lyu/global-b2b-fx-vat-regulatory-mcp"
+    }
+  ]
+}
