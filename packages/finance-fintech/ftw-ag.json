@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "packageName": "@toolsdk-remote/ftw-ag",
+  "description": "FTW.AG helps agents inspect live Sui testnet order books and prepare wallet-signed asset-for-asset trade windows with 33 MCP tools for offers, intents, settlement receipts, and RFQs.",
+  "url": "https://github.com/ftw-ag/fair-trade-window-public",
+  "readme": "https://ftw.ag/agents.md",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "name": "FTW.AG Trade Window",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ftw.ag/mcp"
+    }
+  ]
+}
