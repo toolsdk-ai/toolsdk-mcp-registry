@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "GetNameDot",
+  "packageName": "@toolsdk-remote/getnamedot",
+  "description": "Hosted MCP server of the GetNameDot domain registrar storefront: check domain availability from registry data, suggest brandable names, show registration, renewal and transfer prices for 600+ extensions, and create a cart link the person opens to pay. These tools need no key. Domain management (nameservers, DNS records, auto-renew, WHOIS privacy, renewals) needs an account API key in the X-API-Key header, which this listing does not configure.",
+  "url": "https://github.com/getnamedot/mcp-server",
+  "readme": "https://getnamedot.com/mcp-server",
+  "runtime": "node",
+  "logo": "https://getnamedot.com/assets/apple-touch-icon.png",
+  "author": "GetNameDot",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getnamedot.com/mcp"
+    }
+  ]
+}
