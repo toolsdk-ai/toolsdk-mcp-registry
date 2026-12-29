@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Edvido",
+  "packageName": "@toolsdk-remote/edvido",
+  "description": "Verified digital agencies in Turkey, the UAE and worldwide from Edvido: search agencies by service category and city, read profiles, compare 2-3 agencies, look up advertising award winners, and prepare a quote request or agency signup as a draft link. No authentication, free.",
+  "url": "https://github.com/Edvido/edvido-mcp",
+  "readme": "https://www.edvido.com/mcp",
+  "runtime": "node",
+  "logo": "https://www.edvido.com/favicon.svg",
+  "author": "Edvido",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.edvido.com/mcp"
+    }
+  ]
+}
