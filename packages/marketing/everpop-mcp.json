@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Everpop",
+  "packageName": "@toolsdk-remote/everpop-mcp",
+  "description": "Remote Everpop MCP server (18 tools): turn a creator's own uploaded videos and Google Drive recordings up to 12 hours into captioned vertical YouTube Shorts, Instagram Reels, Facebook Reels, and TikTok inbox drafts, export FCPXML/EDL timelines, check public Shorts engagement, and read 48h/7d YouTube Analytics receipts.",
+  "url": "https://everpop.app/agents",
+  "readme": "https://everpop.app/agents.md",
+  "runtime": "node",
+  "license": "proprietary",
+  "logo": "https://everpop.app/icon-512.png",
+  "author": "Very - Fast Ltd. (Everpop)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://everpop.app/api/mcp/mcp"
+    }
+  ]
+}
