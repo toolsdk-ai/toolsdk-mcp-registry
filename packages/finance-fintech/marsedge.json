@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "MarsEdge",
+  "packageName": "@toolsdk-remote/marsedge",
+  "description": "Zero-key remote MCP server for 1-second cross-venue perpetual futures order-book spreads, 1h-30d directional percentiles, 8h-normalized bilateral funding-carry APR across 8,900+ contracts, <=45m FUNDING_TRAP warnings, and 4-leg net PnL simulations across 15 CEX and Perp DEX venues (crypto, 24/7 tokenized US stocks, and PAXG/XAUT gold).",
+  "url": "https://github.com/akgod/marsedge-mcp",
+  "readme": "https://github.com/akgod/marsedge-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://marsedge.vip/favicon.svg",
+  "author": "MarsEdge Quant Engineering",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://marsedge.vip/mcp"
+    }
+  ]
+}
