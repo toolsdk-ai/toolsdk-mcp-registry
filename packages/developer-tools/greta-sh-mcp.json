@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Greta.sh MCP",
+  "packageName": "@toolsdk-remote/greta-sh-mcp",
+  "description": "Hosted proprietary MCP server that lets AI agents build, deploy and grow websites and full-stack apps on Greta.sh. Requires OAuth sign-in.",
+  "url": "https://www.greta.sh",
+  "readme": "https://github.com/Questera-Marketing/greta-mcp",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Greta.sh",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.greta.sh",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
