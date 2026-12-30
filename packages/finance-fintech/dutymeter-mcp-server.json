@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "DutyMeter Cross-Border Tariff MCP",
+  "packageName": "dutymeter-mcp-server",
+  "description": "Zero-dependency Cloudflare Workers Streamable-HTTP MCP server (MIT) calculating 2026-2028 cross-border landed cost, import duty, and VAT/GST across 32 destination markets and 14 HS product categories. Exposes 4 deterministic tools: calculate_landed_cost, compare_eu_ioss_3eur, lookup_de_minimis_market, and solve_ddp_price covering US Section 321 repeal + FY2027 CBP MPF, EU EUR 3/HS flat duty + EUR 2 Union Handling Fee, UK GBP 135, Japan 60% personal-import rule, Canada CUSMA, and Australia GST. Self-hostable via wrangler deploy with no API key required.",
+  "url": "https://github.com/folkkey/dutymeter-mcp-server",
+  "readme": "https://github.com/folkkey/dutymeter-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "DutyMeter",
+  "env": {}
+}
