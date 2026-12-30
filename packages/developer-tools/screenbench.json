@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "ScreenBench",
+  "packageName": "screenbench",
+  "description": "Local-first UI design systems library (36 Free MIT + Commercial Pro multi-screen kits), 88 zero-dependency WebGL2/CSS micro-motions, 13 playable full-app motion suites, and a localhost:4310 390px/1280px visual canvas with press-C click-to-annotate DOM feedback (21 MCP tools) for Claude Code, Cursor, Codex, and Antigravity.",
+  "url": "https://github.com/xintu1314/screenbench",
+  "readme": "https://screenbench.dev/en/mcp-tools/",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Dan Zhao (ScreenBench)"
+}
