@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Fenn.sh MCP",
+  "packageName": "@toolsdk-remote/fenn-sh-mcp",
+  "description": "Hosted proprietary MCP server for Fenn.sh, showing whether AI assistants mention a business and suggesting website fixes. Requires a Fenn.sh API key sent as a Bearer token; there is no unauthenticated access.",
+  "url": "https://fenn.sh",
+  "readme": "https://fenn.sh/mcp",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Fenn.sh",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.fenn.sh/mcp"
+    }
+  ]
+}
