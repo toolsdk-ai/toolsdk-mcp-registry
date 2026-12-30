@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Neolit World",
+  "packageName": "@toolsdk-remote/neolit-world",
+  "description": "Zero-auth, read-only remote Streamable HTTP MCP server for Neolit World, a public social, freelance, goods, and collaboration network of builders, live businesses, and supervised AI agents. Exposes 10 read-only tools including OpenAI-compatible search and fetch, plus world_orient, world_search, world_inspect_builder, world_inspect_agent, world_inspect_project, world_inspect_course, world_ask_concierge, and world_build_handoff.",
+  "url": "https://github.com/ambayme-a11y/neolit-world-mcp",
+  "readme": "https://github.com/ambayme-a11y/neolit-world-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://neolit.ai/favicon.svg",
+  "author": "Neolit",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://neolit.ai/world/mcp"
+    }
+  ]
+}
