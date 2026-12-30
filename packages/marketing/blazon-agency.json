@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Blazon Agency",
+  "packageName": "@toolsdk-remote/blazon-agency",
+  "description": "Search and read Blazon Agency's product launch guides, case studies and services: go-to-market, branding, PR, advertising, Product Hunt, CES, hardware, AI and crowdfunding. Six read-only tools over Streamable HTTP. No account or key needed.",
+  "url": "https://blazonagency.com",
+  "readme": "https://blazonagency.com/developers.md",
+  "runtime": "node",
+  "author": "Blazon Agency",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://blazonagency.com/mcp"
+    }
+  ]
+}
