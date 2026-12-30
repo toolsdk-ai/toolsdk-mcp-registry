@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Pilates Rehberi",
+  "packageName": "@toolsdk-remote/pilates-rehberi",
+  "description": "Pilates studio directory for Türkiye (pilatesrehberi.com): search studios by city, district, pilates type or name, read addresses, opening hours and contact details, check typical class prices in a city, and prepare a request to a studio as a link. Searching needs no account and is free.",
+  "url": "https://github.com/pilatesrehberi/pilates-mcp",
+  "readme": "https://www.pilatesrehberi.com/mcp",
+  "runtime": "node",
+  "logo": "https://www.pilatesrehberi.com/brand/icon-192.png",
+  "author": "Pilates Rehberi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pilatesrehberi.com/mcp"
+    }
+  ]
+}
