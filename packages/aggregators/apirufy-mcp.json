@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "ApiRufy",
+  "packageName": "@toolsdk-remote/apirufy-mcp",
+  "description": "Cloud Streamable HTTP MCP server providing 443 structured Russian e-commerce, finance, jobs, maps, business registry, and media endpoints across 218 services and 12 scoped packs in ~743 context tokens, with automated 152-FZ PII redaction and pay-per-success RUB billing.",
+  "url": "https://apirufy.ru/tools/mcp-config-builder",
+  "readme": "https://github.com/kiryazb/apirufy-mcp-examples#readme",
+  "runtime": "node",
+  "author": "ApiRufy",
+  "env": {
+    "APIRUFY_API_KEY": {
+      "description": "ApiRufy Bearer API key (100 RUB free trial credit on signup, no card required)",
+      "required": true,
+      "secret": true
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.apirufy.ru/mcp"
+    }
+  ]
+}
