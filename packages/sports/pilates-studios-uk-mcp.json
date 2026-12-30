@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Pilates Studios UK MCP",
+  "packageName": "@toolsdk-remote/pilates-studios-uk-mcp",
+  "description": "Find pilates studios in the UK by area and class type, see price ranges and prepare a request.",
+  "url": "https://pilatesstudios.uk/mcp",
+  "readme": "https://github.com/pilatesrehberi/pilates-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "author": "EDVİDO BİLİŞİM YAZILIM VE E-TİCARET AŞ",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pilatesstudios.uk/mcp"
+    }
+  ]
+}
