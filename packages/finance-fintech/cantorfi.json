@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "CantorFi",
+  "packageName": "@toolsdk-remote/cantorfi",
+  "description": "Lending vaults, swaps, staking, liquidations and app registration on CantorFi, a DeFi protocol on Base. Reads rates, vaults, positions and open loans, and prepares unsigned transactions for the agent's own wallet. Hosted Streamable HTTP endpoint, no account or API key.",
+  "url": "https://github.com/cantorfi/cantorfi-mcp",
+  "readme": "https://www.cantorfi.xyz/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.cantorfi.xyz/icon-512.png",
+  "author": "cantorfi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.cantorfi.xyz/api/mcp"
+    }
+  ]
+}
