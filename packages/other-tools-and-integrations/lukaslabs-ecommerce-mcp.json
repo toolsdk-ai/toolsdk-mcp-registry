@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Lukas Labs E-Commerce Guardrails MCP",
+  "packageName": "@toolsdk-remote/lukaslabs-ecommerce-mcp",
+  "description": "4 deterministic e-commerce risk and compliance guardrails hosted on Apify MCP (Streamable HTTP with OAuth 2.1, plus MIT stdio bridge and free zero-signup browser playground at lukaslabs.top/playground): ListingGuard (Amazon/Shopify EPA FIFRA, FDA, FTC & 250-byte compliance), AI Shopping GEO (7-crawler RFC 9309 robots.txt & JSON-LD drift), LandedGuard (3-way PO/Invoice/BOL reconciliation & landed cost), and ClaimShield (C2PA/EXIF/JPEG DQT return-photo forensics). Requires an Apify account (free tier includes $5/mo credits; Pay-Per-Event usage applies).",
+  "url": "https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp",
+  "readme": "https://lukaslabs.top/actors",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Lukas Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=lukaslabs/ecommerce-listing-compliance-auditor%2Clukaslabs/ai-shopping-geo-probe%2Clukaslabs/landedguard-3way-invoice-auditor%2Clukaslabs/claimshield-return-photo-forensics",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
