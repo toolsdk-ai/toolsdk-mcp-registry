@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "SearchApi Remote MCP",
+  "packageName": "@toolsdk-remote/searchapi",
+  "description": "Official hosted MCP server from SearchApi. Returns live results from search engines and marketplaces, with separate tools for each source, including Google Search, News, Maps, Shopping, Flights, Hotels and Scholar, plus Bing, YouTube and Amazon. Requires a SearchApi account and signs in with OAuth.",
+  "url": "https://github.com/SearchApi/searchapi-mcp",
+  "readme": "https://www.searchapi.io/integrations/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.searchapi.io/apple-touch-icon.png",
+  "author": "SearchApi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.searchapi.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
