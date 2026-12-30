@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Runmap",
+  "packageName": "@toolsdk-remote/runmap",
+  "description": "Hosted running route planner: loops by distance or time and runs to a place on real streets and paths, shown on a live map, with splits, water and toilets on the way, GPX and FIT files, plus running races and running shoes. Free, no key.",
+  "url": "https://github.com/bikingnetwork/runmap-mcp",
+  "readme": "https://runmap.app/mcp",
+  "logo": "https://runmap.app/icon-512.png",
+  "author": "Runmap",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://runmap.app/mcp"
+    }
+  ]
+}
