@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Idea Grasp MCP",
+  "packageName": "ideagrasp-mcp",
+  "description": "Hosted Streamable HTTP MCP server (https://app.ideagrasp.io/mcp) and MIT stdio bridge exposing 83 creative media tools across 20+ frontier models (Seedance 2.6, Kling 4.5, Google Veo 3.1, HappyWan, Grok Imagine 1.5, Nano Banana 3 transparent PNGs, HeyGen Avatar 6, Google Lyria 3.5 music, ElevenLabs voices, Whisper captions, and Tripo3D H3.1 GLB) with OAuth 2.1, upfront credit estimates, and scoped budget API keys. Official MCP Registry: io.github.ideagrasp/idea-grasp.",
+  "url": "https://github.com/ideagrasp/ideagrasp-mcp",
+  "readme": "https://ideagrasp.io/connect",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Idea Grasp",
+  "env": {
+    "IDEAGRASP_API_KEY": {
+      "description": "Optional API key (sk_... or igk_...) from https://ideagrasp.io/studio; leave blank to authenticate via browser OAuth 2.1",
+      "required": false
+    }
+  }
+}
