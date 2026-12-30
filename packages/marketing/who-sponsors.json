@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Who Sponsors",
+  "packageName": "@toolsdk-remote/who-sponsors",
+  "description": "Look up which brands sponsor which YouTube channels, with a link to each ad. Free, no key. It misses some ads.",
+  "url": "https://whosponsors.org/mcp-setup",
+  "readme": "https://whosponsors.org/mcp-setup",
+  "runtime": "node",
+  "logo": "https://whosponsors.org/favicon.svg",
+  "author": "Who Sponsors",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whosponsors.org/mcp"
+    }
+  ]
+}
