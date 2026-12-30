@@ -1,0 +1,13 @@
+{
+  "type": "mcp-server",
+  "name": "outprinted",
+  "packageName": "outprinted",
+  "description": "Local-first open-source parametric 3D CAD and 3D printing MCP server (stdio via `npx -y outprinted mcp`, macOS/Windows/Linux). Lets agents write editable build123d Python CAD with live parametric sliders, run MuJoCo physics and linear-elastic FEA checks, inspect multi-angle renders, slice with OrcaSlicer, and send prints to Bambu Lab printers. Official MCP Registry: io.github.outprinted/outprinted.",
+  "url": "https://github.com/outprinted/outprinted",
+  "readme": "https://outprinted.com/integrations",
+  "runtime": "node",
+  "binArgs": ["mcp"],
+  "license": "AGPL-3.0-only",
+  "author": "outprinted",
+  "env": {}
+}
