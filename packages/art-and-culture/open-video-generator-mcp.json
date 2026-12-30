@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "OpenVideoGenerator MCP Server",
+  "packageName": "@toolsdk-remote/open-video-generator-mcp",
+  "description": "Official MCP server for OpenVideoGenerator, a multi-engine AI video and image studio with 11 live video engines and 5 live image engines. Unauthenticated read-only tools (list_supported_engines, estimate_credit_cost, search_prompt_blueprints, get_pricing_overview) work over Streamable HTTP with no key; generate_video, get_video_status, and get_user_balance require a Bearer sk_... API key from https://openvideogenerator.com/settings/apikeys, or the local stdio bridge from GitHub. One-time $4.90 / 120 non-expiring credits (no subscription), 5 Cr Google sign-in welcome trial, and a shared 5/day 1K watermarked guest image preview pool on the web.",
+  "url": "https://github.com/zsthimself/open-video-generator-mcp",
+  "readme": "https://github.com/zsthimself/open-video-generator-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "OpenVideoGenerator",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://openvideogenerator.com/api/mcp"
+    }
+  ]
+}
