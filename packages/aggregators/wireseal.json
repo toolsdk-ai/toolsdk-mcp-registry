@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Wireseal",
+  "packageName": "@toolsdk-remote/wireseal",
+  "description": "Open-source AI API gateway and Streamable HTTP MCP server unifying recurring zero-card $0.00 AI providers and 0%-markup BYOK, with fail-closed :zdr, RAM-only :redact, :compact, Anti-StealC tool firewall, Ed25519 cryptographic receipts, and an RFC 6962 C2SP Merkle transparency log. Connects to the zero-auth documentation, live catalog, Observatory, and receipt verification endpoint without credentials; authenticated inference is available at https://api.wireseal.dev/mcp.",
+  "url": "https://github.com/arshiaxbt/wireseal",
+  "readme": "https://github.com/arshiaxbt/wireseal#readme",
+  "logo": "https://wireseal.dev/icon-512.png",
+  "runtime": "node",
+  "license": "AGPL-3.0-only",
+  "author": "arshiaxbt",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.wireseal.dev/docs/mcp"
+    }
+  ]
+}
