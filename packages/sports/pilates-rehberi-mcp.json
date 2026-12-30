@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Pilates Rehberi MCP",
+  "packageName": "@toolsdk-remote/pilates-rehberi-mcp",
+  "description": "Find pilates studios in Turkey by city, district and class type, see price ranges and prepare a request.",
+  "url": "https://www.pilatesrehberi.com/mcp",
+  "readme": "https://github.com/pilatesrehberi/pilates-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "author": "EDVİDO BİLİŞİM YAZILIM VE E-TİCARET AŞ",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pilatesrehberi.com/mcp"
+    }
+  ]
+}
