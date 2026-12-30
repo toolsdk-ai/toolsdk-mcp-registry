@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Glimpse",
+  "packageName": "@toolsdk-remote/glimpse",
+  "description": "Compare keywords, analyze seasonality, and track demand with Google Trends data and estimated absolute search volumes.",
+  "url": "https://github.com/meetglimpse/google-trends-mcp-server",
+  "readme": "https://meetglimpse.com/google-trends-mcp-server/",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.meetglimpse.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
