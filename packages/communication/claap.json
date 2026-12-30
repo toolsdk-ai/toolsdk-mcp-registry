@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Claap",
+  "packageName": "@toolsdk-remote/claap",
+  "description": "Official Claap server: search and read meeting recordings, transcripts, deals, companies, contacts and emails from your AI assistant, chart them, and update deals, contacts, views, folders and automations. Requires a Claap account with the Member or Admin role (OAuth).",
+  "url": "https://github.com/claap-app/claap-plugin",
+  "readme": "https://docs.claap.io/mcp/setup",
+  "logo": "https://raw.githubusercontent.com/claap-app/claap-plugin/main/assets/icon-400.png",
+  "author": "Claap",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.claap.io/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
