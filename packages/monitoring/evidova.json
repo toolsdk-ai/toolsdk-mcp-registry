@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Evidova",
+  "packageName": "@toolsdk-remote/evidova",
+  "description": "Official remote MCP server for Evidova, which monitors live AI agents. Read quality scores, failed rules and the conversations behind them. OAuth sign-in; an Evidova account is required and workspaces are by invitation.",
+  "url": "https://github.com/Evidova/mcp",
+  "readme": "https://evidova.com/docs/mcp",
+  "logo": "https://evidova.com/icon-maskable-512.png",
+  "runtime": "node",
+  "author": "Evidova",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.evidova.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
