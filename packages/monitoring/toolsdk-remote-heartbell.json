@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Heartbell",
+  "packageName": "@toolsdk-remote/heartbell",
+  "description": "Heartbeat checks (dead man's switch) for cron jobs and agent loops, timers (at a time, after a delay or on cron), a webhook inbox and ask-a-human questions, all read from one event inbox with long polling. Tools: heartbell_heartbeat, heartbell_schedule, heartbell_ask_human, heartbell_wait, heartbell_checks, heartbell_claim. No authentication required: the first tool call creates an anonymous account.",
+  "url": "https://github.com/jarbaslabs/heartbell",
+  "readme": "https://github.com/jarbaslabs/heartbell#readme",
+  "author": "Heartbell",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://heartbell.dev/mcp"
+    }
+  ]
+}
