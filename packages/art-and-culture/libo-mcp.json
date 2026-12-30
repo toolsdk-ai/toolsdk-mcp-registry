@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "Libo MCP",
+  "packageName": "libo-mcp",
+  "description": "Hosted Streamable HTTP MCP server (https://libo.libokang.com/mcp) for BaZi (Four Pillars), Zi Wei Dou Shu, Qi Men Dun Jia, and Liu Yao chart calculations with true solar time, saved readings, and OAuth 2.1 with PKCE. Official MCP Registry: com.libokang/mcp.",
+  "url": "https://github.com/AskKumptenchen/libo-mcp",
+  "readme": "https://github.com/AskKumptenchen/libo-mcp#readme",
+  "runtime": "remote",
+  "license": "MIT",
+  "author": "Libo"
+}
