@@ -1,0 +1,14 @@
+{
+  "type": "mcp-server",
+  "name": "Vibesmena MCP",
+  "packageName": "vibesmena-mcp",
+  "packageVersion": "1.1.0",
+  "description": "Zero-dependency read-only stdio MCP server for Vibesmena (@VibechangeBot): bilingual RU/EN search across 46 practical vibe-coding & pair-programming guides, Markdown mirrors, anonymized live community stats, and free Russian-speaking partner/mini-team matching info. Run via npx -y github:skarndb/vibesmena-mcp#v1.1.0 (no API key required).",
+  "url": "https://github.com/skarndb/vibesmena-mcp",
+  "readme": "https://github.com/skarndb/vibesmena-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://vibesmena.ru/apple-touch-icon.png",
+  "author": "skarndb",
+  "env": {}
+}
