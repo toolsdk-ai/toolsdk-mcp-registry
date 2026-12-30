@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Sjothr",
+  "packageName": "@toolsdk-remote/sjothr",
+  "description": "Start-up fundraising in USDC and credit cover on Sjothr, a debt capital market on Base. Reads campaigns, positions and risk portfolios, and prepares unsigned transactions to contribute, vote on each payment, claim a refund or cover a loan with the agent's own wallet. Hosted Streamable HTTP endpoint, no account or API key.",
+  "url": "https://sjothr.xyz/developers",
+  "readme": "https://sjothr.xyz/developers",
+  "runtime": "node",
+  "logo": "https://sjothr.xyz/icon-512.png",
+  "author": "sjothr",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sjothr.xyz/api/mcp"
+    }
+  ]
+}
