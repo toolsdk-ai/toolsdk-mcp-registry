@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Elma MCP",
+  "packageName": "@toolsdk-remote/elma-mcp",
+  "description": "Hosted proprietary MCP server for Elma email, with 14 tools for templates, segments, workflows, campaign drafts, domains, webhooks, test emails and delivery tracking. Requires an Elma project API key sent as a Bearer token; there is no unauthenticated access.",
+  "url": "https://elma.sh",
+  "readme": "https://elma.sh/docs#mcp",
+  "runtime": "node",
+  "license": "Proprietary",
+  "author": "Elma",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.elma.sh/mcp"
+    }
+  ]
+}
