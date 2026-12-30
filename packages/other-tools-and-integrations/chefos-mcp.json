@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "ChefOS",
+  "packageName": "@toolsdk-remote/chefos-mcp",
+  "description": "Hosted ChefOS MCP server for restaurant operations. Ask about sales, inventory, recipe costs, purchasing, waste and counts; drafts purchase orders only where the organization allows it. Requires a ChefOS account.",
+  "readme": "https://usechefos.com/mcp-server",
+  "logo": "https://usechefos.com/icon-512.png",
+  "author": "ChefOS",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.chefos.us/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
