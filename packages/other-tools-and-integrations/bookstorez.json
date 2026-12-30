@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Bookstorez",
+  "packageName": "@toolsdk-remote/bookstorez",
+  "description": "Hosted server for Bookstorez, a marketplace for ebooks, guides and printables. Write an ebook with your AI, get it back as a designed PDF with a cover, and have it waiting as a draft in your own shop. Sign in with OAuth; a free Bookstorez shop is needed.",
+  "url": "https://github.com/Harber-Glaves/bookstorez",
+  "readme": "https://github.com/Harber-Glaves/bookstorez#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Bookstorez",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bookstorez.io/api/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["shop"]
+      }
+    }
+  ]
+}
