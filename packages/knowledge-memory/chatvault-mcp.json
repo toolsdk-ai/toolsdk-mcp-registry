@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "ChatVault",
+  "packageName": "chatvault-mcp",
+  "description": "Local-first AI chat archive and read-only stdio MCP memory server across 26 AI coding and chat tools (Claude Code, Codex CLI, Cursor, Gemini CLI, Antigravity, ChatGPT, Claude, DeepSeek, Qwen, Kimi, and more). Powered by bundled SQLite FTS5 with CJK/English tokenization, progressive outline/window retrieval, and optional --redact-secrets output masking. 5 read-only tools (vault_stats, vault_search, vault_list_conversations, vault_get_conversation_outline, vault_get_conversation), 2 opt-in write tools (--allow-write), and 3 resources. MIT npm launcher for ChatVault Desktop; Official MCP Registry: io.github.zlfyuan/chatvault.",
+  "url": "https://github.com/zlfyuan/en_chat_vault_release_repo",
+  "readme": "https://github.com/zlfyuan/en_chat_vault_release_repo#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://chatvault.luochajie.com/assets/favicon-32.png",
+  "author": "zlfyuan",
+  "binArgs": ["--redact-secrets"],
+  "env": {
+    "CHATVAULT_DB": {
+      "description": "Optional custom path to vault.db (defaults to the ChatVault Desktop database location)",
+      "required": false
+    },
+    "CHATVAULT_MCP_BIN": {
+      "description": "Optional explicit path to the native chatvault-mcp binary bundled with ChatVault Desktop",
+      "required": false
+    }
+  }
+}
