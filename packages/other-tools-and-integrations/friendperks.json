@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "FriendPerks: Referral Offers",
+  "packageName": "@toolsdk-remote/friendperks",
+  "description": "Free, read-only lookup of new-customer referral offers for brands such as Rakuten, Eight Sleep and Lovesac, with the conditions, payout timing and what the referrer earns. Tools: find_referral_offer, list_referral_offers. No authentication.",
+  "readme": "https://friendperks.com/ai",
+  "logo": "https://friendperks.com/icon.svg",
+  "runtime": "node",
+  "author": "FriendPerks",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://friendperks.com/mcp"
+    }
+  ]
+}
