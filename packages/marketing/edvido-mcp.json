@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Edvido MCP",
+  "packageName": "@toolsdk-remote/edvido-mcp",
+  "description": "Search verified digital agencies by service and city, compare them side by side, and prepare a project request.",
+  "url": "https://www.edvido.com/mcp",
+  "readme": "https://github.com/Edvido/edvido-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "author": "EDVİDO BİLİŞİM YAZILIM VE E-TİCARET AŞ",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.edvido.com/mcp"
+    }
+  ]
+}
