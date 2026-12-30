@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "QuSou Telegram Search",
+  "packageName": "@toolsdk-remote/qusou-telegram-mcp",
+  "description": "Read-only MCP server (20 tools) for searching 746K+ public Telegram channels and 87M+ posts without login, with SimHash spam deduplication, crypto wallet safety lookups, and 1,000 free calls/IP/day.",
+  "url": "https://github.com/wygogogo19/qusou-mcp-cli",
+  "readme": "https://github.com/wygogogo19/qusou-mcp-cli#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "QuSou",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://qusou.app/mcp"
+    }
+  ]
+}
