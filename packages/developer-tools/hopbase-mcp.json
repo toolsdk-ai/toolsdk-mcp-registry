@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "HopBase AI Gateway MCP",
+  "packageName": "@toolsdk-remote/hopbase-mcp",
+  "description": "Official read-only Streamable HTTP MCP server for the HopBase AI Gateway (com.hop-base/mcp). Exposes 6 key-scoped tools (list_models, get_model_limits, search_docs, get_balance, get_key_info, get_usage) across 160+ text, coding, image, video, and speech models. Handshake and tools/list work without auth; tool calls authenticate via Bearer HOPBASE_API_KEY.",
+  "url": "https://github.com/HopBase-AI/hopbase-mcp",
+  "readme": "https://github.com/HopBase-AI/hopbase-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "HopBase",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.hop-base.com/mcp"
+    }
+  ]
+}
