@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "OpenApps",
+  "packageName": "@toolsdk-remote/openapps",
+  "description": "Charts, launches, featuring and MCP tools across the ChatGPT, Claude, Grok Build, Grok Bot, Perplexity and Muse app stores, from OpenApps data. No account needed.",
+  "url": "https://github.com/theopenapps/openapps-mcp",
+  "readme": "https://theopenapps.com/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://theopenapps.com/icon-512.png",
+  "author": "The Open Apps, Inc.",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://theopenapps.com/mcp/directory"
+    }
+  ]
+}
