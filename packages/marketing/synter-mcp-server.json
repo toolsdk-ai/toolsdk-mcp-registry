@@ -1,0 +1,11 @@
+{
+  "type": "mcp-server",
+  "name": "Synter MCP Server",
+  "packageName": "synter-mcp-server",
+  "description": "Hosted Streamable HTTP and open-source MCP server (https://mcp.synterai.com/mcp) covering 30+ advertising platforms (Google Ads, Meta, LinkedIn, Microsoft, Reddit, TikTok, X, Amazon, StackAdapt, SA360, DV360) plus GA4, Google Search Console, Shopify, and CRMs with OAuth 2.1 + PKCE and read-only audit mode.",
+  "url": "https://github.com/Synter-Media-AI/mcp-server",
+  "readme": "https://github.com/Synter-Media-AI/mcp-server#readme",
+  "runtime": "remote",
+  "license": "MIT",
+  "author": "Synter Media AI"
+}
