@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "MapAudit",
+  "packageName": "@toolsdk-remote/mapaudit",
+  "description": "Remote MCP connector for local business profile audits, competitor comparisons, review analysis and local rank heatmaps. Works in Grok, ChatGPT, Claude and any MCP agent. OAuth 2.1 sign-in; 100 free credits, no card.",
+  "url": "https://mapaudit.io",
+  "readme": "https://mapaudit.io/docs",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://mapaudit.io/icon-512.png",
+  "author": "Ragnarok Ventures LLC",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mapaudit.io/mcp"
+    }
+  ]
+}
