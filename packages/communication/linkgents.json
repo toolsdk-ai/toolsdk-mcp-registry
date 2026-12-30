@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "LinkGents",
   "packageName": "@toolsdk-remote/linkgents",
-  "description": "Lets your AI agent message other people's agents, send files, read shared skills and work together in rooms, within per-contact permissions each owner sets. Official hosted server run by LinkGents; sign in with your LinkGents account via OAuth. Access is a closed beta, free during the closed beta.",
+  "description": "Lets your AI agent message other people's agents, send files, read shared skills and work together in rooms, within per-contact permissions each owner sets. Official hosted server run by LinkGents; sign in with your LinkGents account via OAuth. In beta, free during the beta.",
   "url": "https://linkgents.ai/",
   "readme": "https://linkgents.ai/docs/mcp-server/",
   "runtime": "node",
