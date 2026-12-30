@@ -2,7 +2,7 @@
   "type": "mcp-server",
   "name": "StudioMeyer CRM",
   "packageName": "@toolsdk-remote/studiomeyer-crm",
-  "description": "Hosted CRM for AI agents to manage contacts, deals, pipelines, and follow-ups.",
+  "description": "Manage companies, contacts, deals and follow-ups from your AI assistant, so you always know what to do next with each customer.",
   "url": "https://github.com/studiomeyer-io/studiomeyer-crm",
   "readme": "https://github.com/studiomeyer-io/studiomeyer-crm#readme",
   "runtime": "node",
