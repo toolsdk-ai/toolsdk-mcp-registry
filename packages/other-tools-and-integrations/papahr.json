@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "PapaHR",
+  "packageName": "@toolsdk-remote/papahr",
+  "description": "Answers questions about a company's team from PapaHR: people, time off, probation endings, hiring, surveys, goals and pending approvals. OAuth sign-in; requires PapaHR Pro.",
+  "url": "https://papahr.com/en/hr-ai-assistant",
+  "readme": "https://papahr.com/en/hr-ai-assistant",
+  "runtime": "node",
+  "logo": "https://papahr.com/favicon/apple-touch-icon.png",
+  "author": "PapaHR",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://papahr.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["read"]
+      }
+    }
+  ]
+}
