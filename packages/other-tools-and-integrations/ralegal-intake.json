@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "RA Legal Intake",
+  "packageName": "@toolsdk-remote/ralegal-intake",
+  "description": "Turkish citizenship by investment enquiries to an Istanbul law firm, with documents shared through a one-time secure link outside the chat. Includes Ra Legal's calculators.",
+  "url": "https://ralegal.com.tr",
+  "readme": "https://github.com/Ralegal/ralegal-mcp-npm#readme",
+  "author": "Ra Legal",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://intake.ralegal.com.tr/mcp"
+    }
+  ]
+}
