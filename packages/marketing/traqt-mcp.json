@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "TraqtMCP",
+  "packageName": "@traqt/mcp",
+  "description": "Open-core mobile app marketing MCP server & CLI: 3 offline iOS/Google Play ASO & App Review pre-flight validators, 4 free public App Store audit & competitor review mining tools, and 5 optional Traqt Studio draft tools.",
+  "url": "https://github.com/traqt/TraqtMCP",
+  "readme": "https://traqt.net/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Traqt",
+  "env": {
+    "TRAQT_API_KEY": {
+      "description": "Optional scoped Bearer API key (traqt_mcp_...) from https://traqt.net/mcp to unlock 5 workspace write tools.",
+      "required": false
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://traqt.net/api/mcp"
+    }
+  ]
+}
