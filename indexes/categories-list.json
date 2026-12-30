@@ -706,7 +706,11 @@
       "sealedin-mcp",
       "x-apikey-mcp",
       "@toolsdk-remote/nucmesh-gateway",
-      "@toolsdk-remote/zambo"
+      "@toolsdk-remote/zambo",
+      "@toolsdk-remote/aimlapi",
+      "@toolsdk-remote/apirufy-mcp",
+      "@toolsdk-remote/stellarfirm",
+      "@toolsdk-remote/wireseal"
     ]
   },
   "art-and-culture": {
@@ -949,7 +953,10 @@
       "fatedial-bazi-mcp",
       "ghcr.io/athrunchen/ainestra-multimodal-mcp",
       "@toolsdk-remote/haryai",
-      "@toolsdk-remote/openbroll"
+      "@toolsdk-remote/openbroll",
+      "@toolsdk-remote/kidvoice-mcp",
+      "ideagrasp-mcp",
+      "renderzy-mcp-server"
     ]
   },
   "browser-automation": {
@@ -1145,7 +1152,8 @@
       "@toolsdk-remote/browserlol",
       "@toolsdk-remote/staticbox",
       "computer-use-mini",
-      "noca-desktop-mcp"
+      "noca-desktop-mcp",
+      "@toolsdk-remote/firecrawl-mcp"
     ]
   },
   "cloud-platforms": {
@@ -1336,7 +1344,9 @@
       "eu-data-act-portability-mcp",
       "wrangler-local-mcp",
       "compute-on-demand",
-      "motsell-vps-catalog-mcp"
+      "motsell-vps-catalog-mcp",
+      "@toolsdk-remote/getnamedot",
+      "@toolsdk-remote/zapx-mcp"
     ]
   },
   "code-execution": {
@@ -1945,7 +1955,10 @@
       "@toolsdk-remote/doffice",
       "@toolsdk-remote/donezo-inbox",
       "@toolsdk-remote/gramcrew",
-      "@toolsdk-remote/mailmanapi"
+      "@toolsdk-remote/mailmanapi",
+      "@toolsdk-remote/agent-rsvp",
+      "@toolsdk-remote/chatapi-wechat-mcp",
+      "@toolsdk-remote/claap"
     ]
   },
   "customer-data-platforms": {
@@ -2353,7 +2366,8 @@
       "@toolsdk-remote/fieldgrid",
       "@toolsdk-remote/neuramance-buildoutpulse",
       "@toolsdk-remote/neuramance-erate",
-      "@toolsdk-remote/vimplement-mcp-toolkit"
+      "@toolsdk-remote/vimplement-mcp-toolkit",
+      "@toolsdk-remote/deep-data"
     ]
   },
   "developer-tools": {
@@ -2813,7 +2827,6 @@
       "@toolsdk-remote/creator-desk-machine-products",
       "@toolsdk-remote/ollav",
       "@mishafyi/opendesign-mcp",
-      "@toolsdk-remote/codesignflo",
       "@toolsdk-remote/dns-lookup-mcp",
       "@toolsdk-remote/kite",
       "a11ied",
@@ -2887,7 +2900,12 @@
       "@toolsdk-remote/locafact-render",
       "@toolsdk-remote/neuramance-accesstag",
       "@toolsdk-remote/scratchdb",
-      "@toolsdk-remote/snapp"
+      "@toolsdk-remote/snapp",
+      "@codesignflo/cli",
+      "@maxoperf/miniperf",
+      "@toolsdk-remote/agentfirmware",
+      "@toolsdk-remote/favicontools",
+      "@toolsdk-remote/hopbase-mcp"
     ]
   },
   "data-science-tools": {
@@ -3006,7 +3024,8 @@
       "@toolsdk-remote/humanoids",
       "@toolsdk-remote/magent",
       "@toolsdk-remote/overseas-salary-mcp",
-      "origin-mcp"
+      "origin-mcp",
+      "@toolsdk-remote/labweave"
     ]
   },
   "embedded-system": {
@@ -3076,7 +3095,7 @@
       "eda-agent",
       "usb-rea",
       "@toolsdk-remote/robopartpicker",
-      "@toolsdk-remote/solderwright"
+      "@toolsdk-remote/circuitrecall"
     ]
   },
   "file-systems": {
@@ -3769,7 +3788,19 @@
       "@toolsdk-remote/trifecta-signals",
       "@toolsdk-remote/vatnumberapi",
       "@toolsdk-remote/ygift",
-      "klinepic-mcp-server"
+      "klinepic-mcp-server",
+      "@toolsdk-remote/analogues-market-research",
+      "@toolsdk-remote/cantorfi",
+      "@toolsdk-remote/chinatsushita-oecd-tax-carf-crs-validator",
+      "@toolsdk-remote/ftw-ag",
+      "@toolsdk-remote/global-b2b-compliance-mcp",
+      "@toolsdk-remote/octobooks",
+      "@toolsdk-remote/secbot",
+      "@toolsdk-remote/sjothr",
+      "@toolsdk-remote/vitela",
+      "dutymeter-mcp-server",
+      "mirtung-b2b-intel-mcp",
+      "neuramance-trading-mcp"
     ]
   },
   "gaming": {
@@ -3850,7 +3881,9 @@
       "@toolsdk-remote/dreamboard-studio",
       "@toolsdk-remote/kamea-mcp",
       "@toolsdk-remote/pulado-arcade-studio",
-      "branching-story-mcp"
+      "branching-story-mcp",
+      "@toolsdk-remote/maako",
+      "@toolsdk-remote/tenno-ledger"
     ]
   },
   "knowledge-memory": {
@@ -4153,7 +4186,8 @@
       "neocore-memory",
       "the-eye-citation-mcp",
       "@toolsdk-remote/graf-mcp",
-      "@toolsdk-remote/memoryrouter"
+      "@toolsdk-remote/memoryrouter",
+      "@toolsdk-remote/kylrix"
     ]
   },
   "location-services": {
@@ -4692,7 +4726,24 @@
       "@toolsdk-remote/schedulepost",
       "@toolsdk-remote/stepthrough-saas-directory",
       "@toolsdk-remote/videofy",
-      "threadfox-lite"
+      "threadfox-lite",
+      "@toolsdk-remote/blazon-agency",
+      "@toolsdk-remote/contentstudio-mcp",
+      "@toolsdk-remote/daftipul-gtm-rag-mcp",
+      "@toolsdk-remote/dijitalajanslar-mcp",
+      "@toolsdk-remote/edvido",
+      "@toolsdk-remote/edvido-mcp",
+      "@toolsdk-remote/everpop-mcp",
+      "@toolsdk-remote/launchyay",
+      "@toolsdk-remote/liveshoply-mcp",
+      "@toolsdk-remote/mapaudit",
+      "@toolsdk-remote/paidwork-ads-mcp",
+      "@toolsdk-remote/pilot-by-braike",
+      "@toolsdk-remote/plinda",
+      "@toolsdk-remote/postspan",
+      "@toolsdk-remote/rankinpublic",
+      "@toolsdk-remote/rentshelf-mcp",
+      "mirtung-seo-media-mcp"
     ]
   },
   "monitoring": {
@@ -4801,7 +4852,8 @@
       "ghcr.io/athrunchen/prompt-cache-radar",
       "github:xiaomo945/saas-pricing-ai-credit-monitor-mcp",
       "@toolsdk-remote/12happy-check",
-      "@toolsdk-remote/amonit"
+      "@toolsdk-remote/amonit",
+      "@toolsdk-remote/evidova"
     ]
   },
   "search-data-extraction": {
@@ -5320,7 +5372,6 @@
       "@toolsdk-remote/neverapply",
       "@toolsdk-remote/nicelydone",
       "@toolsdk-remote/perceptlayer",
-      "@toolsdk-remote/prooffetch",
       "@toolsdk-remote/quant-agent-shop",
       "@toolsdk-remote/recall-kitchen",
       "@toolsdk-remote/scoopkit-mcp",
@@ -5736,7 +5787,13 @@
       "@toolsdk-remote/transcriptfeed",
       "@toolsdk-remote/upvotepulse",
       "@toolsdk-remote/who-pays-agents",
-      "@toolsdk-remote/zapit"
+      "@toolsdk-remote/zapit",
+      "@toolsdk-remote/altworthy",
+      "@toolsdk-remote/citecheck-poly-mcp",
+      "@toolsdk-remote/marketscope-mcp",
+      "@toolsdk-remote/ohld-telegram-ai-search",
+      "@toolsdk-remote/wenxianji-leads-mcp",
+      "mirtung-growth-sales-mcp"
     ]
   },
   "security": {
@@ -5979,7 +6036,11 @@
       "@toolsdk-remote/ext-radar",
       "@toolsdk-remote/fixlane",
       "@toolsdk-remote/neuramance-verify",
-      "@toolsdk-remote/northfield-compliance"
+      "@toolsdk-remote/northfield-compliance",
+      "@toolsdk-remote/chinatsushita-hl7-ccda-hipaa-deid-mcp",
+      "@toolsdk-remote/jev-moderation-gate-mcp",
+      "@toolsdk-remote/lukaslabs-vibe-security-mcp",
+      "neuramance-verify-mcp"
     ]
   },
   "sports": {
@@ -6024,7 +6085,15 @@
       "@toolsdk-remote/educatedbets",
       "@toolsdk-remote/longevity-world-cup",
       "@toolsdk-remote/prognosx-mcp",
-      "@toolsdk-remote/sportsdatahq"
+      "@toolsdk-remote/sportsdatahq",
+      "@toolsdk-remote/biking-network-bikes",
+      "@toolsdk-remote/biking-network-races",
+      "@toolsdk-remote/biking-network-routes",
+      "@toolsdk-remote/pilates-rehberi",
+      "@toolsdk-remote/pilates-rehberi-mcp",
+      "@toolsdk-remote/pilates-studios-uk-mcp",
+      "@toolsdk-remote/runmap",
+      "esports-odds-mcp"
     ]
   },
   "support-service-management": {
@@ -6149,7 +6218,8 @@
       "@toolsdk-remote/anylocale",
       "@toolsdk-remote/korean-romanize",
       "@toolsdk-remote/videotranslator-mcp",
-      "@toolsdk-remote/morsekit"
+      "@toolsdk-remote/morsekit",
+      "mangatranslate-mcp"
     ]
   },
   "travel-transportation": {
@@ -6265,7 +6335,10 @@
       "@toolsdk-remote/travelkit-mcp",
       "@toolsdk-remote/underbook",
       "@toolsdk-remote/worldtrainmap",
-      "vehicleimagery-mcp"
+      "vehicleimagery-mcp",
+      "@toolsdk-remote/fluxchain-mcp",
+      "@toolsdk-remote/lens-and-vows",
+      "flight-miles-geodesic"
     ]
   },
   "version-control": {
@@ -7376,7 +7449,17 @@
       "@toolsdk-remote/label-docuforge-mcp",
       "@toolsdk-remote/oyen-homes",
       "@toolsdk-remote/topvacaturebank",
-      "@toolsdk-remote/us-cpsc-fda-recall-mcp"
+      "@toolsdk-remote/us-cpsc-fda-recall-mcp",
+      "@toolsdk-remote/agencyx",
+      "@toolsdk-remote/autovella",
+      "@toolsdk-remote/bookstorez",
+      "@toolsdk-remote/chefos-mcp",
+      "@toolsdk-remote/cpsc-labscope-cas-mcp",
+      "@toolsdk-remote/crewforce",
+      "@toolsdk-remote/lukaslabs-ecommerce-mcp",
+      "@toolsdk-remote/mybx",
+      "outprinted",
+      "porelab-inci-mcp-server"
     ]
   }
 }

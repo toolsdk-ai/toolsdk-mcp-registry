@@ -11,7 +11,7 @@ Structured JSON, STDIO and Streamable HTTP, with built-in Sandbox and OAuth 2.1 
 
 [![npm version](https://img.shields.io/npm/v/@toolsdk.ai/registry.svg?style=flat-square)](https://www.npmjs.com/package/@toolsdk.ai/registry)
 [![Build status](https://img.shields.io/github/actions/workflow/status/toolsdk-ai/toolsdk-mcp-registry/test.yaml?style=flat-square&label=build)](https://github.com/toolsdk-ai/toolsdk-mcp-registry/actions/workflows/test.yaml)
-[![MCP servers](https://img.shields.io/badge/MCP_servers-7110-0078D4?style=flat-square)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/)
+[![MCP servers](https://img.shields.io/badge/MCP_servers-7193-0078D4?style=flat-square)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-239B56?style=flat-square)](./LICENSE)
 [![ToolSDK MCP Community](https://badges.toolsdk.ai/badge/toolsdk-mcp-registry)](https://github.com/toolsdk-ai/toolsdk-mcp-badges)
 [![Listed on SubmitMCP](https://img.shields.io/badge/SubmitMCP-Listed-2563eb?style=flat-square)](https://submitmcp.com/#lists)
@@ -171,7 +171,7 @@ Use the public JSON endpoint above when you prefer to fetch the catalog directly
 
 ## Capabilities & Architecture
 
-- **Structured Registry** - 7110 MCP servers organized by category, with reusable JSON configurations and tool metadata.
+- **Structured Registry** - 7193 MCP servers organized by category, with reusable JSON configurations and tool metadata.
 - **Federated Discovery** - Search local private entries and the official MCP Registry.
 - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP endpoint.
 - **Sandbox Execution** - Isolated API tool execution with Sandock, Daytona, and E2B.
@@ -231,7 +231,7 @@ to keep it handy and help other developers find it.
 
 ## MCP Servers Directory
 
-**7110 MCP servers for AI agents, integrations, and automation.**
+**7193 MCP servers for AI agents, integrations, and automation.**
 
 [Search the catalog](https://toolsdk-ai.github.io/toolsdk-mcp-registry/) &middot;
 [Browse the complete list](./docs/ALL-MCP-SERVERS.md) &middot;
@@ -440,7 +440,7 @@ Tools for browsing, scraping, and automating web content in AI-compatible format
 - [✅ exa-mcp-server](https://github.com/exa-labs/exa-mcp-server): A Model Context Protocol (MCP) server lets AI assistants like Claude use the Exa AI Search API for web searches. This setup allows AI models to get real-time web information in a safe and controlled way.  (6 tools) (node)
 - [✅ fetch-mcp](https://github.com/egoist/fetch-mcp): Fetches web content and YouTube video transcripts, converting HTML to Markdown and extracting timestamps for reference in conversations.  (2 tools) (node)
 - [✅ fetcher-mcp](https://github.com/jae-jae/fetcher-mcp): Fetches and extracts web content using Playwright's headless browser capabilities, delivering clean, readable content from JavaScript-heavy websites in HTML or Markdown format for research and information gathering.  (2 tools) (node)
-- [✅ firecrawl-mcp](https://github.com/mendableai/firecrawl-mcp-server): Integration with FireCrawl to provide advanced web scraping capabilities for extracting structured data from complex websites.  (8 tools) (node)
+- [✅ firecrawl-mcp](https://github.com/firecrawl/firecrawl-mcp-server): Access web data with Firecrawl (Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor) into Markdown or structured JSON, plus data providers in Firecrawl Alexandria (https://alexandria.firecrawl.dev/categories/developer).  (8 tools) (node)
 - [✅ gologin-mcp](https://github.com/gologinapp/gologin-mcp): Manage your GoLogin browser profiles and automation directly through AI conversations. This MCP server connects to the GoLogin API, letting you create, configure, and control browser profiles using natural language.  (59 tools) (node)
 - [✅ hyper-mcp-browser](https://github.com/bigsweetpotatostudio/hyper-mcp-browser): Enables web browsing capabilities through Puppeteer and Chrome, allowing navigation, content extraction, and interaction with websites for scraping, analysis, and automated testing workflows.  (2 tools) (node)
 - [✅ hyperbrowser-mcp](https://github.com/hyperbrowserai/mcp): Enables web browsing capabilities through tools for content extraction, link following, and browser automation with customizable parameters for scraping, data collection, and web crawling tasks.  (10 tools) (node)
@@ -590,7 +590,7 @@ Connect with messaging platforms to manage chats and interact with team tools.
 - [✅ gmail-mcp](https://github.com/vinayak-mehta/gmail-mcp): Integrates with Gmail to enable email search, retrieval, and interaction for natural language-driven email management and analysis tasks.  (6 tools) (python)
 - [✅ mcp-clickup](https://github.com/mikah13/mcp-clickup): Integrates with ClickUp's API to enable task management, team collaboration, and workflow automation for AI-driven project management and reporting.  (4 tools) (node)
 - [✅ mcp-fleur](https://github.com/fleuristes/fleur-mcp): Integrates with the Fleur application to enable direct access to external apps like Gmail, Linear, and Slack without leaving the chat interface through platform-specific launch methods for macOS and Windows.  (2 tools) (python)
-- [✅ mcp-mailtrap](https://github.com/railsware/mailtrap-mcp): Enables sending transactional emails through the Mailtrap Email API.  (1 tools) (node)
+- [✅ mcp-mailtrap](https://github.com/mailtrap/mailtrap-mcp): Official Mailtrap MCP server. Send transactional and bulk email, manage templates, contacts, domains, webhooks and suppressions, and search email logs and sending stats.  (1 tools) (node)
 - [✅ mcp-server-email](https://github.com/shy2593666979/mcp-server-email): Enables language models to compose and send emails with attachments through SMTP servers, supporting multiple providers and secure transmission for automated email workflows.  (2 tools) (python)
 - [✅ mcp-wechat-moments](https://github.com/geminiwen/mcp-wechat-moments): Enables publishing content to WeChat Moments on macOS through AppleScript automation and mouse event emulation, providing a server interface for social media management workflows.  (1 tools) (python)
 - [✅ ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp): Enables sending push notifications through the ntfy service with customizable titles, summaries, priority levels, and tags for alerting users about completed tasks or status updates.  (2 tools) (node)
