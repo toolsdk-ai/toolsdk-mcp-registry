@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Biking Network Bikes",
+  "packageName": "@toolsdk-remote/biking-network-bikes",
+  "description": "Hosted catalogue of current bikes, size by size: geometry, size-specific parts, frame size by rider height, open recalls and torque values from the makers' manuals. Free, no key.",
+  "url": "https://github.com/bikingnetwork/biking-network-mcp",
+  "readme": "https://biking.network/mcp/bikes",
+  "logo": "https://biking.network/og/logo.png",
+  "author": "Biking Network",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biking.network/mcp/bikes"
+    }
+  ]
+}

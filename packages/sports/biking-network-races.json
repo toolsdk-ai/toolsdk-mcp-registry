@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Biking Network Races",
+  "packageName": "@toolsdk-remote/biking-network-races",
+  "description": "Hosted search of bike races and triathlons worldwide: find and compare races by place, date and climbing, read each course and climb, and estimate finish time and gearing. Free, no key.",
+  "url": "https://github.com/bikingnetwork/biking-network-mcp",
+  "readme": "https://biking.network/mcp/races",
+  "logo": "https://biking.network/og/logo.png",
+  "author": "Biking Network",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biking.network/mcp/races"
+    }
+  ]
+}

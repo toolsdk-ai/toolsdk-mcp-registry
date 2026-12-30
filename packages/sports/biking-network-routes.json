@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Biking Network Routes",
+  "packageName": "@toolsdk-remote/biking-network-routes",
+  "description": "Hosted cycling route planner: loops, point to point routes and multi-day tours on real roads, shown on a live map, with surface and climb analysis, water and places to sleep on the way, and GPX, TCX and FIT files. Free, no key.",
+  "url": "https://github.com/bikingnetwork/biking-network-mcp",
+  "readme": "https://biking.network/mcp/routes",
+  "logo": "https://biking.network/og/logo.png",
+  "author": "Biking Network",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://biking.network/mcp/routes"
+    }
+  ]
+}
