@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SCOUT MCP",
+  "packageName": "@toolsdk-remote/scout-mcp",
+  "description": "Adversarial North American buyer research MCP server for AI coding agents — instant URL/pricing roasts, forced-choice A/B showdowns, buyer interrogation, and pre-deploy git diff buyer audits (SHIP IT / ITERATE / BLOCK MERGE). Zero-API-key free sandbox.",
+  "url": "https://github.com/anzy-renlab-ai/scout-mcp",
+  "readme": "https://scout.renlab.ai/agents",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "RENLAB",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://scout.renlab.ai/mcp"
+    }
+  ]
+}
