@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "DafTipul GTM & RAG MCP",
+  "packageName": "@toolsdk-remote/daftipul-gtm-rag-mcp",
+  "description": "Remote MCP server + 5 pay-per-use Apify Actors for GTM and RAG data: Shopify/WooCommerce store leads, B2B contact & tech-stack enrichment, ATS hiring-intent signals, and PDF/website to RAG-ready Markdown. Sign in with your own Apify account (OAuth or API token); Actor runs are billed pay-per-event.",
+  "url": "https://github.com/omeir831/appify-gtm",
+  "readme": "https://github.com/omeir831/appify-gtm#apify-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "daftipul_studio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=daftipul_studio/shopify-woocommerce-store-leads-live,daftipul_studio/b2b-website-contact-tech-enricher,daftipul_studio/multi-ats-career-jobs-hiring-intent,daftipul_studio/pdf-to-markdown-rag-extractor,daftipul_studio/fast-website-markdown-rag-crawler",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
