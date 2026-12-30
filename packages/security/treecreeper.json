@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Treecreeper",
+  "packageName": "@toolsdk-remote/treecreeper",
+  "description": "Hosted read-only MCP server for the Treecreeper record: the dated change history of public agent skills and of MCP servers in the official MCP registry. Three tools (search_record, skill_history, server_history) show when a component was first recorded, when it was last checked and what has changed since. No sign-in.",
+  "url": "https://github.com/treecreeper-dev/check",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "Treecreeper",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.treecreeper.dev/mcp"
+    }
+  ]
+}
