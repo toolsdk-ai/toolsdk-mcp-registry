@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "KidVoice AI Child Voice Generator",
+  "packageName": "@toolsdk-remote/kidvoice-mcp",
+  "description": "Official hosted Streamable HTTP MCP server (https://kid-voices-ai.com/api/mcp) for KidVoice AI child and character voice generation. Exposes 5 tools: keyless public list_voices (133 voices including 71 curated youth voices with preview_url samples), list_my_voices, get_balance, generate_speech (44.1kHz WAV/MP3 with inline emotion cues and auto_tag), and generate_dialogue (up to 20-turn merged continuous WAV dialogues). Official MCP Registry: com.kid-voices-ai/kidvoice.",
+  "url": "https://github.com/hardwellzhi/kidvoice-mcp",
+  "readme": "https://github.com/hardwellzhi/kidvoice-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "KidVoice",
+  "logo": "https://kid-voices-ai.com/icons/icon-512x512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kid-voices-ai.com/api/mcp"
+    }
+  ]
+}
