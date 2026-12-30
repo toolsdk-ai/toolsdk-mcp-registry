@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Działkopedia",
+  "packageName": "@toolsdk-remote/dzialkopedia-mcp",
+  "description": "Remote Streamable HTTP MCP server for Polish land plot (działka) notarial deed prices (GUGiK RCN), 1 km surroundings, POG 2026 zoning status, parcel finder, affordable gmina search, and purchase cost calculations.",
+  "url": "https://github.com/Dzialkopedia/dzialkopedia-mcp",
+  "readme": "https://github.com/Dzialkopedia/dzialkopedia-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Działkopedia",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dzialkopedia.pl/mcp"
+    }
+  ]
+}
