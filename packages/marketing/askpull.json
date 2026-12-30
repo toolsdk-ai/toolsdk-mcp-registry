@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "AskPull",
+  "packageName": "@toolsdk-remote/askpull",
+  "description": "Hosted MCP server that asks AI platforms a question and returns their answers with sources, citations and search queries: Doubao, DeepSeek, Yuanbao, Qwen, Kimi, ERNIE, ChatGPT, Gemini, Perplexity, Google AI Overviews and more. Also reports how often a brand is mentioned or a site is cited and repeats questions daily or weekly. Listing endpoints and prices is free without signing in. Valid answers start at $0.0016 and data lookups at $0.0007, billed to a prepaid balance with a required price limit; quotes, reports and failed captures are free. Supports OAuth 2.1 (dynamic client registration) or Bearer API key.",
+  "url": "https://github.com/askpull/askpull-mcp",
+  "readme": "https://askpull.app/en/docs/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://askpull.app/brand/AskPull-icon-512.png",
+  "author": "AskPull",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.askpull.app/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
