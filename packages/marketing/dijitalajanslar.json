@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Dijital Ajanslar (DAX)",
+  "packageName": "@toolsdk-remote/dijitalajanslar",
+  "description": "Verified digital agencies in Turkey from dijitalajanslar.com (DAX): search agencies by service category and city, read profiles, compare 2-3 agencies, look up Turkish advertising award winners, and prepare a quote request or agency signup as a draft link. No authentication, free.",
+  "url": "https://github.com/Edvido/dijitalajanslar-mcp",
+  "readme": "https://www.dijitalajanslar.com/mcp/",
+  "runtime": "node",
+  "logo": "https://www.dijitalajanslar.com/img/da-fav.png",
+  "author": "Edvido",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dijitalajanslar.com/mcp"
+    }
+  ]
+}
