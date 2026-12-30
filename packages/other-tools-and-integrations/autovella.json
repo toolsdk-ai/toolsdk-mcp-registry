@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Autovella",
+  "packageName": "@toolsdk-remote/autovella",
+  "description": "Hosted server for Autovella accounts. Looks up and updates projects, CRM records, timesheets, expenses and invoices as the signed-in user.",
+  "url": "https://github.com/yashaswigarg-tech/autovella-mcp-registry",
+  "readme": "https://autovella.com/knowledge-base/connecting-claude-chatgpt-grok-and-gemini-to-autovella",
+  "runtime": "node",
+  "author": "Autovella",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.autovella.cloud/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
