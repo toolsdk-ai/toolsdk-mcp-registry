@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Tenno Ledger",
+  "packageName": "@toolsdk-remote/tenno-ledger",
+  "description": "Hosted server with the trading analytics of tennoledger.com for the game Warframe: price trends, Prime sets whole or by parts, expected value of relics, ducats, riven asking-price statistics, drop locations, crafting and guides. 22 read-only tools. Works without a key for 40 tool calls a day; a free key, sent as a Bearer token, raises the limit and adds price alert tools. Fan-made, not affiliated with Digital Extremes or warframe.market.",
+  "url": "https://github.com/eduair94/warframe",
+  "readme": "https://tennoledger.com/developers",
+  "runtime": "node",
+  "license": "ISC",
+  "logo": "https://tennoledger.com/maskable-icon-512x512.png",
+  "author": "Tenno Ledger",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://warframe.digitalshopuy.com/mcp"
+    }
+  ]
+}
