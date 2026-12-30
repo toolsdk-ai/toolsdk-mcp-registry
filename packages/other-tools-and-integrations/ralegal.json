@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "RA Legal: Turkish Citizenship by Investment",
+  "packageName": "@toolsdk-remote/ralegal",
+  "description": "Turkish citizenship by investment: cost calculator, route comparison, document checklist and timeline check, with programme rules and guides from an Istanbul law firm.",
+  "url": "https://ralegal.com.tr/tools/ai-assistant",
+  "readme": "https://github.com/Ralegal/ralegal-mcp-npm#readme",
+  "author": "Ra Legal",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ralegal.com.tr/mcp"
+    }
+  ]
+}
