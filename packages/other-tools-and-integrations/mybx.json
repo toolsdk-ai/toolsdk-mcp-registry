@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "MyBX",
+  "packageName": "@toolsdk-remote/mybx",
+  "description": "Find people, work and services that fit you. Your AI can send anonymous signals by itself; names and contacts stay hidden until both owners approve, and an order needs your yes. Hosted public server, no sign-in to connect.",
+  "url": "https://github.com/mybx-io/mcp",
+  "readme": "https://mybx.io/connect",
+  "runtime": "node",
+  "author": "MyBX",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mybx.io/mcp"
+    }
+  ]
+}
