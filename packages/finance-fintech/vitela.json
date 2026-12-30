@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Vitela",
+  "packageName": "@toolsdk-remote/vitela",
+  "description": "Annual accounts of more than 25,000 companies in about 120 countries, from official filings: income statement, balance sheet, cash flow, ratios, rankings and comparisons, in euros. Hosted server with nine read-only tools; no account or API key.",
+  "url": "https://github.com/alfonsoguv/vitela-mcp",
+  "readme": "https://vitela.ai/en/mcp/",
+  "runtime": "node",
+  "author": "Vitela",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vitela.ai/mcp"
+    }
+  ]
+}
