@@ -89,6 +89,9 @@ importers:
       '@bnb-chain/mcp':
         specifier: 1.4.0
         version: 1.4.0(@cfworker/json-schema@4.1.1)(bufferutil@4.0.9)(encoding@0.1.13)(typescript@5.8.3)
+      '@boxd-sh/sdk':
+        specifier: ^0.3.7
+        version: 0.3.7
       '@brave/brave-search-mcp-server':
         specifier: 2.0.62
         version: 2.0.62(@cfworker/json-schema@4.1.1)
@@ -3987,6 +3990,10 @@ packages:
   '@bnb-chain/reed-solomon@1.1.4':
     resolution: {integrity: sha512-mebL6p1iHt9B6lpxX1pxW/K3KA35sVdMsIyW/B31URjktSJ0osGEvVUoYGb53nuSIUIUtm2wPtE0+0dZV1CMLw==}
 
+  '@boxd-sh/sdk@0.3.7':
+    resolution: {integrity: sha512-oMvJWJN92HEJ+VlDzOq81jw9l/gKiqS6wtqYZ8wOtS1WErd35Te/Ylpxtu40ibWIAzhVbWa7mDDdF4gX6NkdUw==}
+    engines: {node: '>=20'}
+
   '@braintree/sanitize-url@7.1.1':
     resolution: {integrity: sha512-i1L7noDNxtFyL5DmZafWy1wRVhGehQmzZaz1HiN5e7iylJMSZR7ekOV7NsIqa5qBldlLrsKv4HbgFUVlQrz8Mw==}
 
@@ -4019,6 +4026,9 @@ packages:
 
   '@bsv/sdk@1.6.10':
     resolution: {integrity: sha512-dZanBV3QSpCyykX11udG8dbEl0hxeOCB2XG1UhGvr+am/b4ikkgT+1w/bilnu9EfZIxnZCfclKoyT+TtRGlfmA==}
+
+  '@bufbuild/protobuf@2.17.0':
+    resolution: {integrity: sha512-hcPkSz6D7MiTU/5VBBhK+kxaYDoOdQ6yJRFJ3kS8Nydp+VZXfg1vrpABKPNod8bXMufsVCmiUJVIKFzCzta4uw==}
 
   '@bufbuild/protobuf@2.8.0':
     resolution: {integrity: sha512-r1/0w5C9dkbcdjyxY8ZHsC5AOWg4Pnzhm2zu7LO4UHSounp2tMm6Y+oioV9zlGbLveE7YaWRDUk48WLxRDgoqg==}
@@ -35881,6 +35891,11 @@ snapshots:
       '@ethersproject/base64': 5.8.0
       ethereum-cryptography: 2.2.1
 
+  '@boxd-sh/sdk@0.3.7':
+    dependencies:
+      '@bufbuild/protobuf': 2.17.0
+      '@grpc/grpc-js': 1.13.4
+
   '@braintree/sanitize-url@7.1.1': {}
 
   '@brave/brave-search-mcp-server@2.0.62(@cfworker/json-schema@4.1.1)':
@@ -36018,6 +36033,8 @@ snapshots:
       - supports-color
 
   '@bsv/sdk@1.6.10': {}
+
+  '@bufbuild/protobuf@2.17.0': {}
 
   '@bufbuild/protobuf@2.8.0': {}
 

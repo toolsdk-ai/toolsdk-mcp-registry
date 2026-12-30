@@ -13,6 +13,7 @@ export function updatePackageJsonDependencies({
   const packageJsonFile = "./package.json";
   const packageJSONStr = fs.readFileSync(packageJsonFile, "utf-8");
   const newDeps = {
+    "@boxd-sh/sdk": "^0.3.7",
     "@daytonaio/sdk": "0.109.0",
     "@e2b/code-interpreter": "^2.0.0",
     "@modelcontextprotocol/sdk": "1.21.1",

@@ -1,3 +1,4 @@
+import { BoxdSandboxClient } from "./clients/boxd-client";
 import { DaytonaSandboxClient } from "./clients/daytona-client";
 import { E2BSandboxClient } from "./clients/e2b-client";
 import { SandockSandboxClient } from "./clients/sandock-client";
@@ -22,6 +23,9 @@ export class SandboxFactory {
 
       case "E2B":
         return new E2BSandboxClient(runtime);
+
+      case "BOXD":
+        return new BoxdSandboxClient(runtime);
 
       case "LOCAL":
         throw new Error("LOCAL provider should not use sandbox client");

@@ -7,7 +7,7 @@ export interface SandboxExecuteResult {
 
 /**
  * Sandbox Client Interface
- * Unified abstraction for different sandbox providers (Daytona, E2B, Sandock)
+ * Unified abstraction for different sandbox providers (Daytona, E2B, Sandock, boxd)
  */
 export interface SandboxClient {
   initialize(): Promise<void>;
@@ -21,13 +21,14 @@ export interface SandboxClient {
   destroy(): Promise<void>;
 }
 
-export type MCPSandboxProvider = "SANDOCK" | "DAYTONA" | "E2B" | "LOCAL";
+export type MCPSandboxProvider = "SANDOCK" | "DAYTONA" | "E2B" | "BOXD" | "LOCAL";
 
 export const VALID_SANDBOX_PROVIDERS: readonly MCPSandboxProvider[] = [
   "LOCAL",
   "DAYTONA",
   "SANDOCK",
   "E2B",
+  "BOXD",
 ];
 
 export interface MCPToolResult {
