@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Subtext",
+  "packageName": "@toolsdk-remote/subtext",
+  "description": "Read what is said in public YouTube, TikTok, Instagram and X videos. Also returns YouTube comments, search results, playlists and channel uploads.",
+  "url": "https://github.com/vsaranyuk/youtube-transcript-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://subtextapi.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
