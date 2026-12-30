@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "The Jobs API",
+  "packageName": "@toolsdk-remote/thejobsapi",
+  "description": "Search job postings in the US, Canada, the UK, Australia and Germany, retrieve posting details and compare job counts.",
+  "url": "https://thejobsapi.com",
+  "readme": "https://thejobsapi.com/docs/mcp",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thejobsapi.com/mcp/oauth",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["jobs:read"]
+      }
+    }
+  ]
+}
