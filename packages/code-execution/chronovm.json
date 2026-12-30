@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "ChronoVM",
+  "packageName": "@toolsdk-remote/chronovm",
+  "description": "Remote Streamable HTTP MCP server for bare-metal AMD Zen 5 Linux 6.12 KVM microVMs and Tier-0 Wasm isolates built for parallel AI agent swarms (~2 ms RAM+disk forks, 50 ms 3-way Merkle merge, live scaling, $0/hr HITL freeze). 4 zero-signup tools + $5 free starter credit via GitHub OAuth.",
+  "url": "https://chronovm.com",
+  "readme": "https://chronovm.com/docs/mcp",
+  "runtime": "node",
+  "license": "Apache-2.0",
+  "logo": "https://raw.githubusercontent.com/apenugon/chronovm/main/assets/logo-400.png",
+  "author": "ChronoVM",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chronovm.com/mcp"
+    }
+  ]
+}
