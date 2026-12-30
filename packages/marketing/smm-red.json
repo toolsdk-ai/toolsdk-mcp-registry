@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "SMM RED",
+  "packageName": "@toolsdk-remote/smm-red",
+  "description": "SMM services catalog, Market Stability Index, Store quotes, and reseller tools via remote MCP.",
+  "url": "https://github.com/myRed-orbit/smm-red-mcp",
+  "readme": "https://github.com/myRed-orbit/smm-red-mcp#readme",
+  "runtime": "node",
+  "author": "SMM RED",
+  "env": {},
+  "remotes": [{"type": "streamable-http", "url": "https://smm.red/mcp"}]
+}
