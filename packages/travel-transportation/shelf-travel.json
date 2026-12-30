@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Shelf Travel",
+  "packageName": "@toolsdk-remote/shelf-travel",
+  "description": "Free, read-only trip planning for South Korea, 21 other countries and duty-free rules. Seven tools: search and detail for 270 day-by-day itineraries across 24 regions of South Korea and 650+ itineraries in 73 cities of 21 other countries, booking links for stays, tours and tickets, a short link that opens a customised plan (dates, group size, language, changed days) in the free web app, and customs limits, arrival forms and VAT refund rules for 17 countries and regions. Nine languages. Estimates for 2 travellers; some booking links are affiliate links and are labelled. No account or API key.",
+  "url": "https://github.com/CYSCYS14/seoulshelf-mcp",
+  "readme": "https://tripshelf.pages.dev/connect/?lang=en",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Shelfmaker",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tripshelf.pages.dev/mcp/all"
+    }
+  ]
+}
