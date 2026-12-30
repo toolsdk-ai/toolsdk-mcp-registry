@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "esports-odds",
+  "packageName": "esports-odds-mcp",
+  "description": "Read-only esports betting odds for CS2, League of Legends, Dota 2, Valorant and more: matches, current odds per source, price history and live odds. Without a key, a delayed demo covers upcoming matches only.",
+  "url": "https://github.com/esports-odds/esports-odds-api",
+  "readme": "https://esports-odds.com/guides/esports-odds-mcp",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {
+    "ESPORTS_ODDS_API_KEY": {
+      "description": "Your esports-odds API key (beta key, or Dev or Pro plan: esports-odds.com). Leave it out for the delayed demo.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
