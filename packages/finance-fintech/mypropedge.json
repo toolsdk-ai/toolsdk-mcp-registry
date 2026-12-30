@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "MyPropEdge (Remote)",
+  "packageName": "@toolsdk-remote/mypropedge-mcp",
+  "description": "Keyless, read-only hosted MCP server exposing prop-firm evaluation rules as structured data: 282 funded-account plans across 37 firms with fees, profit targets, drawdown models and consistency rules. Live trading execution is disabled.",
+  "url": "https://edge.mypropguard.io",
+  "readme": "https://edge.mypropguard.io/llms.txt",
+  "runtime": "node",
+  "license": "proprietary",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edge.mypropguard.io/mcp"
+    }
+  ]
+}
