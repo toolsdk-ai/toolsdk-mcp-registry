@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "Telekoala",
+  "packageName": "@toolsdk-remote/telekoala-mcp",
+  "description": "Searches a human-reviewed directory of public Telegram bots, channels, groups, sticker packs and emoji packs.",
+  "url": "https://github.com/TeleKoala/telekoala-mcp",
+  "readme": "https://github.com/TeleKoala/telekoala-mcp#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://telekoala.com/mcp"
+    }
+  ]
+}
