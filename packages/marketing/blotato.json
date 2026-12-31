@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Blotato",
+  "packageName": "@toolsdk-remote/blotato",
+  "description": "Schedule and publish social media posts, set up comment-to-DM automations, manage comments and direct messages, create AI images and videos, and read post analytics. Hosted remote server with OAuth sign-in. Requires a Blotato account (7-day free trial, then a paid plan).",
+  "url": "https://github.com/blotato/blotato-mcp",
+  "readme": "https://help.blotato.com/start-with-an-ai-agent/mcp/setup",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Blotato",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.blotato.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
