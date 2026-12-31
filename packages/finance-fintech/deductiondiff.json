@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "DeductionDiff",
+  "packageName": "@toolsdk-remote/deductiondiff",
+  "description": "Keyless remote MCP server that explains retailer deduction and chargeback codes for CPG suppliers (Walmart, Amazon, Target, Kroger, Costco, Lowe's, CVS, UNFI, KeHE): meaning, official name, dispute deadline, what to send, where sources disagree, and every source with the date it was seen. Fields no source states are returned as \"not stated by sources\".",
+  "url": "https://deductiondiff.com/mcp-server/",
+  "readme": "https://deductiondiff.com/mcp-server/",
+  "license": "Proprietary",
+  "author": "Jarbas Labs",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://deductiondiff.com/mcp"
+    }
+  ]
+}
