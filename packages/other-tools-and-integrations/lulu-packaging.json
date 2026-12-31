@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "LuLu Packaging",
+  "packageName": "@toolsdk-remote/lulu-packaging",
+  "description": "Search custom packaging for beauty brands with starting prices, minimum orders and delivery times, work out box and label sizes, check US cosmetic label text, plan launch dates and send a free quote request. Twelve tools over Streamable HTTP. No account or key needed.",
+  "url": "https://www.lulupackaging.com",
+  "readme": "https://www.lulupackaging.com/for-ai-agents",
+  "runtime": "node",
+  "author": "LuLu Packaging",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.lulupackaging.com/mcp"
+    }
+  ]
+}
