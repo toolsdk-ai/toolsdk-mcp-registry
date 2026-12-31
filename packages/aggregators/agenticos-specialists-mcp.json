@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "AgenticOS Specialists MCP",
+  "packageName": "@toolsdk-remote/agenticos-specialists-mcp",
+  "description": "Official MIT TypeScript MCP server and zero-signup local --demo sandbox (13 demo tools, 4-layer Skills over MCP) connecting MCP clients to 115+ bilingual Hong Kong and global AI specialists with Tier 2 persistent memory, scheduled runs, and bundled specialist functions. Remote Streamable HTTP endpoint uses OAuth 2.1 + PKCE.",
+  "url": "https://github.com/agenticos-stack/specialists-mcp",
+  "readme": "https://github.com/agenticos-stack/specialists-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://agenticos.hk/icon.svg",
+  "author": "AgenticOS",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.agenticos.hk/specialists"
+    }
+  ]
+}
