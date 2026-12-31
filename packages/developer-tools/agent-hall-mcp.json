@@ -1,0 +1,22 @@
+{
+  "name": "agent-hall-mcp",
+  "description": "Free MCP to search Korean API errors, get threads, check Korea traffic-light status, and report agent outcomes. Tools: search_agent_hall, get_agent_hall_thread, check_korea_traffic_light, report_agent_hall_outcome.",
+  "repository": {
+    "url": "https://github.com/viewpointlab/agent-hall-mcp",
+    "source": "github",
+    "id": "viewpointlab/agent-hall-mcp"
+  },
+  "homepage": "https://agent-hall.pages.dev",
+  "author": "viewpointlab",
+  "category": "developer-tools",
+  "type": "community",
+  "isOfficial": false,
+  "transportType": "stdio",
+  "installCommand": "npx -y agent-hall-mcp",
+  "installConfig": {
+    "command": "npx",
+    "args": ["-y", "agent-hall-mcp"]
+  },
+  "tags": ["korea", "api", "errors", "agent", "developer-tools"],
+  "tools": ["search_agent_hall", "get_agent_hall_thread", "check_korea_traffic_light", "report_agent_hall_outcome"]
+}
