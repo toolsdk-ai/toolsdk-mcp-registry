@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "MORVS Public Record API",
+  "packageName": "@toolsdk-remote/morvs",
+  "description": "Read-only MCP over 229 US federal and state public-record datasets (SEC, FDA, DOJ, OFAC, CFPB, USAspending, SAM exclusions, CourtListener, breach notices, EPA, OSHA, MSHA, FINRA) with 159 tools and 70M+ indexed rows. The hosted Streamable HTTP endpoint is keyless and free at public rates; an optional paid API key raises rate limits and unlocks bulk exports (not modeled here because only OAuth2 auth is supported). Zero PII, every row carries its source URL.",
+  "url": "https://github.com/morvs-ai/morvs-plugins",
+  "readme": "https://github.com/morvs-ai/morvs-plugins#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "AI Analytics LLC (MORVS)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.morvs.ai/mcp"
+    }
+  ]
+}
