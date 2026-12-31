@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "mcpcost",
+  "packageName": "@toolsdk-remote/mcpcost",
+  "description": "Health and token cost of every server in the official MCP registry, probed daily: look up or search a server, compare two to five servers, or probe any URL. Exact Claude token counts. No sign-in.",
+  "url": "https://github.com/ondraulehla/mcpcost",
+  "readme": "https://github.com/ondraulehla/mcpcost#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://mcpcost.ulehla.dev/icon-512.png",
+  "author": "Ondrej Ulehla",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcpcost.ulehla.dev/mcp"
+    }
+  ]
+}
