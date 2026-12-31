@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Vyom Vedic Astrology",
+  "packageName": "@toolsdk-remote/vyom-vedic-astrology",
+  "description": "Read-only Vedic astrology (sidereal, Lahiri) from the birth charts saved in a user's Vyom account: divisional charts, Vimshottari dasha, transits, yogas and doshas, strengths, Sade Sati, Panchang, daily time slots, good days and festivals. 14 tools. Signs in with OAuth and needs a paid Vyom plan.",
+  "url": "https://vyomastro.com/connect/",
+  "readme": "https://github.com/MyOracular/vedic-astrology-mcp",
+  "runtime": "node",
+  "author": "Oracular",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.myoracular.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["charts:read"]
+      }
+    }
+  ]
+}
