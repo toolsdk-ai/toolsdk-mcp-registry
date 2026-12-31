@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Maraca Rattle Package Registry",
+  "packageName": "@toolsdk-remote/maraca",
+  "description": "Public proof-verified package registry MCP server for the Rattle programming language (3,865+ verified seeds, 20k+ downloads). Lets AI coding agents search packages, inspect machine-checked AnTT contracts and transitive capabilities, diff versions, check OSV security advisories, and inspect Couplet spec-strength and hardware benchmarks.",
+  "url": "https://github.com/apenugon/maraca",
+  "readme": "https://github.com/apenugon/maraca#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "apenugon",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maraca.dev/mcp"
+    }
+  ]
+}
