@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "GTM Engine",
+  "packageName": "@toolsdk-remote/gtm-engine",
+  "description": "Hosted MCP server for the GTM Engine CRM. Search and update accounts, contacts and deals, find prospects, and run campaigns and workflows. Sign in with a GTM Engine account.",
+  "readme": "https://docs.gtmengine.ai/docs/mcp",
+  "runtime": "node",
+  "author": "GTM Engine",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.gtmengine.ai/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
