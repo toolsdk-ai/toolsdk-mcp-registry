@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "VergabeMeister",
+  "packageName": "@toolsdk-remote/vergabemeister",
+  "description": "Hosted MCP server for German and EU public tenders: find tenders, check whether one fits your company, record requirements and deadlines with quotes, and check what is missing before submission. OAuth sign-in with a VergabeMeister account. It does not submit bids.",
+  "url": "https://github.com/krautdawg/vergabemeister-plugin",
+  "readme": "https://github.com/krautdawg/vergabemeister-plugin#readme",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vergabemeister.de/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
