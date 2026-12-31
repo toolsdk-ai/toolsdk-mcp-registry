@@ -9,8 +9,6 @@
   "license": "MIT",
   "logo": "https://neant.tv/icon-512.png",
   "author": "Neant TV",
-  "binArgs": [
-    "serve"
-  ],
+  "binArgs": ["serve"],
   "env": {}
 }
