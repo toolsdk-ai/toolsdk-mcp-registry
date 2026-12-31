@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "License As-Of",
+  "packageName": "@toolsdk-remote/license-as-of",
+  "description": "Keyless remote MCP server that tells which license a GitHub repo had at a git tag on a given date. Reads the LICENSE file at the tag and the release date, computes BUSL-1.1 / FSL / FCL Change Dates (fixed date or anniversary, whichever comes first), and returns the license on that date, the future license and quoted evidence URLs. Information, not legal advice.",
+  "url": "https://github.com/jarbaslabs/license-as-of",
+  "readme": "https://github.com/jarbaslabs/license-as-of#readme",
+  "license": "MIT",
+  "author": "Jarbas Labs",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://license-as-of.jarbaslabs.dev/mcp"
+    }
+  ]
+}
