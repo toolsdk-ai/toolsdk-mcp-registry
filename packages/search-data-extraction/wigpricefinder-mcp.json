@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Wig Price Finder",
+  "packageName": "@toolsdk-remote/wigpricefinder-mcp",
+  "description": "Searches AliExpress for human hair wigs, toppers, closures and men's hair systems by texture, length, lace size and colour code, human hair first, with prices in the delivery country's currency, and returns Wig Price Finder's wig and hair loss guides. Read-only, no authentication.",
+  "url": "https://github.com/skazi1976/wigpricefinder",
+  "readme": "https://wigpricefinder.com/mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wigpricefinder.com/mcp"
+    }
+  ]
+}
