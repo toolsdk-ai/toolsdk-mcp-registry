@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "DelivApp: Food Delivery & Online Ordering for Restaurants",
+  "packageName": "@toolsdk-remote/delivapp-mcp",
+  "description": "Build and run restaurant food delivery: online ordering website, menu, delivery zones and reports. Hosted, with OAuth sign-in; needs a DelivApp account.",
+  "url": "https://delivapp.com",
+  "readme": "https://delivapp.com/il/en/support",
+  "runtime": "node",
+  "author": "DelivApp",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ai.delivapp.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
