@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "AiSunStrategy Official US Financial and Prediction Markets MCP",
+  "packageName": "aisunstrategy-mcp",
+  "description": "Zero-dependency MIT Python library, 1-line uvx stdio MCP server, and hosted Apify MCP endpoints for Polymarket/Kalshi prediction-market odds and spreads, daily US Treasury TGA liquidity and debt, SEC EDGAR Form 4/13F/XBRL, CFTC COT, and USAspending/SAM.gov federal RFPs.",
+  "url": "https://github.com/bradsun163/aisunstrategy-mcp-apis",
+  "readme": "https://github.com/bradsun163/aisunstrategy-mcp-apis#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "AiSunStrategy",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=aisunstrategy/cftc-cot-quant-positioning,aisunstrategy/sec-13f-institutional-holdings,aisunstrategy/sec-xbrl-company-financials-api,aisunstrategy/polymarket-prediction-markets-api,aisunstrategy/us-federal-contracts-intelligence"
+    }
+  ]
+}
