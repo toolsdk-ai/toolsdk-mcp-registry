@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Frui",
+  "packageName": "@toolsdk-remote/frui",
+  "description": "Create, share, and evolve live React + Postgres web apps from any AI (0 Frui credits via MCP, plus built-in AI).",
+  "url": "https://frui.co",
+  "readme": "https://frui.co/docs",
+  "logo": "https://frui.co/icon-512.png",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://frui.co/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:tools"]
+      }
+    }
+  ]
+}
