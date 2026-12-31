@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Sponsor4Me",
+  "packageName": "@toolsdk-remote/sponsor4me",
+  "description": "Hosted MCP server with 7 read-only tools: influencer marketing guides, engagement rate and escrow fee calculators, and brand benchmarks. No sign-in needed.",
+  "url": "https://github.com/sponsor4me/sponsor4me-mcp",
+  "readme": "https://sponsor4me.app/mcp",
+  "runtime": "node",
+  "logo": "https://sponsor4me.app/icon-512x512.png",
+  "author": "Sponsor4Me",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sponsor4me.app/api/mcp"
+    }
+  ]
+}
