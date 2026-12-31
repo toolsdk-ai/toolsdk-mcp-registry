@@ -1,20 +1,18 @@
 {
-    "type":  "mcp-server",
-    "name":  "Neant TV Signals MCP",
-    "packageName":  "@toolsdk-remote/neant-tv",
-    "description":  "Public Streamable HTTP MCP server (14 tools: 11 public zero-auth + 3 optional OAuth 2.1) by Neant TV for synchronized Watch Together rooms (up to 5,000 viewers with live chat and RNNoise AI voice), hidden-gem Twitch/YouTube live discovery, cross-device video Signals, 8-language Secret Santa, zero-install 3D browser game lobbies, and Smart TV casting.",
-    "url":  "https://github.com/GeoffreyKnobloch/neant-tv-mcp-skill",
-    "readme":  "https://neant.tv/mcp",
-    "runtime":  "node",
-    "logo":  "https://neant.tv/icon-512.png",
-    "author":  "Neant TV",
-    "env":  {
-
-            },
-    "remotes":  [
-                    {
-                        "type":  "streamable-http",
-                        "url":  "https://neant.tv/mcp"
-                    }
-                ]
+  "type": "mcp-server",
+  "name": "Neant TV Signals MCP",
+  "packageName": "@toolsdk-remote/neant-tv",
+  "description": "Public Streamable HTTP MCP server (14 tools: 11 public zero-auth + 3 optional OAuth 2.1) by Neant TV for synchronized Watch Together rooms (up to 5,000 viewers with live chat and RNNoise AI voice), hidden-gem Twitch/YouTube live discovery, cross-device video Signals, 8-language Secret Santa, zero-install 3D browser game lobbies, and Smart TV casting.",
+  "url": "https://github.com/GeoffreyKnobloch/neant-tv-mcp-skill",
+  "readme": "https://neant.tv/mcp",
+  "runtime": "node",
+  "logo": "https://neant.tv/icon-512.png",
+  "author": "Neant TV",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://neant.tv/mcp"
+    }
+  ]
 }
