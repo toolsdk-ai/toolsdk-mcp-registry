@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "quantized.uk",
+  "packageName": "@toolsdk-remote/quantized-uk",
+  "description": "Free, read-only VRAM calculator and local LLM deployment advisor: check whether a quantized model fits a GPU at a given context length, recommend models for a GPU, generate llama.cpp / Ollama / vLLM / MLX launch commands, and search indexed models and GPUs. No API key or sign-in; 4 tools.",
+  "url": "https://quantized.uk",
+  "readme": "https://quantized.uk/tools/",
+  "author": "Quantized Labs Ltd",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://quantized.uk/api/mcp"
+    }
+  ]
+}
