@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Linnex",
+  "packageName": "@toolsdk-remote/linnex",
+  "description": "Search a company knowledge base, recall project decisions and retrieve wiki pages. Workspace data requires OAuth and source permissions.",
+  "readme": "https://linnex.io/documentation/en/mcp/",
+  "runtime": "python",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://linnex.io/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
