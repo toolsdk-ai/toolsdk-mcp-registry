@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "WareRushAI",
+  "packageName": "@toolsdk-remote/warerushai",
+  "description": "Remote MCP server for WareRushAI, a modular European e-commerce ERP with a zero-clutter auto-save workspace and flat-tier SaaS pricing (0% GMV commission). Query live inventory, orders, courier labels, and profit analytics via OAuth 2.1/PKCE.",
+  "url": "https://warerushai.com",
+  "readme": "https://github.com/gastom1987-prog/WareRushAI-Public",
+  "runtime": "node",
+  "author": "WareRushAI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://warerushai.com/mcp"
+    }
+  ]
+}
