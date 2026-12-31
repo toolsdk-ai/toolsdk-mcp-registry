@@ -1,18 +1,16 @@
 {
-    "type":  "mcp-server",
-    "name":  "ConfigSkiff MCP",
-    "packageName":  "configskiff-mcp",
-    "description":  "Offline, zero-dependency CLI and read-only stdio MCP server by Neant TV that converts Antigravity mcp_config.json entries into OpenAI Codex TOML with explicit tool allowlists and prompt-by-default approvals.",
-    "url":  "https://github.com/GeoffreyKnobloch/configskiff-mcp",
-    "readme":  "https://neant.tv/tools/configskiff-mcp",
-    "runtime":  "node",
-    "license":  "MIT",
-    "logo":  "https://neant.tv/icon-512.png",
-    "author":  "Neant TV",
-    "binArgs":  [
-                    "serve"
-                ],
-    "env":  {
-
-            }
+  "type": "mcp-server",
+  "name": "ConfigSkiff MCP",
+  "packageName": "configskiff-mcp",
+  "description": "Offline, zero-dependency CLI and read-only stdio MCP server by Neant TV that converts Antigravity mcp_config.json entries into OpenAI Codex TOML with explicit tool allowlists and prompt-by-default approvals.",
+  "url": "https://github.com/GeoffreyKnobloch/configskiff-mcp",
+  "readme": "https://neant.tv/tools/configskiff-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://neant.tv/icon-512.png",
+  "author": "Neant TV",
+  "binArgs": [
+    "serve"
+  ],
+  "env": {}
 }
