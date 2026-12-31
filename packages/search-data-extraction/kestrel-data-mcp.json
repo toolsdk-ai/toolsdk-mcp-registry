@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Kestrel Data MCP",
+  "packageName": "@toolsdk-remote/kestrel-data-mcp",
+  "description": "Zero-auth Streamable HTTP Remote MCP server and zero-dependency MIT stdio package exposing 7 live web-intelligence tools: Website SEO & AI Visibility Audit, US SEC EDGAR Form D startup funding, salary-disclosed ATS & remote tech jobs, Google News signals, App Store reviews, and YouTube metadata/captions.",
+  "url": "https://kestreldata.pages.dev/tools/mcp-server/",
+  "readme": "https://github.com/kestreldatadev-lgtm/kestrel-data-mcp#readme",
+  "runtime": "node",
+  "logo": "https://kestreldata.pages.dev/icons/website-growth-and-ai-audit.png",
+  "author": "Kestrel Data",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kestreldata.pages.dev/api/mcp"
+    }
+  ]
+}
