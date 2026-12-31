@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Lodge",
+  "packageName": "@toolsdk-remote/lodge",
+  "description": "Models a company's data as typed business objects that agents query and change over MCP, with the signed-in user's permissions, reviewable branches and approval queues. OAuth sign-in on the hosted endpoint; the Apache-2.0 core is also self-hostable with Docker Compose.",
+  "url": "https://github.com/lodge-data/lodge",
+  "readme": "https://docs.lodgelabs.ai/api/coding-agents",
+  "runtime": "python",
+  "license": "Apache-2.0",
+  "author": "Lodge Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.lodgelabs.ai/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
