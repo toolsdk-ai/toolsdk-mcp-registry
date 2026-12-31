@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "PQ402",
+  "packageName": "@pq402xyz/mcp",
+  "description": "Lets an agent pay for URLs that answer HTTP 402 with ML-DSA-44 signed Solana transactions, within spending limits the owner sets, and check the ML-DSA-65 receipts. Pays only on Solana's Edgenet test network or a local simulator, never on Mainnet. Also shows whether a Mainnet wallet exposes its public key. Beta, no independent audit.",
+  "url": "https://github.com/pq402/pq402",
+  "readme": "https://github.com/pq402/pq402/tree/main/packages/mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {
+    "PQ402_MAX_LAMPORTS": {
+      "description": "The most one payment can cost, in lamports. The agent can ask for less, never more.",
+      "required": false,
+      "default": "10000000"
+    },
+    "PQ402_MAX_LAMPORTS_PER_DAY": {
+      "description": "Optional limit on all payments together in any 24 hours, in lamports. Off until it is set.",
+      "required": false
+    }
+  }
+}
