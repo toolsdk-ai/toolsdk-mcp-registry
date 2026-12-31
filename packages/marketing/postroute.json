@@ -13,13 +13,7 @@
       "url": "https://api.postroute.app/mcp",
       "auth": {
         "type": "oauth2",
-        "scopes": [
-          "accounts:read",
-          "actions:read",
-          "actions:write",
-          "receipts:read",
-          "costs:read"
-        ]
+        "scopes": ["accounts:read", "actions:read", "actions:write", "receipts:read", "costs:read"]
       }
     }
   ]
