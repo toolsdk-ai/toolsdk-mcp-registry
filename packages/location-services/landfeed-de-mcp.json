@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "LandFeed Deutschland",
+  "packageName": "@toolsdk-remote/landfeed-de-mcp",
+  "description": "Official Remote Streamable HTTP + OAuth 2.1 MCP server for German land & parcel intelligence (53.82M parcels across 15 open Laender + Bayern open-facts, BORIS, B-Plan, flood, grid). Permanent Basis free tier with parcel_basics (50/day, 400/mo) + 50 credits/mo.",
+  "url": "https://github.com/Landfeed/landfeed-mcp",
+  "readme": "https://github.com/Landfeed/landfeed-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "LandFeed",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.landfeed.de/mcp"
+    }
+  ]
+}
