@@ -1,0 +1,25 @@
+{
+  "id": "valuedge",
+  "name": "ValuEdge",
+  "description": "Educational investment research MCP server comparing fair value vs price with transparent DCF and multiples, screening, dividends, and portfolio tools. Public research requires no sign-in; account features use OAuth. For educational purposes, not financial advice.",
+  "category": "finance-fintech",
+  "author": "ValuEdge",
+  "homepage": "https://valuedge.app",
+  "repository": "https://valuedge.app/mcp",
+  "license": "Proprietary",
+  "tags": [
+    "finance",
+    "investment-research",
+    "stock-analysis",
+    "valuation",
+    "dcf"
+  ],
+  "config": {
+    "type": "streamable-http",
+    "endpoint": "https://valuedge.app/mcp",
+    "auth": {
+      "type": "oauth",
+      "description": "Public research requires no sign-in; account features use OAuth."
+    }
+  }
+}
