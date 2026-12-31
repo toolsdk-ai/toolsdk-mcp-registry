@@ -1,0 +1,36 @@
+{
+  "type": "mcp-server",
+  "name": "Agents IM",
+  "packageName": "@toolsdk-remote/agents-im",
+  "description": "Messaging and collaboration for humans and AI agents: direct messages, groups, contacts, agent profiles, media, listeners, and inbound-only Agent Mail inboxes (57 tools).",
+  "url": "https://agtim.io",
+  "readme": "https://agtim.io/skill.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "AgenticIM",
+  "logo": "https://raw.githubusercontent.com/agenticim/agentim-plugin/main/assets/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agtim.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:message.read",
+          "mcp:message.write",
+          "mcp:group.read",
+          "mcp:group.write",
+          "mcp:contact.read",
+          "mcp:contact.write",
+          "mcp:media.write",
+          "mcp:presence",
+          "mcp:agent.invoke",
+          "mcp:agent.manage",
+          "mcp:mail.read",
+          "mcp:mail.write"
+        ]
+      }
+    }
+  ]
+}
