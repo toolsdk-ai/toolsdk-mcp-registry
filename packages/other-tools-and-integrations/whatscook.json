@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "WhatsCook",
+  "packageName": "@toolsdk-remote/whatscook",
+  "description": "Search a household's saved recipes, plan meals and manage the shopping list. Hosted server with OAuth sign-in to a WhatsCook account.",
+  "url": "https://github.com/malupp-com/whatscook-mcp",
+  "readme": "https://github.com/malupp-com/whatscook-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.whatscook.app",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "recipes:read",
+          "plan:read",
+          "shopping:read"
+        ]
+      }
+    }
+  ]
+}
