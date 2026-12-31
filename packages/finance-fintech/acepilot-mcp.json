@@ -1,0 +1,27 @@
+{
+  "type": "mcp-server",
+  "name": "Aero AcePilot",
+  "packageName": "acepilot-mcp",
+  "description": "Read-only x402 data and analytics for Aero (Aerodrome) Concentrated LP positions on Base: range, out-of-range and recenter evidence for LPs and AI agents. Non-custodial; the caller approves any payment from their own wallet. data/analytics only; not investment advice; no promised returns; trust the live 402 and catalogue before payment.",
+  "url": "https://github.com/mvrksn-cmd/acepilot-mcp",
+  "readme": "https://github.com/mvrksn-cmd/acepilot-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "mvrksn-cmd",
+  "env": {
+    "ACEPILOT_PRIVATE_KEY": {
+      "description": "Optional. The caller's own 0x-prefixed key used only to sign x402 payments. Never shipped with the package. Without it, paid tools return the x402 payment requirements and do not pay.",
+      "required": false,
+      "secret": true
+    },
+    "ACEPILOT_MAX_SPEND_USDC": {
+      "description": "Optional per-session spend cap in USDC. A payment that would exceed the cap is not sent.",
+      "required": false
+    },
+    "ACEPILOT_BASE_URL": {
+      "description": "Optional AcePilot host.",
+      "required": false,
+      "default": "https://aeroacepilot.xyz"
+    }
+  }
+}
