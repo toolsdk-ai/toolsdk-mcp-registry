@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "HealthCoverCompare Australia",
+  "packageName": "@toolsdk-remote/healthcovercompare-au",
+  "description": "Free, zero-key remote MCP server (12 deterministic tools) for Australian private health insurance across all 47 PHIS funds, 2026-27 ATO Medicare Levy Surcharge & Rebate math, 90 Medicare MBS rebates, 2027 Safety Nets, 137 Urgent Care Clinics, OSHC/OVHC visa cover, and private surgery out-of-pocket estimation.",
+  "url": "https://github.com/healthcovercompare/australian-health-insurance-open-data",
+  "readme": "https://github.com/healthcovercompare/australian-health-insurance-open-data#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://healthcovercompare.com.au/favicon.svg",
+  "author": "HealthCoverCompare Australia",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://healthcovercompare.com.au/api/mcp"
+    }
+  ]
+}
