@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "NuboTrip",
+  "packageName": "@toolsdk-remote/nubotrip-mcp",
+  "description": "Free zero-auth read-only travel intelligence MCP server covering bilateral visa rules and official digital arrival card portals across 11 passports and 14 destinations, roaming vs 5G eSIM benchmarks, arrival survival kits, and EU261/UK261/US DOT flight delay rights.",
+  "url": "https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp",
+  "readme": "https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://nubotrip.com/apple-touch-icon.png",
+  "author": "NuboTrip",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nubotrip.com/mcp"
+    }
+  ]
+}
