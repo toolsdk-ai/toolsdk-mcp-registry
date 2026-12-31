@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "China Data MCP",
+  "packageName": "china-data-mcp",
+  "description": "Zero-dependency Python stdio MCP server & CLI exposing 7 Identity-Verified Apify Actors for China commerce, social, and POI data (Meituan/Dianping, Xiaohongshu/RedNote, Douyin, Weibo, 1688/Taobao to Shopify, US Federal Register, PyPI). Runnable via uvx --from git+https://github.com/wangyanshang/china-data-mcp china-data-mcp.",
+  "url": "https://github.com/wangyanshang/china-data-mcp",
+  "readme": "https://github.com/wangyanshang/china-data-mcp#readme",
+  "runtime": "python",
+  "license": "MIT",
+  "author": "wangyanshang",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Personal Apify API token from https://console.apify.com/settings/integrations (free $5/mo platform credit tier supported).",
+      "required": true,
+      "secret": true
+    }
+  }
+}
