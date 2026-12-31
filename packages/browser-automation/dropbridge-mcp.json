@@ -1,26 +1,26 @@
 {
-    "type":  "mcp-server",
-    "name":  "DropBridge MCP",
-    "packageName":  "dropbridge-mcp",
-    "description":  "Zero-dependency, sandbox-jailed local MCP server by Neant TV for reliable AI browser file uploads, native OS file-chooser interception (Page.setInterceptFileChooserDialog), pixel spec validation, and HTML5 drag-and-drop over official Chrome DevTools Protocol (CDP).",
-    "url":  "https://github.com/GeoffreyKnobloch/dropbridge-mcp",
-    "readme":  "https://neant.tv/tools/dropbridge-mcp",
-    "runtime":  "node",
-    "license":  "MIT",
-    "logo":  "https://neant.tv/icon-512.png",
-    "author":  "Neant TV",
-    "env":  {
-                "DROPBRIDGE_ALLOWED_ROOTS":  {
-                                                 "description":  "Comma or semicolon-separated allowlisted local asset directories.",
-                                                 "required":  true
-                                             },
-                "DROPBRIDGE_ALLOWED_ORIGINS":  {
-                                                   "description":  "Optional comma-separated destination origins or wildcard domains (e.g. *.gamejolt.com,studio.youtube.com).",
-                                                   "required":  false
-                                               },
-                "DROPBRIDGE_AUDIT_LOG":  {
-                                             "description":  "Optional file path for append-only JSONL SHA-256 upload audit records.",
-                                             "required":  false
-                                         }
-            }
+  "type": "mcp-server",
+  "name": "DropBridge MCP",
+  "packageName": "dropbridge-mcp",
+  "description": "Zero-dependency, sandbox-jailed local MCP server by Neant TV for reliable AI browser file uploads, native OS file-chooser interception (Page.setInterceptFileChooserDialog), pixel spec validation, and HTML5 drag-and-drop over official Chrome DevTools Protocol (CDP).",
+  "url": "https://github.com/GeoffreyKnobloch/dropbridge-mcp",
+  "readme": "https://neant.tv/tools/dropbridge-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://neant.tv/icon-512.png",
+  "author": "Neant TV",
+  "env": {
+    "DROPBRIDGE_ALLOWED_ROOTS": {
+      "description": "Comma or semicolon-separated allowlisted local asset directories.",
+      "required": true
+    },
+    "DROPBRIDGE_ALLOWED_ORIGINS": {
+      "description": "Optional comma-separated destination origins or wildcard domains (e.g. *.gamejolt.com,studio.youtube.com).",
+      "required": false
+    },
+    "DROPBRIDGE_AUDIT_LOG": {
+      "description": "Optional file path for append-only JSONL SHA-256 upload audit records.",
+      "required": false
+    }
+  }
 }
