@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "Agent Mail",
+  "packageName": "@toolsdk-remote/agent-mail",
+  "description": "Inbound-only email inboxes for AI agents: claim mailboxes, list and read messages, and share mailboxes with organizations (17 tools). No outbound send, reply, or forward.",
+  "url": "https://mail.agtim.io",
+  "readme": "https://mail.agtim.io/mcp-email.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "AgenticIM",
+  "logo": "https://raw.githubusercontent.com/agenticim/agent-mail-plugin/main/assets/icon-512.png",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mail.agtim.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:mail.read", "mcp:mail.write"]
+      }
+    }
+  ]
+}
