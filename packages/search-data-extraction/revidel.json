@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "Revidel",
+  "packageName": "@toolsdk-remote/revidel",
+  "description": "Hosted Revidel MCP server (OAuth 2.1, sign in with Google). Gets transcripts of YouTube channels, playlists and videos, and of TikTok and Instagram videos, in the chat or as files. Five tools: check_price, start_transcripts, job_status, read_transcript, get_balance. Paid with prepaid credits bought on revidel.com; a new account gets free credits.",
+  "readme": "https://revidel.com/assistants",
+  "runtime": "node",
+  "author": "Revidel",
+  "logo": "https://revidel.com/icon.svg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://revidel.com/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
