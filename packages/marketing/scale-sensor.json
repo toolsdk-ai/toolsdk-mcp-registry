@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Scale Sensor",
+  "packageName": "@toolsdk-remote/scale-sensor",
+  "description": "App Store and Google Play analytics for mobile app teams. Ask about app reviews, ratings, refunds, app revenue, ad spend and ROAS in plain words. Read-only: it reads your Scale Sensor account and cannot change anything in it. Requires a Scale Sensor account; there is a free plan.",
+  "url": "https://github.com/ScaleSensor/scalesensor",
+  "readme": "https://scalesensor.com/mcp",
+  "runtime": "node",
+  "author": "Scale Sensor",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://core.scalesensor.com/mcp/read",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["scalesensor:read"]
+      }
+    }
+  ]
+}
