@@ -1,0 +1,26 @@
+{
+  "type": "mcp-server",
+  "name": "Benvi",
+  "packageName": "@toolsdk-remote/benvi",
+  "description": "Shared-expense ledger for AI assistants with receipt and order email OCR, 2-layer duplicate blocking, deterministic dish-by-dish tax proration, shareable group invite links, and multi-currency spending insights.",
+  "url": "https://github.com/benvi-labs/benvi-mcp",
+  "readme": "https://benvi.dev/docs",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://benvi.dev/icon-512.png",
+  "author": "Benvi",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://benvi.dev/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "ledger",
+          "ledger:read"
+        ]
+      }
+    }
+  ]
+}
