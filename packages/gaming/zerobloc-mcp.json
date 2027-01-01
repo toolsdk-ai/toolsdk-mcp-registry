@@ -1,8 +1,8 @@
 {
   "type": "mcp-server",
   "name": "ZeroBloc MCP",
-  "packageName": "github:GeoffreyKnobloch/zerobloc-mcp",
-  "description": "Zero-dependency local stdio MCP server and CLI (v1.2.0, 18 tools) by Neant TV for browser game development: 6 playable 3D and offline 2D starters with mobile touch, BFS/jump-arc level reachability prover, offline PBR/sprite PNG and WAV SFX/music synthesizers, free CC0 Poly Haven fetcher, pure-JS GLB inspector, muted headless Chrome vision playtester, and 1-click itch.io ZIP / .mcpb export.",
+  "packageName": "zerobloc-mcp",
+  "description": "Zero-dependency local stdio MCP server and CLI (v1.2.2, 18 tools) by Neant TV for browser game development: 6 playable 3D and offline 2D starters with mobile touch, BFS/jump-arc level reachability prover, offline PBR/sprite PNG and WAV SFX/music synthesizers, free CC0 Poly Haven fetcher, pure-JS GLB inspector, muted headless Chrome vision playtester, and 1-click itch.io ZIP / .mcpb export.",
   "url": "https://github.com/GeoffreyKnobloch/zerobloc-mcp",
   "readme": "https://neant.tv/tools/zerobloc-mcp",
   "runtime": "node",
