@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "lxmone.xyz Multimodal MCP Server (Remote)",
+  "packageName": "@toolsdk-remote/lxmone",
+  "description": "Hosted Streamable HTTP MCP server for lxmone.xyz unifying AI video (Seedance 2.5, Seedance 2.6 Flash, Wan 3.0, MiniMax H3, Kling 4.5 Preview, PixVerse v7, HappyWan, Grok Imagine Video 1.5), image (GPT-Image-2.6, Seedream 5.5, Nano Banana 3, Midjourney v8.2), and audio (Seed TTS 3.0, Seed Audio 1.5) APIs. Three read-only discovery tools (list_multimodal_models, get_model_pricing, recommend_video_workflow) work without authentication; generation and polling tools (generate_video, get_video_task, generate_image, generate_audio, get_audio_task, generate_music) require an optional Bearer API key from https://lxmone.xyz/register (use the stdio package lxmone-mcp-server with LXMONE_API_KEY if your MCP gateway does not inject Bearer headers).",
+  "url": "https://github.com/wyun100/lxmone-mcp-server",
+  "readme": "https://github.com/wyun100/lxmone-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/wyun100/lxmone-mcp-server/main/assets/icon-400.png",
+  "author": "lxmone.xyz",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lxmone.xyz/mcp"
+    }
+  ]
+}
