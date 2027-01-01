@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Forge Data YouTube Transcripts, Comments & Channel Videos",
+  "packageName": "@toolsdk-remote/forge-data-youtube-transcripts-comments-videos",
+  "description": "Public YouTube data for AI agents: timestamped transcripts from existing captions, comments with replies (keyword and date filters, optional only-new-since-last-run mode), and channel videos and Shorts with views, likes and views per hour. Hosted on Apify's MCP server; tools are the pay-per-result Apify Actors forge-data/youtube-transcript-scraper, forge-data/youtube-comments-scraper and forge-data/youtube-video-scraper. Sign in with an Apify account (OAuth); public videos only, no speech-to-text.",
+  "url": "https://apify.com/forge-data/youtube-comments-scraper",
+  "readme": "https://apify.com/forge-data/youtube-comments-scraper",
+  "runtime": "node",
+  "logo": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/PoacfuBSlsHs2rqbj-actor-UuRBvqV8neqgkAMhH-n816igm0Xh-youtube-video-scraper.png",
+  "author": "Forge Data",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,forge-data/youtube-transcript-scraper,forge-data/youtube-comments-scraper,forge-data/youtube-video-scraper",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
