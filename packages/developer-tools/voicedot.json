@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Voicedot",
+  "packageName": "@toolsdk-remote/voicedot",
+  "description": "Read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round after a change.",
+  "runtime": "python",
+  "readme": "https://voicedot.ai/en/docs/mcp",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.voicedot.ai/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
