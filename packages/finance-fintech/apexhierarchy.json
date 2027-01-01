@@ -1,0 +1,16 @@
+{
+  "type": "mcp-server",
+  "name": "ApexHierarchy",
+  "packageName": "@toolsdk-remote/apexhierarchy",
+  "description": "Sourced wealth, corporate ownership, board-network, and power-ranking intelligence across 2,171 profiles, 12,303 mapped connections, and 10,521 citations (722 direct .gov/central-bank/regulator records, 0 tabloid sources). Read-only Streamable HTTP MCP server requiring no authentication.",
+  "url": "https://apexhierarchy.com/research",
+  "runtime": "node",
+  "license": "unknown",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apexhierarchy.com/api/mcp"
+    }
+  ]
+}
