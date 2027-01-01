@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Balancry",
+  "packageName": "@toolsdk-remote/balancry",
+  "description": "Hosted read-only personal finance & paycheck budgeting MCP server (16 tools) for querying real available cash minus pending holds, unified envelopes & bills, 4-bucket Paycheck Priority plans, and debt payoff timelines. Supports OAuth 2.1 + PKCE, 90-day 2FA tokens, and a zero-signup read-only sandbox token (bcr_demo_readonly_sandbox_v1).",
+  "url": "https://github.com/hershykoh/balancry-mcp",
+  "readme": "https://github.com/hershykoh/balancry-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://balancry.com/logo.png",
+  "author": "Balancry",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://balancry.com/mcp"
+    }
+  ]
+}
