@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "识趣 MCP (Shiqu MCP)",
+  "packageName": "@toolsdk-remote/shiqu-mcp",
+  "description": "Hosted MCP server for discovering and searching curated tech products on shiqu.net; read-only tools need no login, while OAuth-protected tools draft and submit products.",
+  "readme": "https://www.shiqu.net/mcp",
+  "url": "https://github.com/reenva/shiqu-MCP",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "reenva",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.shiqu.net/api/mcp"
+    }
+  ]
+}
