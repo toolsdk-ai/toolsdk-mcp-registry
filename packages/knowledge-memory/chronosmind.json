@@ -1,0 +1,20 @@
+{
+  "id": "chronosmind",
+  "name": "ChronosMind",
+  "description": "Local dual-timeline memory for AI agents, exposed as a native MCP server — recall what happened and time-travel to what was known then, without uploading your memory to the cloud. Tools: chronos_recall, chronos_remember, chronos_time_travel, chronos_edit, chronos_delete, chronos_export.",
+  "author": "oriesmith152-ops",
+  "repository": "https://github.com/oriesmith152-ops/chronosmind",
+  "homepage": "https://chronosmind-production.up.railway.app",
+  "license": "MIT",
+  "category": "knowledge-memory",
+  "tags": ["memory", "knowledge-memory", "local-first", "sqlite", "time-travel", "agent-memory"],
+  "language": "python",
+  "packageManager": "npx",
+  "packageName": "github:oriesmith152-ops/chronosmind",
+  "command": "npx",
+  "args": ["github:oriesmith152-ops/chronosmind", "mcp"],
+  "env": {},
+  "transport": "stdio",
+  "authType": "none",
+  "deploymentType": "local"
+}
