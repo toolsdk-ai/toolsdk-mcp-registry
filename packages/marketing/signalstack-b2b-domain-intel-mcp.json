@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "SignalStack B2B Domain Intel & GEO Audit MCP",
+  "packageName": "@toolsdk-remote/signalstack-b2b-domain-intel-mcp",
+  "description": "Enrich B2B domains without a browser: contacts, socials, 170+ tech stack and DNS TXT SaaS fingerprints, MX/SPF/DMARC mail posture, detected ATS, and llms.txt / AI crawler GEO readiness scoring. Hosted Streamable HTTP MCP on Apify Standby.",
+  "url": "https://github.com/alice-f55/signalstack-mcp-examples",
+  "readme": "https://github.com/alice-f55/signalstack-mcp-examples#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "SignalStack Labs",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://signalstack-labs--b2b-domain-intel-mcp.apify.actor/mcp"
+    }
+  ]
+}
