@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Sumlator",
+  "packageName": "@toolsdk-remote/sumlator",
+  "description": "Free zero-auth read-only Streamable HTTP MCP server with 20 web intelligence tools covering 19.3M+ ranked sites, 7,119+ detected technologies, DNS/TLS/SPF/DMARC security headers, 6,800+ aggregate web CVEs, and a 126.1M Common Crawl backlink graph.",
+  "readme": "https://sumlator.com/developers",
+  "url": "https://sumlator.com",
+  "license": "MIT",
+  "runtime": "node",
+  "author": "Sumlator",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sumlator.com/mcp"
+    }
+  ]
+}
