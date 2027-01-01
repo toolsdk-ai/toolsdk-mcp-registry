@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "WindSeed Site Audit MCP",
+  "packageName": "@toolsdk-remote/windseed-site-audit-mcp",
+  "description": "Free hosted Streamable HTTP MCP server (no API key required) with 4 read-only site audit tools: live MX/SPF/DMARC/MTA-STS email deliverability checks via Cloudflare DoH, technical SEO audits (meta, canonical, H1, Open Graph, JSON-LD, robots.txt), Shopify CRO storefront readiness audits, and 40 curated commercial SaaS pricing benchmarks.",
+  "url": "https://github.com/WooodHead/windseed-site-audit-mcp",
+  "readme": "https://github.com/WooodHead/windseed-site-audit-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "WooodHead",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.windtask.com/mcp"
+    }
+  ]
+}
