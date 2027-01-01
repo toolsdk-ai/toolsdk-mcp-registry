@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Looptake",
+  "packageName": "@toolsdk-remote/looptake",
+  "description": "Open-source AI video studio with every Higgsfield feature. Your agent makes clips, ads, music videos, short films and whole series with the same cast in every shot. 135 tools. Works with the Free plan of Looptake Cloud or your own server.",
+  "url": "https://github.com/loruorg/looptake",
+  "readme": "https://looptake.com/developers/docs/mcp",
+  "runtime": "node",
+  "logo": "https://looptake.com/apple-touch-icon.png",
+  "author": "Looptake",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://looptake.com/mcp",
+      "auth": { "type": "oauth2" }
+    }
+  ]
+}
