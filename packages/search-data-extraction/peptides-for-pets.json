@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Peptides For Pets",
+  "packageName": "@toolsdk-remote/peptides-for-pets",
+  "description": "Check shops that sell peptides for dogs, cats and horses against seven facts, and look up peptides and pet conditions with sources. Read-only, no account, no doses.",
+  "url": "https://peptidesfor.dog/ai/connect/",
+  "readme": "https://github.com/PeptidesFor/pet-peptide-check#readme",
+  "runtime": "node",
+  "author": "Peptides For Pets",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://peptidesfor.dog/api/mcp/"
+    }
+  ]
+}
