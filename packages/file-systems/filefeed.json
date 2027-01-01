@@ -1,0 +1,23 @@
+{
+  "type": "mcp-server",
+  "name": "FileFeed",
+  "packageName": "@toolsdk-remote/filefeed",
+  "description": "Hosted SFTP for files that clients send. Create an SFTP login with a private folder for each client, read and share the files they send, and set up pipelines that turn recurring files into JSON. Sign-in with OAuth and a FileFeed account; the free plan is enough.",
+  "url": "https://github.com/filefeed/filefeed-mcp",
+  "readme": "https://docs.filefeed.io/mcp-server/overview",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/filefeed/filefeed-mcp/main/assets/logo.png",
+  "author": "FileFeed",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.sftpsync.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp:read", "mcp:write"]
+      }
+    }
+  ]
+}
