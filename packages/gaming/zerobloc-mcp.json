@@ -1,0 +1,28 @@
+{
+  "type": "mcp-server",
+  "name": "ZeroBloc MCP",
+  "packageName": "github:GeoffreyKnobloch/zerobloc-mcp",
+  "description": "Zero-dependency local stdio MCP server and CLI (v1.2.0, 18 tools) by Neant TV for browser game development: 6 playable 3D and offline 2D starters with mobile touch, BFS/jump-arc level reachability prover, offline PBR/sprite PNG and WAV SFX/music synthesizers, free CC0 Poly Haven fetcher, pure-JS GLB inspector, muted headless Chrome vision playtester, and 1-click itch.io ZIP / .mcpb export.",
+  "url": "https://github.com/GeoffreyKnobloch/zerobloc-mcp",
+  "readme": "https://neant.tv/tools/zerobloc-mcp",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://neant.tv/icon-512.png",
+  "author": "Neant TV",
+  "binArgs": ["serve"],
+  "env": {
+    "ZEROBLOC_WORKSPACE_ROOT": {
+      "description": "Optional workspace root directory where ZeroBloc MCP is allowed to scaffold games, save assets/levels, export itch.io ZIPs, and playtest (defaults to current working directory).",
+      "required": false
+    },
+    "FAL_KEY": {
+      "description": "Optional BYOK fal.ai API key for cloud 3D model generation via zerobloc_forge_3d; all other 17 tools work without an API key.",
+      "required": false,
+      "secret": true
+    },
+    "ZEROBLOC_OFFLINE": {
+      "description": "Optional flag; set to 1 to disable network fetches from Poly Haven.",
+      "required": false
+    }
+  }
+}
