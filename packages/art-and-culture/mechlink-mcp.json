@@ -1,0 +1,20 @@
+{
+  "type": "mcp-server",
+  "name": "MechLink",
+  "packageName": "@toolsdk-remote/mechlink",
+  "description": "AI-to-CAD MCP server connecting Claude, ChatGPT, Gemini, and Cursor to Autodesk Fusion 360 and Blender (4.2 LTS+/5.x) with 227 tools, built-in multi-industry CAD/DFM standards, native B-Rep manufacturability checks, live design auditing, and 1-click Fusion-to-Blender cross-app handoff. OAuth 2.1 with PKCE S256 and RFC 7591 Dynamic Client Registration.",
+  "url": "https://mechlink.online",
+  "readme": "https://github.com/Kishoreravi2007/mechlink-mcp",
+  "logo": "https://mechlink.online/logo.png",
+  "runtime": "python",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mechlink.online/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
