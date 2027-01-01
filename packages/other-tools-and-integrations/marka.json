@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Marka",
+  "packageName": "@toolsdk-remote/marka",
+  "description": "Search listings on the Marka marketplace, draft and publish your own, and follow your orders, billing and support tickets. Official hosted server operated by Devino Solutions; sign in with your Marka account via OAuth.",
+  "url": "https://github.com/DevinoSolutions/mcp-servers/tree/main/marka",
+  "readme": "https://docs.joinmarka.com/docs/mcp",
+  "runtime": "node",
+  "logo": "https://raw.githubusercontent.com/DevinoSolutions/mcp-servers/main/marka/assets/logo.png",
+  "author": "Devino Solutions",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://joinmarka.com/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}

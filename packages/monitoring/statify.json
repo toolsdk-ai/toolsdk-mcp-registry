@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "Statify",
+  "packageName": "@toolsdk-remote/statify",
+  "description": "Read App Store, Google Play and Microsoft Store analytics and reviews in Statify, every number with a label that says how reliable it is. Official hosted server operated by Devino Solutions; sign in with your Statify account via OAuth.",
+  "url": "https://github.com/DevinoSolutions/mcp-servers/tree/main/statify",
+  "readme": "https://statify.now/docs/mcp",
+  "runtime": "node",
+  "logo": "https://raw.githubusercontent.com/DevinoSolutions/mcp-servers/main/statify/assets/logo.png",
+  "author": "Devino Solutions",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.statify.now/api/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
