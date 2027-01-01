@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "lxmone.xyz Multimodal MCP Server",
+  "packageName": "lxmone-mcp-server",
+  "description": "MCP server for unified AI video (Seedance 2.5, Seedance 2.6 Flash, Wan 3.0, MiniMax H3, Kling 4.5 Preview, PixVerse v7, HappyWan, Grok Imagine Video 1.5), image (GPT-Image-2.6, Seedream 5.5, Nano Banana 3, Midjourney v8.2), and audio (Seed TTS 3.0, Seed Audio 1.5) generation via lxmone.xyz. Exposes 9 tools: keyless list_multimodal_models, get_model_pricing, and recommend_video_workflow, plus API-key-authenticated generate_video, get_video_task, generate_image, generate_audio, get_audio_task, and generate_music. Also available as a hosted Streamable HTTP endpoint at https://lxmone.xyz/mcp.",
+  "url": "https://github.com/wyun100/lxmone-mcp-server",
+  "readme": "https://github.com/wyun100/lxmone-mcp-server#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/wyun100/lxmone-mcp-server/main/assets/icon-400.png",
+  "author": "lxmone.xyz",
+  "env": {
+    "LXMONE_API_KEY": {
+      "description": "API key (sk-...) from https://lxmone.xyz/register. Optional for keyless model catalog, live USD pricing, and workflow recommendation tools; required for video, image, and audio generation.",
+      "required": false,
+      "secret": true
+    },
+    "LXMONE_BASE_URL": {
+      "description": "Optional API base URL override.",
+      "required": false,
+      "default": "https://lxmone.xyz/v1"
+    }
+  }
+}
