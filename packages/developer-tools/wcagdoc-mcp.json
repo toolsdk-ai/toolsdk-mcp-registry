@@ -1,0 +1,24 @@
+{
+  "type": "mcp-server",
+  "name": "WCAGDoc Studio PDF Accessibility",
+  "packageName": "@toolsdk-remote/com-wcagdoc-wcagdoc",
+  "description": "Deterministic PDF/UA-1 (ISO 14289-1), WCAG 2.2 AA HTML5, and ZUGFeRD PDF/A-3b accessibility auditing and remediation MCP server with 4-Gate veraPDF + 240-DPI pixel contrast X-Ray and volatile-RAM zero-retention.",
+  "url": "https://github.com/wcagdoc/wcagdoc-mcp",
+  "readme": "https://wcagdoc.com/llms.txt",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://wcagdoc.com/favicon.svg",
+  "author": "WCAGDoc Studio",
+  "env": {
+    "WCAGDOC_API_KEY": {
+      "description": "Bearer API key (p4a_live_... for production credits or p4a_test_... for zero-credit CI sandbox; discovery and xray_diagnose_pdf support free diagnostics).",
+      "required": false
+    }
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wcagdoc.com/mcp"
+    }
+  ]
+}
