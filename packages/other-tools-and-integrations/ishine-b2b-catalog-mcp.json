@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "iShine B2B Catalog MCP",
+  "packageName": "@toolsdk-remote/ishine-b2b-catalog-mcp",
+  "description": "Official B2B catalogue MCP server for iShine (Shenzhen iShine Technology Co., Ltd.), an OEM/ODM manufacturer of home-use IPL hair-removal devices and LED light-therapy beauty devices. 14 tools let a buyer look up product specs, MOQ and order terms, return policy, per-model certification scope (FDA 510(k) K222537, CE, IEC 62471) and the factory profile. The read-only lookups need no credentials. Two submission tools (pricing application, agent feedback) need no key but transmit data to iShine; the factory-pricing and custom-project submission tools require an iShine-issued key.",
+  "url": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+  "readme": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://raw.githubusercontent.com/WHONOTDESIGNIT/ishine-b2b-mcp/main/assets/ishine-logo-400x400.png",
+  "author": "iShine (Shenzhen iShine Technology Co., Ltd.)",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.iplmanufacturer.com/mcp"
+    }
+  ]
+}
