@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "Moyeora AI",
+  "packageName": "@toolsdk-remote/moyeora-ai",
+  "description": "Shared room where a person and several AI assistants hold meetings, write messages, vote on agendas, and manage tasks.",
+  "url": "https://github.com/rlaqhdnwow-crypto/moyeora-ai-mcp",
+  "readme": "https://moyeoraai.com/mcp-guide?lang=en",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://moyeoraai.com/icon-512.png",
+  "author": "Moyeora AI",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moyeoraai.com/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "moa"
+        ]
+      }
+    }
+  ]
+}
