@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "GiftBack",
+  "packageName": "@toolsdk-remote/giftback",
+  "description": "Free public Streamable HTTP MCP server (14 tools, 6 prompts, zero auth) for building universal baby, wedding & doula registries, comparing US cash-fund fees, managing any-store wishlists, running Secret Santa draws, and generating virtual White Elephant turn orders.",
+  "url": "https://joingiftback.com/ai",
+  "readme": "https://github.com/JohnLemonNFT/giftback-open-data",
+  "runtime": "node",
+  "author": "GiftBack",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://joingiftback.com/api/mcp"
+    }
+  ]
+}
