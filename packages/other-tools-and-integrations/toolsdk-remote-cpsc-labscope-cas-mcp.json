@@ -3,7 +3,7 @@
   "name": "CPSC Lab Scope & CAS Multi-Reg MCP",
   "packageName": "@toolsdk-remote/cpsc-labscope-cas-mcp",
   "description": "CPSC eFiling accredited laboratory scope verification and multi-region CAS chemical compliance screening (EU REACH SVHC, California Prop 65, US EPA TSCA 6(h) PBT) with optional PubChem enrichment.",
-  "url": "https://github.com/ldc861117/industrial-compliance-lab-cas-mcp",
+  "url": "https://apify.com/andy_lyu/cpsc-efiling-labscope-cas-multireg-mcp?utm_source=toolsdk&utm_medium=registry&utm_campaign=p04",
   "readme": "https://github.com/ldc861117/industrial-compliance-lab-cas-mcp#readme",
   "license": "MIT",
   "runtime": "node",
@@ -17,7 +17,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=andy_lyu/cpsc-efiling-labscope-cas-multireg-mcp"
+      "url": "https://apify.com/andy_lyu/cpsc-efiling-labscope-cas-multireg-mcp?utm_source=toolsdk&utm_medium=registry&utm_campaign=p04"
     }
   ]
 }
