@@ -3,7 +3,7 @@
   "name": "Global B2B Compliance MCP",
   "packageName": "@toolsdk-remote/global-b2b-compliance-mcp",
   "description": "Zero-key official B2B compliance MCP server: Brazil Central Bank (BCB) PTAX FX rates, European Commission VIES EU/XI/EL VAT validation, and US Federal Register tariff/customs & Section 301 filings.",
-  "url": "https://github.com/ldc861117/global-b2b-compliance-mcp",
+  "url": "https://apify.com/andy_lyu/global-b2b-fx-vat-regulatory-mcp?utm_source=toolsdk&utm_medium=registry&utm_campaign=p04",
   "readme": "https://github.com/ldc861117/global-b2b-compliance-mcp#readme",
   "license": "MIT",
   "runtime": "node",
@@ -17,7 +17,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=andy_lyu/global-b2b-fx-vat-regulatory-mcp"
+      "url": "https://apify.com/andy_lyu/global-b2b-fx-vat-regulatory-mcp?utm_source=toolsdk&utm_medium=registry&utm_campaign=p04"
     }
   ]
 }
