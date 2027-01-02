@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "YWave Global Studio",
+  "packageName": "@toolsdk-remote/ywave-global-studio",
+  "description": "Hosted 16-tool Streamable HTTP MCP server for AI video Infinite Canvas workflows across 40+ flat-rate and per-second video, image, and audio models (Seedance 2.6, HappyWan 45s, MAGI 2.5, Kling 4.5, PixVerse V7) with 12-hour live health telemetry, cost estimation, and CapCut (.zip) / DaVinci Resolve / Premiere (.fcpxml, .edl) timeline export.",
+  "url": "https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp",
+  "readme": "https://github.com/yuanweizhang94-crypto/ywave-ai-video-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://studio.imzyw.com/favicon.svg",
+  "author": "YWave Studio",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://studio.imzyw.com/api/mcp"
+    }
+  ]
+}
