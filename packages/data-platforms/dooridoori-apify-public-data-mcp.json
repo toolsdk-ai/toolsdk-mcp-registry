@@ -1,0 +1,15 @@
+{
+  "type": "mcp-server",
+  "name": "DooriDoori Public Data MCP Server",
+  "packageName": "@dooridoori/apify-public-data-mcp",
+  "description": "Zero-dependency stdio MCP server connecting Claude Desktop, Cursor, and Windsurf to 5 live public-data Apify Actors: keyless XML Sitemap SEO auditor, EU TED v3 & US SAM.gov government tender radar, Korea G2B bids, FSS OpenDART insider disclosures, and KIPRIS patent/trademark watch.",
+  "url": "https://github.com/gojoshua8282/apify-public-data-mcp-and-n8n",
+  "runtime": "node",
+  "license": "mit",
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Your free Apify API token from https://console.apify.com/account/integrations ($5/mo free platform credit included)",
+      "required": true
+    }
+  }
+}
