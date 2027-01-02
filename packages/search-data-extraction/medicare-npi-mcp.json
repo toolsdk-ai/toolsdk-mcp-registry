@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "Medicare NPI & Provider Data MCP",
+  "packageName": "@toolsdk-remote/medicare-npi-mcp",
+  "description": "Hosted remote MCP server for U.S. public Medicare and NPI data: NPI lookup, billing-provider verification, 2020–2024 Medicare payment statistics, and ICD-10-CM/HCPCS code search (5 read-only tools; OAuth 2.1 via MCPize). Public CMS/NLM data only; CPT/CDT not supported; not medical or billing advice.",
+  "url": "https://github.com/npidatalab/medicare-npi-mcp",
+  "readme": "https://medicare-npi-mcp-hub.pages.dev/",
+  "runtime": "node",
+  "license": "UNLICENSED",
+  "logo": "https://medicare-npi-mcp-hub.pages.dev/og.png",
+  "author": "NPI Data Lab",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://medicare-npi-mcp.mcpize.run/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
