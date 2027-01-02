@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "AskCrawl",
+  "packageName": "@toolsdk-remote/askcrawl",
+  "description": "Official AskCrawl remote MCP server for AI search visibility (GEO) monitoring and structured web/search data across 43 global and Chinese AI surfaces (ChatGPT, Perplexity, Gemini, Google AI Overviews and AI Mode, Doubao App, DeepSeek App, Qwen, Yuanbao, RedNote Diandian). 14 tools covering catalog discovery, pre-flight cost quotes, live consumer-app/web answer collection with inline vs listed citation flags, shopping cards, SHA-256 raw evidence, and 30 search/SERP/SEO endpoints. Discovery (find, describe) works without auth; live collection uses OAuth or a prepaid pay-per-answer API key.",
+  "url": "https://www.askcrawl.com/docs/mcp/",
+  "readme": "https://github.com/askcrawlhq/askcrawl-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.askcrawl.com/logo.png",
+  "author": "AskCrawl",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.askcrawl.com/mcp"
+    }
+  ]
+}
