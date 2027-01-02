@@ -1,0 +1,27 @@
+{
+  "type": "mcp-server",
+  "name": "ZeroCharge Apify MCP",
+  "packageName": "ghcr.io/zerocharge-labs/zerocharge-apify-mcp",
+  "description": "Zero-proxy, strict $0.00-on-empty MCP server wrapping 5 verified data tools (B2B Lead & Domain Enricher, Bulk Email MX/DMARC Verifier, Multi-ATS Jobs for Greenhouse/Lever/Ashby, Apple App Store Reviews, and Google News RSS). Official MCP Registry: io.github.zerocharge-labs/zerocharge-apify-mcp.",
+  "url": "https://github.com/zerocharge-labs/zerocharge-apify-mcp",
+  "readme": "https://github.com/zerocharge-labs/zerocharge-apify-mcp#readme",
+  "runtime": "docker",
+  "license": "MIT",
+  "logo": "https://zerocharge-labs.github.io/logo.png",
+  "author": "ZeroCharge Labs",
+  "binArgs": [
+    "run",
+    "--rm",
+    "-i",
+    "-e",
+    "APIFY_TOKEN",
+    "ghcr.io/zerocharge-labs/zerocharge-apify-mcp:1.0.1"
+  ],
+  "env": {
+    "APIFY_TOKEN": {
+      "description": "Apify API token from https://console.apify.com/settings/integrations",
+      "required": true,
+      "secret": true
+    }
+  }
+}
