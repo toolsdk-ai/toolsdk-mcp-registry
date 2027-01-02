@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Verpeak",
+  "packageName": "@toolsdk-remote/verpeak",
+  "description": "Remote MCP server for AI search visibility (GEO), 42 AI crawler access checks, llms.txt/pricing.md validation, and citation tracking across ChatGPT, Perplexity, Claude, and Gemini.",
+  "url": "https://verpeak.com",
+  "readme": "https://verpeak.com/SKILL.md",
+  "runtime": "node",
+  "license": "Proprietary",
+  "logo": "https://verpeak.com/icon.svg",
+  "author": "Verpeak",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://verpeak.com/api/mcp"
+    }
+  ]
+}
