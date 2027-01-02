@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "HÜNT",
+  "packageName": "@toolsdk-remote/hunt",
+  "description": "Recruiting: find candidates across ~350 sources, score them against a job and check work history before the offer. 37 tools. OAuth.",
+  "readme": "https://github.com/hunt-share/hunt-mcp#readme",
+  "url": "https://huntshare.tech/agents",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "HÜNT",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.huntshare.tech/mcp/oauth"
+    }
+  ]
+}
