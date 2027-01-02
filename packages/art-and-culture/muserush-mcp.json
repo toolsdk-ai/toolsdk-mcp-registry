@@ -1,0 +1,25 @@
+{
+  "type": "mcp-server",
+  "name": "MuseRush",
+  "packageName": "@toolsdk-remote/muserush-mcp",
+  "description": "Read-only hosted Streamable HTTP MCP server exposing 21 tools for source-verified global creative contests, AI-use policy rules, Entry Check eligibility verdicts, AI tool commercial-rights pricing comparisons, winning workflows, Mock Jury rubrics, and daily creative radar (free tier: 60 calls/month, no credit card required). Official MCP Registry: io.github.diatomfoundry/muserush.",
+  "url": "https://github.com/diatomfoundry/muserush-mcp",
+  "readme": "https://github.com/diatomfoundry/muserush-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "logo": "https://www.muserush.net/icons/icon-512.png",
+  "author": "Diatom Foundry",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.muserush.net/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read"
+        ]
+      }
+    }
+  ]
+}
