@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "Chinese LLM Coding MCP",
+  "packageName": "chinese-llm-coding-mcp",
+  "description": "Zero-dependency MIT stdio MCP server exposing 5 tools for 16 Chinese frontier LLMs (DeepSeek V4, Qwen4 Max, GLM-5.4, Kimi K3.1, MiniMax M4): pricing & cache catalog, deterministic Prompt Cache cost estimator, config generator for Claude Code / Codex CLI / OpenCode / Oh My Pi / Cursor / Cline / n8n, live streaming TTFT benchmark, and status check.",
+  "url": "https://github.com/liubinwork-ux/chinese-llm-coding-mcp",
+  "readme": "https://github.com/liubinwork-ux/chinese-llm-coding-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "Zichuan AI",
+  "env": {
+    "ZICHUAN_API_KEY": {
+      "description": "Optional API key used only by benchmark_llm_endpoint; catalog, calculator, config generator, and status tools require no key",
+      "required": false
+    }
+  }
+}
