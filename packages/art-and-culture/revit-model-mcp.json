@@ -1,0 +1,32 @@
+{
+  "type": "mcp-server",
+  "name": "Model MCP for Autodesk Revit",
+  "packageName": "revit-model-mcp",
+  "description": "Reads, checks and edits the live Autodesk Revit 2022-2027 project that is open on a Windows workstation. Needs the free Model MCP add-in in Revit. Edits are on by default; each transactional edit is one Revit Undo entry, and a read-only mode is available.",
+  "url": "https://github.com/sharafutdinovdi/revit-model-mcp",
+  "readme": "https://sharafutdinovdi.github.io/revit-model-mcp/",
+  "runtime": "python",
+  "license": "MIT",
+  "env": {
+    "REVIT_MCP_HOST": {
+      "description": "Revit host: local, ssh:<alias>, or an http:// or https:// endpoint of the add-in.",
+      "required": true,
+      "default": "local"
+    },
+    "REVIT_MCP_REDACT_PATHS": {
+      "description": "Set to 1 to replace document and nested model paths with file names.",
+      "required": false,
+      "default": "0"
+    },
+    "REVIT_MCP_TOOLSETS": {
+      "description": "Comma-separated toolsets whose tools are listed. Limits visibility only.",
+      "required": false,
+      "default": "all"
+    },
+    "REVIT_MCP_TOKEN": {
+      "description": "HTTP bearer token from the workstation settings. Needed only for http:// or https:// hosts.",
+      "required": false,
+      "secret": true
+    }
+  }
+}
