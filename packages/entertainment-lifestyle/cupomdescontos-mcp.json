@@ -1,0 +1,12 @@
+{
+  "type": "mcp-server",
+  "name": "CupomDescontos",
+  "packageName": "@toolsdk-remote/cupomdescontos-mcp",
+  "description": "Coupons and stores in Brazil (read-only, no API key): find and check coupon codes, calculate the final price, shopping dates and buying guides.",
+  "url": "https://github.com/ducrz/cupomdescontos-mcp",
+  "readme": "https://github.com/ducrz/cupomdescontos-mcp#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "env": {},
+  "remotes": [{ "type": "streamable-http", "url": "https://cupomdescontos.com/mcp" }]
+}
