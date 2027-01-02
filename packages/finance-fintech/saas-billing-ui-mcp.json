@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "SaaS Billing UI MCP",
+  "packageName": "@toolsdk-remote/saas-billing-ui-mcp",
+  "description": "Read-only, idempotent MCP server delivering SaaS checkout, pricing table, dunning, refund, and billing UX flow blocks plus deterministic billing-page UX auditing.",
+  "url": "https://locafact.com/ui",
+  "readme": "https://github.com/applecore2002-sketch/saas-billing-ui-mcp",
+  "runtime": "node",
+  "author": "LocaFact Open Tools",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://locafact.com/ui-mcp"
+    }
+  ]
+}
