@@ -1,0 +1,19 @@
+{
+  "type": "mcp-server",
+  "name": "Ceibo Travel",
+  "packageName": "@toolsdk-remote/me-ceibo-travel",
+  "description": "Visa and entry requirements by passport and destination, with the official source and last review date where available, plus saved trips and self-guided audio walking tours. Requires a free Ceibo account (OAuth with dynamic client registration).",
+  "readme": "https://www.ceibo.me/connect-ai",
+  "url": "https://www.ceibo.me",
+  "runtime": "node",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app-api.ceibo.me/v1/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
